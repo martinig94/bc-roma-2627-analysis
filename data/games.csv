@@ -63,14 +63,14 @@ game_id,championship_id,competition,year,round,round_name,phase_id,match_datetim
 25429,602,,2026,9,9° Giornata,1,2026-11-22T18:00:00.000+01:00,2,1762,Maxima Roma,1764,Nutribullet Treviso Basket,108,91,,,,,,,,,,,PalaEur,Roma,,Cotelli Matteo,Nicola Marcelo,2026-11-23T16:31:58.905+01:00
 25430,602,,2026,9,9° Giornata,1,2026-11-22T17:30:00.000+01:00,2,1768,Longobardi Scafati Basket,1765,Acqua S.Bernardo Cantù,83,67,,,,,,,,,,,Beta Ricambi Arena PalaMangano,Scafati,,Martino Antimo,Vitucci Francesco,2026-11-24T12:12:08.751+01:00
 25431,602,,2026,9,9° Giornata,1,2026-11-22T19:00:00.000+01:00,2,1766,Openjobmetis Varese,1753,Umana Reyer Venezia,96,71,,,,,,,,,,,Itelyum Arena,Varese,5038,Kastritis Ioannis,Spahija Neven,2026-11-22T21:03:50.884+01:00
-25432,602,,2026,10,10° Giornata,,2026-12-06T18:00:00.000+01:00,0,1761,BC Roma,1763,Dolomiti Energia Trentino,0,0,,,,,,,,,,,Palazzetto dello Sport,Roma,,,,2026-10-14T12:58:43.158+02:00
+25432,602,,2026,10,10° Giornata,,2026-12-06T18:00:00.000+01:00,0,1761,BC Roma,1763,Dolomiti Energia Trentino,0,0,,,,,,,,,,,Palazzetto dello Sport,Roma,,,,2026-12-01T08:36:44.213+01:00
 25433,602,,2026,10,10° Giornata,,2026-12-06T17:30:00.000+01:00,0,1751,Armani Olimpia Milano,1768,Longobardi Scafati Basket,0,0,,,,,,,,,,,Unipol Forum,Assago,,,,2026-11-23T03:46:29.595+01:00
-25434,602,,2026,10,10° Giornata,,2026-12-07T20:00:00.000+01:00,0,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,0,0,,,,,,,,,,,Palaverde,Villorba,,,,2026-10-14T12:59:05.524+02:00
-25435,602,,2026,10,10° Giornata,,2026-12-05T19:30:00.000+01:00,0,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,0,0,,,,,,,,,,,Palasport Taliercio,Venezia,,,,2026-10-14T12:57:29.804+02:00
-25436,602,,2026,10,10° Giornata,,2026-12-06T12:00:00.000+01:00,0,1772,Napoli Basketball,1769,Tezenis Verona,0,0,,,,,,,,,,,Alcott Arena,Napoli,,,,2026-10-14T12:57:48.349+02:00
-25437,602,,2026,10,10° Giornata,,2026-12-06T17:00:00.000+01:00,0,1760,UNA Hotels Reggio Emilia,1762,Maxima Roma,0,0,,,,,,,,,,,PalaBigi,Reggio nell'Emilia,,,,2026-10-14T12:58:14.700+02:00
-25438,602,,2026,10,10° Giornata,,2026-12-06T16:00:00.000+01:00,0,1765,Acqua S.Bernardo Cantù,1766,Openjobmetis Varese,0,0,,,,,,,,,,,PalaDesio,Desio,,,,2026-10-14T12:57:59.336+02:00
-25439,602,,2026,10,10° Giornata,,2026-12-06T19:00:00.000+01:00,0,1771,APU Old Wild West Udine,1767,Pallacanestro Trieste,0,0,,,,,,,,,,,PalaCarnera Credifriuli,Udine,,,,2026-10-14T12:58:55.067+02:00
+25434,602,,2026,10,10° Giornata,,2026-12-07T20:00:00.000+01:00,0,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,0,0,,,,,,,,,,,Palaverde,Villorba,,,,2026-12-01T08:38:08.607+01:00
+25435,602,,2026,10,10° Giornata,,2026-12-05T19:30:00.000+01:00,0,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,0,0,,,,,,,,,,,Palasport Taliercio,Venezia,,,,2026-12-01T08:32:43.004+01:00
+25436,602,,2026,10,10° Giornata,,2026-12-06T12:00:00.000+01:00,0,1772,Napoli Basketball,1769,Tezenis Verona,0,0,,,,,,,,,,,Alcott Arena,Napoli,,,,2026-12-01T08:33:01.259+01:00
+25437,602,,2026,10,10° Giornata,,2026-12-06T17:00:00.000+01:00,0,1760,UNA Hotels Reggio Emilia,1762,Maxima Roma,0,0,,,,,,,,,,,PalaBigi,Reggio nell'Emilia,,,,2026-12-01T08:35:37.860+01:00
+25438,602,,2026,10,10° Giornata,,2026-12-06T16:00:00.000+01:00,0,1765,Acqua S.Bernardo Cantù,1766,Openjobmetis Varese,0,0,,,,,,,,,,,PalaDesio,Desio,,,,2026-12-01T08:35:07.657+01:00
+25439,602,,2026,10,10° Giornata,,2026-12-06T19:00:00.000+01:00,0,1771,APU Old Wild West Udine,1767,Pallacanestro Trieste,0,0,,,,,,,,,,,PalaCarnera Credifriuli,Udine,,,,2026-12-01T08:37:44.445+01:00
 25440,602,,2026,11,11° Giornata,,2026-12-13T18:15:00.000+01:00,0,1750,Virtus Costa Bologna,1771,APU Old Wild West Udine,0,0,,,,,,,,,,,PalaDozza,Bologna,,,,2026-11-02T09:28:34.808+01:00
 25441,602,,2026,11,11° Giornata,,2026-12-12T20:30:00.000+01:00,0,1761,BC Roma,1772,Napoli Basketball,0,0,,,,,,,,,,,Palazzetto dello Sport,Roma,,,,2026-11-02T09:49:43.182+01:00
 25442,602,,2026,11,11° Giornata,,2026-12-12T20:30:00.000+01:00,0,1769,Tezenis Verona,1765,Acqua S.Bernardo Cantù,0,0,,,,,,,,,,,Pala MAGIS,Verona,,,,2026-11-02T09:49:21.762+01:00
