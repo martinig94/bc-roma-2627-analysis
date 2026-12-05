@@ -275,7 +275,7 @@ def card_lines(own: pd.DataFrame) -> str:
     if len(moves) and moves.iloc[0] >= MIN_MOVES:
         lines.append(line("n", f"Most used move before the shot: {moves.index[0].lower()}, <b>{moves.iloc[0]}</b> times"))
     made = own[own.made == 1]
-    lines.append(line("n", f"<b>{percent(made.teammate_name.notna().sum(), len(made)):.0f}%</b> of his made shots "
+    lines.append(line("n", f"<b>{percent(made.assist_name.notna().sum(), len(made)):.0f}%</b> of his made shots "
                            "come after a pass (assisted)"))
     return "".join(lines)
 

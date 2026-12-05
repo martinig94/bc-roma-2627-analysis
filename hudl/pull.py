@@ -24,7 +24,8 @@ from hudl.client import (
 LOGGER = logging.getLogger(__name__)
 RAW_DIR = ROOT / "data" / "hudl_raw"
 FINISHED_STATUS = "Full breakdown"
-MATCH_TEMPLATES = {"events": 89, "players": 129, "teams": 258, "fives": 311}
+# markers (23) is the events feed with the assist and secondary-assist fields that 89 lacks.
+MATCH_TEMPLATES = {"events": 89, "markers": 23, "players": 129, "teams": 258, "fives": 311}
 TOURNAMENTS = {"LBA": LBA_TOURNAMENT_ID, "EuroCup": EUROCUP_TOURNAMENT_ID}
 
 

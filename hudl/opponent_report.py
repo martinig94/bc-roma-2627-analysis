@@ -88,12 +88,24 @@ def load_calendar() -> pd.DataFrame:
     return calendar.rename(columns={"id": "match_id"})
 
 
+ASSIST_COLUMNS = ["assist_name", "secondary_assist_name"]
+
+
 def load_events(calendar: pd.DataFrame) -> pd.DataFrame:
-    """Return every event row with its competition and numeric clock and coordinates."""
+    """Return every event row with its competition, numeric clock and coordinates, and assist fields.
+
+    The passer of a basket is ``assist_name`` (and ``secondary_assist_name`` for the pass before it),
+    read from the markers feed: ``teammate_name`` is the passer or the screener depending on the play.
+
+    Raises:
+        FileNotFoundError: If a game has no events.json or markers.json (run ``python -m hudl.pull``).
+    """
     frames = []
     for match_id in calendar.match_id:
-        path = RAW_DIR / "games" / match_id / "events.json"
-        frame = pd.DataFrame(json.loads(path.read_text(encoding="utf-8"))["data"]["row"])
+        folder = RAW_DIR / "games" / match_id
+        frame = pd.DataFrame(json.loads((folder / "events.json").read_text(encoding="utf-8"))["data"]["row"])
+        markers = pd.DataFrame(json.loads((folder / "markers.json").read_text(encoding="utf-8"))["data"]["row"])
+        frame = frame.merge(markers[["id", *ASSIST_COLUMNS]], on="id", how="left")
         frame["match_id"] = match_id
         frames.append(frame)
     events = pd.concat(frames, ignore_index=True)
@@ -421,7 +433,7 @@ def shot_tags(plays: pd.DataFrame, team: str) -> pd.DataFrame:
             "Drives left": grouped.drive.apply(lambda s: (s == "Drives Left").sum()),
             "Drives right": grouped.drive.apply(lambda s: (s == "Drives Right").sum()),
             "Uncontested %": grouped.contesting.apply(lambda s: 100 * (s == "Uncontested").mean()),
-            "Assisted % of makes": made.teammate_name.apply(lambda s: 100 * s.notna().mean()),
+            "Assisted % of makes": made.assist_name.apply(lambda s: 100 * s.notna().mean()),
             "Step-backs": grouped.dribble_move.apply(lambda s: (s == "Step back").sum()),
         }
     )
@@ -581,8 +593,8 @@ def quarter_table(events: pd.DataFrame, team: str) -> pd.DataFrame:
 
 def assist_pairs(plays: pd.DataFrame, team: str, names: dict[str, str]) -> pd.Series:
     """Return the most frequent passer to scorer pairs on made shots."""
-    assisted = plays[(plays.team_name == team) & plays.made & plays.teammate_name.notna()]
-    pairs = assisted.teammate_name.map(names) + " to " + assisted.player_name.map(names)
+    assisted = plays[(plays.team_name == team) & plays.made & plays.assist_name.notna()]
+    pairs = assisted.assist_name.map(names) + " to " + assisted.player_name.map(names)
     return pairs.value_counts().head(10)
 
 
