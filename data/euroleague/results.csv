@@ -144,5 +144,8 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 143,15,2026-12-03,MUN,Fc Bayern Munich,77,PRS,Paris Basketball,87,True
 144,15,2026-12-03,ULK,Fenerbahce Tarfin Istanbul,95,RED,Crvena Zvezda Meridianbet Belgrade,85,True
 145,15,2026-12-03,MAD,Real Madrid,89,BAR,Fc Barcelona,77,True
+146,15,2026-12-04,BES,Besiktas Fuzul Istanbul,72,PAN,Panathinaikos Aktor Athens,84,True
+147,15,2026-12-04,ZAL,Zalgiris Kaunas,90,DUB,Dubai Basketball,109,True
 148,15,2026-12-03,BAS,Kosner Baskonia Vitoria-Gasteiz,89,TEL,Maccabi Rapyd Tel Aviv,64,True
 149,15,2026-12-03,VIR,Virtus Bologna,83,PAR,Partizan Mozzart Bet Belgrade,89,True
+150,15,2026-12-04,OLY,Olympiacos Piraeus,97,ASV,Ldlc Asvel Villeurbanne,81,True
