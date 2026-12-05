@@ -1,0 +1,102 @@
+player,play_type,poss,pts,ppp,full
+Brown,Spot Up,14,26,1.857,Markel Brown
+Brown,Transition,11,16,1.455,Markel Brown
+Brown,P&R Ball Handler,9,14,1.556,Markel Brown
+Brown,Offensive Rebounds (Put Backs),3,5,1.667,Markel Brown
+Brown,Isolation,3,4,1.333,Markel Brown
+Brown,Off Screen,3,4,1.333,Markel Brown
+Brown,Miscellaneous Plays,2,3,1.5,Markel Brown
+Brown,Handoffs,1,0,0,Markel Brown
+Caruso,P&R Roll Man,26,39,1.5,Guglielmo Caruso
+Caruso,Cut,13,20,1.538,Guglielmo Caruso
+Caruso,Miscellaneous Plays,8,1,0.125,Guglielmo Caruso
+Caruso,Transition,6,13,2.167,Guglielmo Caruso
+Caruso,Offensive Rebounds (Put Backs),5,5,1,Guglielmo Caruso
+Caruso,Post-Up,4,4,1,Guglielmo Caruso
+Caruso,Spot Up,2,3,1.5,Guglielmo Caruso
+Caruso,Off Screen,1,0,0,Guglielmo Caruso
+Dowtin,P&R Ball Handler,54,56,1.037,Jeff Dowtin
+Dowtin,Isolation,17,15,0.882,Jeff Dowtin
+Dowtin,Transition,13,16,1.231,Jeff Dowtin
+Dowtin,Spot Up,11,13,1.182,Jeff Dowtin
+Dowtin,Cut,5,7,1.4,Jeff Dowtin
+Dowtin,Handoffs,5,0,0,Jeff Dowtin
+Dowtin,Offensive Rebounds (Put Backs),3,6,2,Jeff Dowtin
+Dowtin,Miscellaneous Plays,3,6,2,Jeff Dowtin
+Dowtin,P&R Roll Man,2,6,3,Jeff Dowtin
+Esposito,Transition,1,0,0,Emanuel Esposito
+Faggian,Spot Up,18,14,0.778,Leonardo Faggian
+Faggian,Transition,16,14,0.875,Leonardo Faggian
+Faggian,P&R Ball Handler,7,6,0.857,Leonardo Faggian
+Faggian,Miscellaneous Plays,4,2,0.5,Leonardo Faggian
+Faggian,Offensive Rebounds (Put Backs),3,0,0,Leonardo Faggian
+Faggian,Cut,2,0,0,Leonardo Faggian
+Faggian,Handoffs,1,2,2,Leonardo Faggian
+Jakimovski,Spot Up,15,17,1.133,Andrej Jakimovski
+Jakimovski,Transition,9,11,1.222,Andrej Jakimovski
+Jakimovski,Miscellaneous Plays,4,2,0.5,Andrej Jakimovski
+Jakimovski,P&R Ball Handler,3,3,1,Andrej Jakimovski
+Jakimovski,Isolation,2,0,0,Andrej Jakimovski
+Jakimovski,Handoffs,2,0,0,Andrej Jakimovski
+Petrucelli,Spot Up,21,22,1.048,John Petrucelli
+Petrucelli,P&R Ball Handler,16,11,0.688,John Petrucelli
+Petrucelli,Cut,7,14,2,John Petrucelli
+Petrucelli,Miscellaneous Plays,7,0,0,John Petrucelli
+Petrucelli,Handoffs,5,5,1,John Petrucelli
+Petrucelli,Transition,3,0,0,John Petrucelli
+Petrucelli,Isolation,2,2,1,John Petrucelli
+Petrucelli,Off Screen,2,3,1.5,John Petrucelli
+Ramsey,Spot Up,34,36,1.059,Jahmius Ramsey
+Ramsey,P&R Ball Handler,31,33,1.065,Jahmius Ramsey
+Ramsey,Transition,17,33,1.941,Jahmius Ramsey
+Ramsey,Handoffs,12,2,0.167,Jahmius Ramsey
+Ramsey,Isolation,7,9,1.286,Jahmius Ramsey
+Ramsey,Off Screen,4,7,1.75,Jahmius Ramsey
+Ramsey,Cut,2,2,1,Jahmius Ramsey
+Ramsey,Miscellaneous Plays,2,1,0.5,Jahmius Ramsey
+Sankare,Spot Up,4,3,0.75,Assane Sankare
+Sankare,Miscellaneous Plays,4,0,0,Assane Sankare
+Sankare,Transition,2,2,1,Assane Sankare
+Sankare,P&R Roll Man,2,0,0,Assane Sankare
+Sankare,Cut,1,0,0,Assane Sankare
+Sankare,Offensive Rebounds (Put Backs),1,0,0,Assane Sankare
+Sankare,Isolation,1,0,0,Assane Sankare
+Seljas,Spot Up,38,29,0.763,Zac Seljas
+Seljas,Transition,13,16,1.231,Zac Seljas
+Seljas,P&R Roll Man,6,6,1,Zac Seljas
+Seljas,Offensive Rebounds (Put Backs),6,6,1,Zac Seljas
+Seljas,Off Screen,6,6,1,Zac Seljas
+Seljas,Cut,3,2,0.667,Zac Seljas
+Seljas,Post-Up,3,3,1,Zac Seljas
+Seljas,Miscellaneous Plays,3,2,0.667,Zac Seljas
+Seljas,P&R Ball Handler,1,0,0,Zac Seljas
+Seljas,Isolation,1,2,2,Zac Seljas
+Seljas,Handoffs,1,2,2,Zac Seljas
+Spissu,P&R Ball Handler,38,33,0.868,Marco Spissu
+Spissu,Spot Up,20,27,1.35,Marco Spissu
+Spissu,Miscellaneous Plays,10,8,0.8,Marco Spissu
+Spissu,Transition,4,4,1,Marco Spissu
+Spissu,Cut,4,6,1.5,Marco Spissu
+Spissu,Handoffs,4,0,0,Marco Spissu
+Spissu,Offensive Rebounds (Put Backs),1,0,0,Marco Spissu
+Tarczewski,Offensive Rebounds (Put Backs),6,6,1,Kaleb Tarczewski
+Tarczewski,Miscellaneous Plays,6,0,0,Kaleb Tarczewski
+Tarczewski,P&R Roll Man,5,2,0.4,Kaleb Tarczewski
+Tarczewski,Cut,5,5,1,Kaleb Tarczewski
+Tarczewski,Post-Up,4,6,1.5,Kaleb Tarczewski
+Tarczewski,Transition,2,2,1,Kaleb Tarczewski
+Tote,Cut,4,7,1.75,Leonardo Tote
+Tote,Post-Up,4,3,0.75,Leonardo Tote
+Tote,Transition,3,2,0.667,Leonardo Tote
+Tote,P&R Roll Man,3,4,1.333,Leonardo Tote
+Tote,Miscellaneous Plays,3,2,0.667,Leonardo Tote
+Tote,Spot Up,1,0,0,Leonardo Tote
+Tote,Offensive Rebounds (Put Backs),1,0,0,Leonardo Tote
+White,Spot Up,21,29,1.381,Jack White
+White,Cut,21,34,1.619,Jack White
+White,P&R Roll Man,17,16,0.941,Jack White
+White,Transition,7,11,1.571,Jack White
+White,Offensive Rebounds (Put Backs),6,4,0.667,Jack White
+White,Post-Up,4,6,1.5,Jack White
+White,Miscellaneous Plays,4,0,0,Jack White
+White,Isolation,1,0,0,Jack White

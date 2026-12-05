@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Lietkabelis",
+    "abbr": "Lie",
+    "team_id": "54457df2300969b132fd0e98"
+  },
+  "competition": "EuroCup",
+  "game": "EuroCup, away, Wed 9 Dec 2026",
+  "game_short": "EuroCup, Wed 9 Dec",
+  "game_date": "2026-12-09",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "5 Dec 2026",
+  "author": "Giulia Martini"
+}

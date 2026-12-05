@@ -1,0 +1,82 @@
+player_id,name,play_type,gp,possessions,pointMade,shotAttempt,shotMade,shot3Attempt,shot3Made,turnover,ftTimes,ftAttempt,shotFoul,score
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,all,9,84,76,72,24,43,16,5,8,17,4,31
+6a99195d287fd24d9b55fba1,Quincy Olivari,all,9,82,84,72,29,35,14,2,9,18,6,37
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,all,9,61,38,49,13,30,7,9,3,8,3,15
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,all,9,61,56,42,13,23,8,10,12,25,9,22
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,all,8,52,64,43,22,26,12,4,6,12,3,26
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,all,7,47,39,35,11,15,6,6,6,12,5,17
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,all,9,38,22,32,7,17,4,2,4,8,2,10
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,all,9,31,18,25,7,15,3,4,2,4,2,8
+54458277300969b132ff1b75,Toto Forray,all,8,26,23,21,8,11,3,3,2,4,1,10
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,all,6,14,19,13,7,6,4,0,1,2,1,8
+66e7f273a62888bc05dd1741,Federico Cattapan,all,3,5,3,4,1,4,1,1,0,0,0,1
+6ac537f01b03897b1dbd1595,Mansour Bayo,all,2,3,5,3,2,2,1,0,0,0,0,2
+68b549e481fb6a14f4408e1f,Antonio Barra,all,1,3,0,3,0,2,0,0,0,0,0,0
+6a99195d287fd24d9b55fba1,Quincy Olivari,handoff,5,8,9,8,3,5,3,0,0,0,0,3
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,handoff,4,6,3,4,1,3,1,2,0,0,0,1
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,handoff,4,5,0,5,0,5,0,0,0,0,0,0
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,handoff,3,4,9,0,0,0,0,0,4,10,2,4
+54458277300969b132ff1b75,Toto Forray,handoff,3,3,4,1,1,0,0,1,1,2,1,2
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,handoff,2,3,1,2,0,1,0,0,1,2,1,1
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,handoff,1,2,3,2,1,2,1,0,0,0,0,1
+66e7f273a62888bc05dd1741,Federico Cattapan,handoff,1,1,0,1,0,1,0,0,0,0,0,0
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,handoff,1,1,2,1,1,0,0,0,0,0,0,1
+6ac537f01b03897b1dbd1595,Mansour Bayo,handoff,1,1,2,1,1,0,0,0,0,0,0,1
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,iso,6,12,12,8,3,5,2,2,2,5,1,5
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,iso,5,6,7,5,3,2,1,1,0,0,0,3
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,iso,2,5,5,4,2,0,0,0,1,2,1,3
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,iso,3,5,0,4,0,2,0,1,0,0,0,0
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,iso,2,3,0,2,0,0,0,1,0,0,0,0
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,iso,2,3,2,3,1,1,0,0,0,0,0,1
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,iso,3,3,3,1,0,0,0,0,2,4,0,2
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,iso,2,3,0,2,0,0,0,1,0,0,0,0
+54458277300969b132ff1b75,Toto Forray,iso,2,2,0,1,0,0,0,1,0,0,0,0
+6a99195d287fd24d9b55fba1,Quincy Olivari,iso,1,1,0,1,0,1,0,0,0,0,0,0
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,offscreen,5,6,5,6,2,3,1,0,0,0,0,2
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,offscreen,5,6,6,4,1,4,1,1,1,3,1,2
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,offscreen,4,4,8,3,2,2,2,0,1,2,0,3
+6a99195d287fd24d9b55fba1,Quincy Olivari,offscreen,4,4,7,4,3,2,1,0,0,0,0,3
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,offscreen,2,2,6,2,2,2,2,0,0,0,0,2
+54458277300969b132ff1b75,Toto Forray,offscreen,2,2,5,2,2,1,1,0,0,0,0,2
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,offscreen,1,1,0,1,0,1,0,0,0,0,0,0
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,offscreen,1,1,0,1,0,0,0,0,0,0,0,0
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,offscreen,1,1,0,0,0,0,0,1,0,0,0,0
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,pnrbh,9,42,43,34,14,13,8,4,5,10,2,18
+6a99195d287fd24d9b55fba1,Quincy Olivari,pnrbh,9,41,37,35,13,12,5,2,5,9,3,17
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,pnrbh,8,26,17,17,5,8,3,7,2,4,1,7
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,pnrbh,7,24,21,17,5,7,4,3,4,8,3,9
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,pnrbh,6,16,11,15,5,5,1,1,0,0,0,5
+54458277300969b132ff1b75,Toto Forray,pnrbh,5,9,9,9,4,4,1,0,0,0,0,4
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,pnrbh,6,9,2,8,1,3,0,1,0,0,0,1
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,pnrbh,4,6,8,6,3,4,2,0,1,1,1,3
+66e7f273a62888bc05dd1741,Federico Cattapan,pnrbh,3,4,3,3,1,3,1,1,0,0,0,1
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,pnrbh,2,2,2,2,1,0,0,0,0,0,0,1
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,pnrbh,2,2,2,2,1,0,0,0,0,0,0,1
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,post,6,9,4,6,2,0,0,3,0,0,0,2
+6a99195d287fd24d9b55fba1,Quincy Olivari,post,6,6,7,5,3,0,0,0,1,2,1,4
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,post,3,6,8,4,3,0,0,0,2,4,1,4
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,post,3,5,4,4,2,0,0,0,1,2,1,2
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,post,4,4,4,2,0,0,0,0,2,4,2,2
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,post,4,4,0,1,0,0,0,2,1,2,1,0
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,post,3,3,0,3,0,0,0,0,0,0,0,0
+68b549e481fb6a14f4408e1f,Antonio Barra,post,1,1,0,1,0,0,0,0,0,0,0,0
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,post,1,1,3,1,1,0,0,0,1,1,1,1
+54458277300969b132ff1b75,Toto Forray,post,1,1,2,0,0,0,0,0,1,2,0,1
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,roll,5,8,5,7,2,3,0,0,1,2,1,3
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,roll,2,4,4,2,2,0,0,2,0,0,0,2
+6a99195d287fd24d9b55fba1,Quincy Olivari,roll,1,2,0,2,0,2,0,0,0,0,0,0
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,roll,1,1,0,0,0,0,0,1,0,0,0,0
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,roll,1,1,0,1,0,1,0,0,0,0,0,0
+68b549e481fb6a14f4408e1f,Antonio Barra,roll,1,1,0,1,0,1,0,0,0,0,0,0
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,spot,9,25,25,23,8,21,6,0,2,5,2,10
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,spot,7,21,29,20,10,15,7,0,1,2,0,11
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,spot,8,21,14,18,4,18,4,1,2,5,2,5
+6a99195d287fd24d9b55fba1,Quincy Olivari,spot,8,20,24,17,7,13,5,0,3,7,2,10
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,spot,9,20,22,15,5,11,4,2,5,10,5,8
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,spot,8,17,12,16,4,12,4,1,0,0,0,4
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,spot,8,13,9,12,3,11,3,1,0,0,0,3
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,spot,7,11,5,10,2,6,1,1,0,0,0,2
+54458277300969b132ff1b75,Toto Forray,spot,6,9,3,8,1,6,1,1,0,0,0,1
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,spot,3,5,6,5,2,4,2,0,0,0,0,2
+6ac537f01b03897b1dbd1595,Mansour Bayo,spot,1,2,3,2,1,2,1,0,0,0,0,1
+68b549e481fb6a14f4408e1f,Antonio Barra,spot,1,1,0,1,0,1,0,0,0,0,0,0

@@ -1,0 +1,12 @@
+player_id,name,gp,possessions,pointMade,turnover,shotAttempt,shotMade,shot3Attempt,shot3Made,ftAttempt,ftMade,ftTimes,shotFoul,score,poss_pnrbh,pts_pnrbh,poss_roll,pts_roll,poss_trans,pts_trans,poss_iso,pts_iso,poss_post,pts_post,poss_spot,pts_spot,poss_putback,pts_putback,poss_cut,pts_cut,poss_handoff,pts_handoff,poss_offscreen,pts_offscreen,poss_misc,pts_misc
+6a946254fcd4b173b89ae685,Zac Seljas,3,35,28,1,34,12,21,4,1,0,1,1,12,,,1,0,5,6,,,,,20,11,3,2,2,2,1,2,2,3,1,2
+5a549d48c6deb2ec2b3af225,Guglielmo Caruso,3,16,14,1,11,4,0,0,9,6,5,4,8,,,7,5,1,2,,,2,0,,,1,0,3,6,,,,,2,1
+68c18e84c0ee1d4b9cedff94,Leonardo Faggian,3,19,10,1,16,3,6,0,6,4,3,2,5,3,0,,,8,7,,,,,5,3,2,0,1,0,,,,,,
+6a94637ffcd4b173b89ae914,Jahmius Ramsey,3,45,54,7,34,18,19,9,10,9,6,5,22,11,13,,,11,25,3,3,,,15,11,,,,,4,2,,,1,0
+6a94637ffcd4b173b89ae912,Jack White,3,36,43,6,30,18,13,5,2,2,2,2,18,,,4,4,3,5,1,0,2,2,14,17,2,2,8,13,,,,,2,0
+62252db525a53488853148d4,Leonardo Tote,3,13,12,2,8,5,0,0,6,2,3,2,7,,,2,3,3,2,,,2,2,,,1,0,3,5,,,,,2,0
+6a946254fcd4b173b89ae684,Marco Spissu,3,36,42,7,26,15,15,6,6,6,3,1,18,15,14,,,2,2,,,,,8,16,1,0,4,6,1,0,,,5,4
+6a984e9f287fd24d9b902d6e,John Petrucelli,2,22,16,5,17,6,10,4,0,0,0,0,6,4,5,,,2,0,1,0,,,7,6,,,1,2,2,3,1,0,4,0
+6a94637ffcd4b173b89ae910,Jeff Dowtin,3,37,39,1,33,14,14,7,7,4,3,2,17,19,17,,,6,9,4,2,,,5,8,,,,,2,0,,,1,3
+6ab94422eade15487e9eb22c,Kaleb Tarczewski,3,8,7,4,3,2,0,0,3,3,2,2,3,,,,,1,2,,,2,3,,,,,3,2,,,,,2,0
+6a94637ffcd4b173b89ae911,Assane Sankare,2,4,2,2,1,0,0,0,2,2,1,1,1,,,1,0,2,2,,,,,,,,,,,,,,,1,0

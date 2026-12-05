@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Napoli",
+    "abbr": "CNB",
+    "team_id": "54457def300969b132fd0d54"
+  },
+  "competition": "Serie A",
+  "game": "Serie A round 11, home, Sat 12 Dec 2026",
+  "game_short": "Serie A, Sat 12 Dec",
+  "game_date": "2026-12-12",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "5 Dec 2026",
+  "author": "Giulia Martini"
+}

@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Napoli,offense,PPP,1.039,17
+Napoli,offense,Possessions/game,88.4,17
+Napoli,offense,eFG%,59,17
+Napoli,offense,TO%,15.5,17
+Napoli,offense,%FT,13.4,17
+Napoli,offense,Score%,46.7,17
+Napoli,offense,FG%,49.9,17
+Napoli,defense,PPP,0.981,17
+Napoli,defense,Possessions/game,88.1,17
+Napoli,defense,eFG%,53.5,17
+Napoli,defense,TO%,16.8,17
+Napoli,defense,%FT,15.8,17
+Napoli,defense,Score%,44.7,17
+Napoli,defense,FG%,45.8,17
+BC Roma,offense,PPP,1.008,17
+BC Roma,offense,Possessions/game,91.2,17
+BC Roma,offense,eFG%,56.4,17
+BC Roma,offense,TO%,16.6,17
+BC Roma,offense,%FT,12.1,17
+BC Roma,offense,Score%,45.2,17
+BC Roma,offense,FG%,48.4,17
+BC Roma,defense,PPP,1.026,17
+BC Roma,defense,Possessions/game,92.7,17
+BC Roma,defense,eFG%,55.3,17
+BC Roma,defense,TO%,13.5,17
+BC Roma,defense,%FT,14.1,17
+BC Roma,defense,Score%,46.3,17
+BC Roma,defense,FG%,47.3,17

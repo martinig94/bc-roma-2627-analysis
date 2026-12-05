@@ -1,0 +1,12 @@
+player_id,name,gp,possessions,pointMade,turnover,shotAttempt,shotMade,shot3Attempt,shot3Made,ftAttempt,ftMade,ftTimes,shotFoul,score,poss_pnrbh,pts_pnrbh,poss_roll,pts_roll,poss_trans,pts_trans,poss_iso,pts_iso,poss_post,pts_post,poss_spot,pts_spot,poss_putback,pts_putback,poss_cut,pts_cut,poss_handoff,pts_handoff,poss_offscreen,pts_offscreen,poss_misc,pts_misc
+6a99195d287fd24d9b55fba1,Quincy Olivari,3,68,87,7,53,28,32,15,19,16,11,10,35,24,26,,,13,21,7,3,,,13,24,1,2,1,2,3,7,4,2,2,0
+6a99195d287fd24d9b55fb9e,Charlie C.Brown,3,43,39,12,26,12,12,6,10,9,5,3,17,11,5,,,8,17,5,0,,,10,11,1,0,3,2,3,4,,,2,0
+66d41de0c8fcce5ed2276c64,Jordan Bayehe,2,19,24,0,17,10,3,1,5,3,3,2,12,1,0,2,0,3,6,,,2,2,5,5,3,6,3,5,,,,,,
+6a99195d287fd24d9b55fb9f,Alessandro Bertini,3,15,16,1,13,5,9,4,2,2,1,1,6,3,4,,,1,0,,,,,8,12,,,1,0,1,0,1,0,,
+6a991a88287fd24d9b55fba2,Isaiah Bigelow,3,25,19,3,21,7,13,4,2,1,1,1,8,,,7,5,3,0,,,,,8,6,1,2,2,3,2,3,,,2,0
+6ac537f01b03897b1dbd1595,Mansour Bayo,2,3,3,0,2,1,0,0,2,1,1,0,2,,,,,1,0,,,,,,,,,1,2,,,,,1,1
+6a9bc36562fdbb8900fd3be7,Darius D.Brown,3,38,29,12,20,8,9,0,14,13,7,5,14,11,5,,,9,9,7,7,,,2,2,,,1,2,4,0,,,4,4
+54458277300969b132ff1b75,Toto Forray,2,5,4,3,1,1,0,0,2,2,1,0,2,,,,,1,0,,,1,0,,,,,,,2,2,,,1,2
+68bcc008ac6156e28b1ab86e,Jose Medina Bouza,1,1,2,0,1,1,0,0,0,0,0,0,1,,,1,2,,,,,,,,,,,,,,,,,,
+67c377c26615be13b9b1ed84,Papa Cheikh Niang,3,22,25,1,18,9,6,3,6,4,3,3,11,3,5,1,0,7,4,1,3,,,5,7,1,2,,,2,2,1,2,1,0
+66d41cc4c8fcce5ed2269417,Selom Mawugbe,3,16,13,4,10,6,0,0,4,1,2,1,7,1,0,4,2,2,4,,,3,1,,,2,4,1,2,,,,,3,0

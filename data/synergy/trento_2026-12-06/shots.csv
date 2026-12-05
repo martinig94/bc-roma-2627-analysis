@@ -1,0 +1,570 @@
+date,game,period,clock,player,play_type,shot_type,zone,made,description
+2026-11-21,Napoli Basket@Trento,4,0:01,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,4,0:40,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,0:53,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,1:42,Quincy Olivari,Isolation,To basket,Paint,1,8 Quincy Olivari > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,4,2:17,Alessandro Bertini,Spot Up,"Guarded, 3PT",Wing 3,1,5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,4,3:08,Papa Cheikh Niang,Spot Up,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,3:56,Papa Cheikh Niang,Transition,To basket,Paint,1,7 Papa Cheikh Niang > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,4,4:14,Charlie C.Brown,Spot Up,"Dribble jumper, 3PT",Corner 3,1,4 Charlie C.Brown > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,4,4:57,Charlie C.Brown,Transition,"Open, 3PT",Corner 3,1,4 Charlie C.Brown > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,4,5:59,Charlie C.Brown,Transition,"Open, 3PT",Wing 3,1,4 Charlie C.Brown > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,4,6:27,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,6:41,Darius D.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,6:58,Alessandro Bertini,Other,"Open, mid-range",Mid-range,0,5 Alessandro Bertini > Hand Off > From Dribble > Right > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,4,7:41,Charlie C.Brown,Spot Up,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,4,8:11,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,4,8:49,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,4,9:28,Quincy Olivari,Transition,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,3,0:26,Charlie C.Brown,P&R Ball Handler,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,3,1:54,Darius D.Brown,Transition,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,3,2:16,Isaiah Bigelow,P&R Roll Man,To basket,Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,3,2:28,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,3,4:21,Quincy Olivari,Spot Up,"Open, 3PT",Corner 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,3,4:59,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,3,5:31,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,3,6:00,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,3,6:00,Quincy Olivari,Transition,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,3,6:31,Quincy Olivari,Transition,To basket,Paint,1,8 Quincy Olivari > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,3,7:25,Papa Cheikh Niang,Off Screen,"Open, mid-range",Mid-range,1,7 Papa Cheikh Niang > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,3,7:27,Papa Cheikh Niang,Transition,To basket,Paint,0,7 Papa Cheikh Niang > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,3,7:53,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,3,8:40,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,3,9:13,Charlie C.Brown,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,3,9:49,Alessandro Bertini,Off Screen,"Guarded, 3PT",Wing 3,0,5 Alessandro Bertini > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,2,0:45,Quincy Olivari,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,2,1:07,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-21,Napoli Basket@Trento,2,1:42,Quincy Olivari,Spot Up,"Open, 3PT",Corner 3,1,0 Darius D.Brown > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,2,2:49,Quincy Olivari,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,2,3:28,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,2,4:22,Selom Mawugbe,Transition,To basket,Paint,1,21 Selom Mawugbe > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,2,4:54,Charlie C.Brown,Spot Up,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,2,5:16,Isaiah Bigelow,P&R Roll Man,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,2,6:53,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,2,7:16,Mansour Bayo,Cut,To basket,Paint,1,15 Mansour Bayo > Cut > Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,2,7:24,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Top > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,2,7:53,Alessandro Bertini,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Side > Split > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,2,8:39,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Corner 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,2,9:18,Darius D.Brown,Isolation,To basket,Paint,1,0 Darius D.Brown > ISO > Top > Drives Left > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,1,0:42,Charlie C.Brown,P&R Ball Handler,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-21,Napoli Basket@Trento,1,1:14,Charlie C.Brown,Cut,To basket,Paint,1,10 Toto Forray > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Cut > Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,1,2:04,Quincy Olivari,Spot Up,"Open, 3PT",Wing 3,0,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,1,2:35,Isaiah Bigelow,Other,"Guarded, 3PT",Wing 3,1,24 Isaiah Bigelow > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,1,,Darius D.Brown,Other,To basket,Paint,1,0 Darius D.Brown > No Play Type > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,1,3:13,Quincy Olivari,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts Foul > 1 Pts
+2026-11-21,Napoli Basket@Trento,1,3:25,Isaiah Bigelow,Transition,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,1,3:49,Toto Forray,Other,To basket,Paint,1,10 Toto Forray > Hand Off > From Dribble > Right > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,1,4:46,Papa Cheikh Niang,Spot Up,To basket,Paint,1,7 Papa Cheikh Niang > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-11-21,Napoli Basket@Trento,1,5:46,Papa Cheikh Niang,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-21,Napoli Basket@Trento,1,6:53,Quincy Olivari,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,1,8:10,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,1,8:48,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-21,Napoli Basket@Trento,1,8:57,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,1:15,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,2:01,Charlie C.Brown,Cut,To basket,Paint,0,0 Darius D.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Cut > Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,2:29,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,3:08,Quincy Olivari,Transition,"Open, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,3:53,Quincy Olivari,Other,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > Hand Off > From Stationary > Right > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts Foul > 1 Pts
+2026-11-15,Virtus Bologna@Trento,4,4:07,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Wing 3,0,5 Alessandro Bertini > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,4:26,Darius D.Brown,P&R Ball Handler,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,4:54,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,5:16,Papa Cheikh Niang,Offensive Rebounds (Put Backs),To basket,Paint,1,7 Papa Cheikh Niang > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,5:16,Alessandro Bertini,P&R Ball Handler,To basket,Mid-range,0,5 Alessandro Bertini > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,5:29,Quincy Olivari,Transition,To basket,Paint,0,8 Quincy Olivari > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,6:01,Papa Cheikh Niang,Isolation,"Dribble jumper, 3PT",Corner 3,1,7 Papa Cheikh Niang > ISO > Right > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,6:45,Alessandro Bertini,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,8:33,Isaiah Bigelow,P&R Roll Man,"Open, 3PT",Top 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,4,9:09,Charlie C.Brown,Offensive Rebounds (Put Backs),To basket,Paint,0,4 Charlie C.Brown > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,4,9:09,Isaiah Bigelow,P&R Roll Man,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,3,0:24,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,3,0:49,Jordan Bayehe,P&R Roll Man,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,1:38,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,2:07,Papa Cheikh Niang,P&R Roll Man,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > P&R Roll Man > Slips the Pick > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,2:41,Papa Cheikh Niang,Other,"Dribble jumper, short (<17 ft)",Mid-range,0,7 Papa Cheikh Niang > Hand Off > From Dribble > Top > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,3:48,Jordan Bayehe,Other,To basket,Paint,1,26 Jordan Bayehe > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,3:56,Darius D.Brown,Other,"Open, 3PT",Corner 3,0,0 Darius D.Brown > Hand Off > From Stationary > Right > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,3,4:37,Darius D.Brown,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,1,0 Darius D.Brown > ISO > Top > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,6:41,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,3,7:00,Papa Cheikh Niang,Spot Up,"Dribble jumper, short (<17 ft)",Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,7:27,Selom Mawugbe,Cut,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > Cut > Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,3,8:12,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,3,8:45,Alessandro Bertini,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,5 Alessandro Bertini > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,0:03,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,0:35,Selom Mawugbe,Transition,To basket,Paint,1,21 Selom Mawugbe > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,1:21,Alessandro Bertini,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,1:48,Selom Mawugbe,Other,To basket,Paint,0,21 Selom Mawugbe > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,2:16,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,3:36,Quincy Olivari,Spot Up,"Open, 3PT",Corner 3,0,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,3:40,Selom Mawugbe,P&R Roll Man,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,4:33,Jordan Bayehe,Other,Other,Mid-range,0,26 Jordan Bayehe > Post-Up > Left Block > Face-up > Jumper > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,4:48,Jordan Bayehe,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,5:16,Papa Cheikh Niang,P&R Ball Handler,To basket,Paint,1,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,6:07,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,6:39,Jordan Bayehe,Offensive Rebounds (Put Backs),To basket,Paint,1,26 Jordan Bayehe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,6:39,Mansour Bayo,Transition,To basket,Paint,0,15 Mansour Bayo > Transition > First Middle > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,7:09,Jordan Bayehe,Cut,To basket,Paint,1,4 Charlie C.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,7:42,Quincy Olivari,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,8:28,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,2,8:39,Isaiah Bigelow,P&R Roll Man,"Open, mid-range",Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Slips the Pick > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,9:21,Jordan Bayehe,Transition,To basket,Paint,1,26 Jordan Bayehe > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,2,9:52,Quincy Olivari,Off Screen,To basket,Paint,0,8 Quincy Olivari > Off Screen > To Shooter's Right > Straight > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,0:42,Quincy Olivari,Cut,To basket,Paint,1,8 Quincy Olivari > Cut > Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,1:17,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Top 3,0,26 Jordan Bayehe > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,1,1:58,Isaiah Bigelow,P&R Roll Man,"Guarded, mid-range",Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Medium/17' to <3p > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,2:49,Isaiah Bigelow,Other,"Guarded, 3PT",Top 3,0,24 Isaiah Bigelow > Hand Off > From Dribble > Top > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,1,3:27,Darius D.Brown,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,4:04,Isaiah Bigelow,Offensive Rebounds (Put Backs),To basket,Paint,1,24 Isaiah Bigelow > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,4:04,Darius D.Brown,Isolation,"Dribble jumper, mid-range",Mid-range,0,0 Darius D.Brown > ISO > Top > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,5:08,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,1,5:45,Charlie C.Brown,Spot Up,"Dribble jumper, short (<17 ft)",Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,6:43,Jordan Bayehe,P&R Ball Handler,To basket,Paint,0,26 Jordan Bayehe > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,7:24,Charlie C.Brown,Spot Up,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-15,Virtus Bologna@Trento,1,8:08,Darius D.Brown,Other,"Open, 3PT",Corner 3,0,0 Darius D.Brown > Hand Off > From Stationary > Left > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,1,8:12,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Top 3,0,4 Charlie C.Brown > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-15,Virtus Bologna@Trento,1,8:34,Jordan Bayehe,Transition,To basket,Paint,1,26 Jordan Bayehe > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-08,Trento@Milano,4,0:02,Darius D.Brown,Other,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,4,0:07,Darius D.Brown,Cut,To basket,Paint,1,0 Darius D.Brown > Cut > Basket > Make 2 Pts
+2026-11-08,Trento@Milano,4,0:39,Darius D.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > ISO > Top > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,4,1:26,Quincy Olivari,Transition,To basket,Paint,0,8 Quincy Olivari > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,4,1:56,Quincy Olivari,Transition,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Left Wing > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,4,2:56,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Top > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,4,3:34,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-08,Trento@Milano,4,5:21,Jordan Bayehe,Transition,To basket,Paint,1,26 Jordan Bayehe > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-08,Trento@Milano,4,5:56,Charlie C.Brown,Isolation,To basket,Paint,0,4 Charlie C.Brown > ISO > Top > Drives Left > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,4,6:39,Isaiah Bigelow,Cut,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Basket > Make 2 Pts
+2026-11-08,Trento@Milano,4,7:34,Papa Cheikh Niang,Transition,"Open, 3PT",Top 3,0,7 Papa Cheikh Niang > Transition > Trailer > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,4,8:09,Darius D.Brown,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-08,Trento@Milano,4,9:37,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,0,21 Selom Mawugbe > Post-Up > Flash Middle > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,3,0:52,Papa Cheikh Niang,Transition,To basket,Paint,0,7 Papa Cheikh Niang > Transition > First Middle > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,3,1:14,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,3,2:41,Alessandro Bertini,Spot Up,"Guarded, 3PT",Wing 3,1,5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,3,3:07,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,3,3:56,Charlie C.Brown,Transition,"Dribble jumper, 3PT",Wing 3,1,4 Charlie C.Brown > Transition > Ballhandler > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,3,4:28,Alessandro Bertini,Spot Up,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,3,5:44,Jordan Bayehe,Offensive Rebounds (Put Backs),To basket,Paint,1,26 Jordan Bayehe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-08,Trento@Milano,3,5:44,Isaiah Bigelow,P&R Roll Man,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,3,6:21,Isaiah Bigelow,Spot Up,"Dribble jumper, 3PT",Top 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,3,7:54,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,3,8:28,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,3,8:49,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,1:02,Isaiah Bigelow,Spot Up,"Dribble jumper, 3PT",Wing 3,0,24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,1:50,Papa Cheikh Niang,Transition,To basket,Paint,0,7 Papa Cheikh Niang > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,2,2:09,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,2:33,Jordan Bayehe,Cut,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,2,3:02,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,3:33,Jordan Bayehe,Spot Up,"Open, 3PT",Wing 3,1,26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,2,3:38,Selom Mawugbe,P&R Roll Man,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,2,3:57,Jordan Bayehe,Spot Up,"Open, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,4:28,Quincy Olivari,Spot Up,"Open, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,2,5:06,Quincy Olivari,Other,To basket,Paint,0,8 Quincy Olivari > Hand Off > From Dribble > Top > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,2,5:43,Quincy Olivari,Transition,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,6:30,Quincy Olivari,Offensive Rebounds (Put Backs),To basket,Paint,1,8 Quincy Olivari > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-08,Trento@Milano,2,6:30,Darius D.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,7:41,Jordan Bayehe,P&R Roll Man,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,2,8:13,Isaiah Bigelow,Spot Up,"Open, 3PT",Wing 3,1,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,2,8:58,Quincy Olivari,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,2,9:47,Quincy Olivari,Other,"Open, 3PT",Wing 3,1,8 Quincy Olivari > Hand Off > From Dribble > Left > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,1,0:54,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,1,1:14,Isaiah Bigelow,Other,To basket,Paint,0,24 Isaiah Bigelow > No Play Type > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,1,2:08,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-08,Trento@Milano,1,2:37,Jordan Bayehe,Offensive Rebounds (Put Backs),To basket,Paint,1,26 Jordan Bayehe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-08,Trento@Milano,1,2:37,Alessandro Bertini,Cut,Other,Paint,0,5 Alessandro Bertini > Cut > Screen > Miss 2 Pts
+2026-11-08,Trento@Milano,1,3:06,Papa Cheikh Niang,Other,To basket,Paint,1,7 Papa Cheikh Niang > Hand Off > From Dribble > Right > To Basket > Make 2 Pts
+2026-11-08,Trento@Milano,1,3:59,Jordan Bayehe,Cut,To basket,Paint,1,26 Jordan Bayehe > Cut > Basket > Make 2 Pts Foul > 1 Pts
+2026-11-08,Trento@Milano,1,4:27,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-08,Trento@Milano,1,5:04,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-08,Trento@Milano,1,5:04,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,1,5:26,Quincy Olivari,Off Screen,"Dribble jumper, mid-range",Mid-range,1,8 Quincy Olivari > Off Screen > To Shooter's Left > Straight > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-08,Trento@Milano,1,5:53,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-08,Trento@Milano,1,6:27,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,4 Charlie C.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-08,Trento@Milano,1,6:54,Selom Mawugbe,P&R Roll Man,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-11-08,Trento@Milano,1,8:35,Charlie C.Brown,Transition,To basket,Paint,0,4 Charlie C.Brown > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-11-08,Trento@Milano,1,9:04,Selom Mawugbe,Other,Other,Paint,0,21 Selom Mawugbe > Post-Up > Flash Middle > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-11-08,Trento@Milano,1,9:35,Jose Medina Bouza,P&R Roll Man,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,4,0:16,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,4,0:43,Papa Cheikh Niang,Spot Up,"Open, 3PT",Wing 3,0,7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,1:15,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,4,1:43,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Corner 3,1,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,4,1:50,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Wing 3,0,5 Alessandro Bertini > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,2:35,Darius D.Brown,P&R Roll Man,"Dribble jumper, 3PT",Wing 3,1,24 Isaiah Bigelow > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 0 Darius D.Brown > P&R Roll Man > Slips the Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,4,3:05,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,4:21,Alessandro Bertini,Transition,"Open, 3PT",Corner 3,0,5 Alessandro Bertini > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,4:47,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,4,4:54,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,4,5:39,Quincy Olivari,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,4,5:46,Quincy Olivari,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,4,6:10,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,6:45,Toto Forray,Offensive Rebounds (Put Backs),Put-back attempt,Paint,1,10 Toto Forray > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,4,6:45,Quincy Olivari,Off Screen,"Guarded, 3PT",Corner 3,0,8 Quincy Olivari > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,6:45,Darius D.Brown,P&R Ball Handler,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,4,7:15,Toto Forray,Spot Up,"Guarded, 3PT",Wing 3,0,10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,8:12,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,8:58,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,4,9:54,Papa Cheikh Niang,Transition,To basket,Paint,1,7 Papa Cheikh Niang > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,3,0:15,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,1:49,Papa Cheikh Niang,Spot Up,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,3,2:25,Jordan Bayehe,P&R Roll Man,"Guarded, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,2:53,Jordan Bayehe,P&R Roll Man,To basket,Paint,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Slips the Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,3,3:39,Darius D.Brown,Spot Up,"Open, 3PT",Top 3,0,0 Darius D.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,3:50,Alessandro Bertini,Transition,"Open, 3PT",Top 3,0,5 Alessandro Bertini > Transition > Trailer > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,4:31,Isaiah Bigelow,Transition,To basket,Paint,1,24 Isaiah Bigelow > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,3,5:16,Darius D.Brown,Spot Up,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > ISO > Right > Drives Left > Defense Commits > Ball Delivered > 0 Darius D.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,5:32,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,0,0 Darius D.Brown > ISO > Top > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,5:45,Quincy Olivari,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,6:31,Quincy Olivari,Isolation,To basket,Paint,1,8 Quincy Olivari > ISO > Top > Drives Right > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-01,Maxima Roma@Trento,3,6:59,Quincy Olivari,Off Screen,"Guarded, 3PT",Top 3,1,8 Quincy Olivari > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,3,7:29,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,7:53,Selom Mawugbe,Transition,To basket,Paint,1,21 Selom Mawugbe > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,3,8:24,Jose Medina Bouza,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,3,8:56,Selom Mawugbe,Cut,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > Cut > Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,3,9:31,Charlie C.Brown,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,2,1:19,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,2,1:50,Papa Cheikh Niang,Transition,"Open, 3PT",Wing 3,0,7 Papa Cheikh Niang > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,2,3:01,Jordan Bayehe,P&R Roll Man,To basket,Paint,1,24 Isaiah Bigelow > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,2,3:54,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,2,4:01,Charlie C.Brown,Transition,To basket,Paint,0,4 Charlie C.Brown > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,2,4:21,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,2,6:01,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Wing 3,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,2,6:36,Papa Cheikh Niang,Other,"Open, 3PT",Top 3,1,7 Papa Cheikh Niang > Hand Off > From Dribble > Left > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,2,7:12,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,2,8:04,Papa Cheikh Niang,Spot Up,To basket,Paint,1,24 Isaiah Bigelow > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,2,8:37,Darius D.Brown,P&R Ball Handler,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,2,9:14,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,2,9:14,Darius D.Brown,P&R Ball Handler,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,2,9:44,Isaiah Bigelow,Cut,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,1,0:02,Alessandro Bertini,Transition,"Guarded, 3PT",Wing 3,0,5 Alessandro Bertini > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,0:29,Alessandro Bertini,Transition,"Dribble jumper, short (<17 ft)",Mid-range,0,5 Alessandro Bertini > Transition > Left Wing > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,1,1:05,Isaiah Bigelow,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,1,2:24,Toto Forray,P&R Ball Handler,To basket,Mid-range,0,10 Toto Forray > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,1,3:12,Isaiah Bigelow,Cut,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Basket > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,1,3:45,Charlie C.Brown,Cut,To basket,Paint,1,4 Charlie C.Brown > Cut > Basket > Make 2 Pts
+2026-11-01,Maxima Roma@Trento,1,4:16,Quincy Olivari,Transition,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,4:37,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-01,Maxima Roma@Trento,1,5:18,Toto Forray,Spot Up,"Guarded, 3PT",Corner 3,0,8 Quincy Olivari > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,6:13,Jose Medina Bouza,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-01,Maxima Roma@Trento,1,7:20,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,8:25,Charlie C.Brown,Transition,"Guarded, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,9:01,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-01,Maxima Roma@Trento,1,9:36,Jordan Bayehe,P&R Roll Man,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,0:26,Charlie C.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Leak Outs > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,0:12,Quincy Olivari,Transition,To basket,Paint,1,8 Quincy Olivari > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,4,0:37,Quincy Olivari,Transition,"Open, 3PT",Corner 3,1,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,4,1:03,Isaiah Bigelow,Transition,"Dribble jumper, 3PT",Wing 3,0,24 Isaiah Bigelow > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,1:29,Darius D.Brown,Spot Up,To basket,Mid-range,0,0 Darius D.Brown > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,1:59,Quincy Olivari,Spot Up,"Open, 3PT",Corner 3,0,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,2:18,Papa Cheikh Niang,Cut,Other,Mid-range,0,7 Papa Cheikh Niang > Cut > Flash > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,2:33,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,3:08,Quincy Olivari,Off Screen,To basket,Mid-range,0,8 Quincy Olivari > Off Screen > To Shooter's Left > Flare > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,3:36,Charlie C.Brown,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,4:11,Quincy Olivari,Transition,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Left Wing > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,4,5:01,Jordan Bayehe,Spot Up,To basket,Paint,1,26 Jordan Bayehe > Spot-Up > Drives Straight > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,4,5:27,Jordan Bayehe,Cut,To basket,Mid-range,0,26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,5:33,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,6:11,Jose Medina Bouza,P&R Roll Man,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,6:39,Charlie C.Brown,Spot Up,"Open, 3PT",Corner 3,1,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,4,6:47,Charlie C.Brown,Spot Up,To basket,Paint,0,4 Charlie C.Brown > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,7:37,Isaiah Bigelow,Transition,To basket,Paint,1,24 Isaiah Bigelow > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,4,8:03,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,4,8:39,Isaiah Bigelow,Cut,Other,Mid-range,0,24 Isaiah Bigelow > Cut > Flash > Miss 2 Pts
+2026-10-24,Trento@Scafati,4,9:21,Charlie C.Brown,Cut,Other,Mid-range,0,4 Charlie C.Brown > Cut > Flash > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,0:15,Isaiah Bigelow,Cut,Other,Paint,1,24 Isaiah Bigelow > Cut > Flash > Make 2 Pts
+2026-10-24,Trento@Scafati,3,0:32,Toto Forray,Offensive Rebounds (Put Backs),To basket,Paint,0,10 Toto Forray > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,0:32,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,3,1:08,Isaiah Bigelow,Cut,Other,Mid-range,0,24 Isaiah Bigelow > Cut > Flash > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,1:45,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,3,2:09,Selom Mawugbe,Transition,To basket,Paint,1,21 Selom Mawugbe > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,3,2:32,Isaiah Bigelow,Cut,Other,Mid-range,0,24 Isaiah Bigelow > Cut > Flash > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,2:51,Toto Forray,P&R Ball Handler,To basket,Mid-range,0,10 Toto Forray > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,3:25,Isaiah Bigelow,Cut,Other,Mid-range,1,24 Isaiah Bigelow > Cut > Flash > Make 2 Pts
+2026-10-24,Trento@Scafati,3,3:58,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,3,4:33,Jordan Bayehe,Cut,To basket,Paint,0,26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,3,4:59,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,3,6:00,Darius D.Brown,Other,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,3,6:54,Jordan Bayehe,Spot Up,"Guarded, 3PT",Top 3,1,0 Darius D.Brown > ISO > Right > Drives Right > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,3,8:13,Jose Medina Bouza,Spot Up,"Open, 3PT",Corner 3,0,30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,3,8:55,Quincy Olivari,Transition,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts Foul > 1 Pts
+2026-10-24,Trento@Scafati,3,,Quincy Olivari,Other,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,2,,Darius D.Brown,Transition,To basket,Paint,0,0 Darius D.Brown > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,2,1:13,Papa Cheikh Niang,P&R Ball Handler,To basket,Paint,1,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,2,2:25,Charlie C.Brown,P&R Ball Handler,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,2,2:51,Toto Forray,Spot Up,"Guarded, 3PT",Wing 3,0,10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,2,4:17,Quincy Olivari,Off Screen,"Open, 3PT",Top 3,0,8 Quincy Olivari > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,2,4:17,Papa Cheikh Niang,Offensive Rebounds (Put Backs),To basket,Paint,1,7 Papa Cheikh Niang > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,2,4:17,Quincy Olivari,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-24,Trento@Scafati,2,4:46,Isaiah Bigelow,Cut,To basket,Paint,1,24 Isaiah Bigelow > Cut > Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,2,5:14,Jordan Bayehe,Cut,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,2,6:15,Isaiah Bigelow,Spot Up,"Dribble jumper, mid-range",Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-24,Trento@Scafati,2,6:40,Isaiah Bigelow,Spot Up,"Open, 3PT",Corner 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,2,7:35,Papa Cheikh Niang,Transition,To basket,Paint,0,7 Papa Cheikh Niang > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-10-24,Trento@Scafati,2,8:59,Alessandro Bertini,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts Foul > 1 Pts
+2026-10-24,Trento@Scafati,2,9:40,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-24,Trento@Scafati,1,0:01,Alessandro Bertini,Spot Up,"Open, 3PT",Corner 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,1,0:37,Jordan Bayehe,P&R Roll Man,"Open, 3PT",Top 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,1,1:19,Papa Cheikh Niang,Off Screen,"Open, mid-range",Mid-range,0,7 Papa Cheikh Niang > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts
+2026-10-24,Trento@Scafati,1,3:11,Isaiah Bigelow,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,24 Isaiah Bigelow > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-24,Trento@Scafati,1,4:01,Papa Cheikh Niang,Transition,To basket,Paint,1,7 Papa Cheikh Niang > Transition > Leak Outs > To Basket > Make 2 Pts Foul > 0 Pts
+2026-10-24,Trento@Scafati,1,4:19,Toto Forray,Spot Up,"Guarded, mid-range",Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts
+2026-10-24,Trento@Scafati,1,4:53,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,1,5:17,Charlie C.Brown,Spot Up,"Open, 3PT",Corner 3,1,10 Toto Forray > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,1,6:42,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,1,6:55,Quincy Olivari,Transition,To basket,Paint,1,8 Quincy Olivari > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,1,8:13,Charlie C.Brown,Transition,"Dribble jumper, 3PT",Top 3,1,4 Charlie C.Brown > Transition > Ballhandler > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-24,Trento@Scafati,1,8:45,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-24,Trento@Scafati,1,9:38,Selom Mawugbe,Other,To basket,Paint,0,21 Selom Mawugbe > Post-Up > Flash Middle > Left Shoulder > No Dribble Move > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,4,0:19,Isaiah Bigelow,Spot Up,"Dribble jumper, mid-range",Mid-range,1,24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-18,Varese@Trento,4,0:37,Darius D.Brown,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,0,0 Darius D.Brown > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-18,Varese@Trento,4,,Quincy Olivari,Other,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,4,1:20,Quincy Olivari,Isolation,"Dribble jumper, 3PT",Top 3,1,8 Quincy Olivari > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,4,2:06,Charlie C.Brown,Spot Up,"Open, 3PT",Wing 3,0,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,4,2:48,Quincy Olivari,Transition,To basket,Paint,0,8 Quincy Olivari > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,4,3:18,Darius D.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,4,4:46,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,0,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,4,4:46,Quincy Olivari,Isolation,To basket,Paint,0,8 Quincy Olivari > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,4,5:55,Jordan Bayehe,Spot Up,"Open, 3PT",Wing 3,1,0 Darius D.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,4,6:36,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,4,8:39,Quincy Olivari,Spot Up,To basket,Paint,0,8 Quincy Olivari > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,3,0:54,Isaiah Bigelow,Offensive Rebounds (Put Backs),To basket,Paint,1,24 Isaiah Bigelow > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-18,Varese@Trento,3,1:08,Isaiah Bigelow,Spot Up,"Dribble jumper, mid-range",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-18,Varese@Trento,3,1:39,Selom Mawugbe,Other,To basket,Paint,1,21 Selom Mawugbe > Post-Up > Flash Middle > Post Pin > No Dribble Move > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,3,1:48,Papa Cheikh Niang,Spot Up,"Open, 3PT",Wing 3,0,7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,3,2:27,Jordan Bayehe,Spot Up,"Guarded, 3PT",Corner 3,1,4 Charlie C.Brown > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,3,2:52,Papa Cheikh Niang,Spot Up,To basket,Mid-range,0,21 Selom Mawugbe > Post-Up > Right Block > Post Pin > Dribble Move > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,3,3:33,Charlie C.Brown,P&R Ball Handler,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,3,4:17,Papa Cheikh Niang,P&R Ball Handler,To basket,Paint,1,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,3,5:13,Papa Cheikh Niang,Isolation,"Dribble jumper, 3PT",Top 3,0,7 Papa Cheikh Niang > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,3,5:51,Toto Forray,Spot Up,"Guarded, 3PT",Top 3,0,10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,3,6:15,Toto Forray,Spot Up,"Guarded, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,3,6:46,Darius D.Brown,Offensive Rebounds (Put Backs),Put-back attempt,Wing 3,0,0 Darius D.Brown > Offensive Rebound > Long > Scoring Attempt > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,3,6:46,Toto Forray,Spot Up,"Open, 3PT",Top 3,0,10 Toto Forray > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,3,7:46,Jose Medina Bouza,Spot Up,"Guarded, 3PT",Corner 3,1,0 Darius D.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,3,8:26,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,3,,Darius D.Brown,Other,"Open, mid-range",Mid-range,1,0 Darius D.Brown > No Play Type > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts
+2026-10-18,Varese@Trento,2,0:01,Isaiah Bigelow,Spot Up,"Dribble jumper, 3PT",Wing 3,1,24 Isaiah Bigelow > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,2,0:17,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,2,1:09,Isaiah Bigelow,Transition,To basket,Paint,1,24 Isaiah Bigelow > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,2,1:51,Federico Cattapan,Cut,To basket,Paint,1,0 Darius D.Brown > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 11 Federico Cattapan > Cut > Basket > Make 2 Pts
+2026-10-18,Varese@Trento,2,4:55,Jose Medina Bouza,Offensive Rebounds (Put Backs),To basket,Paint,0,30 Jose Medina Bouza > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,2,4:55,Charlie C.Brown,Transition,To basket,Paint,0,4 Charlie C.Brown > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,2,5:18,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,2,5:53,Quincy Olivari,Transition,To basket,Paint,1,8 Quincy Olivari > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,2,6:17,Toto Forray,Other,"Guarded, 3PT",Wing 3,0,10 Toto Forray > Hand Off > From Dribble > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,2,7:22,Isaiah Bigelow,Spot Up,"Open, 3PT",Top 3,0,4 Charlie C.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,2,7:51,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,1,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,2,,Papa Cheikh Niang,Other,To basket,Paint,1,7 Papa Cheikh Niang > No Play Type > To Basket > Make 2 Pts Foul > 0 Pts
+2026-10-18,Varese@Trento,2,9:23,Isaiah Bigelow,P&R Roll Man,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Pick and Pops > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,1,0:03,Papa Cheikh Niang,Off Screen,"Guarded, 3PT",Wing 3,0,7 Papa Cheikh Niang > Off Screen > To Shooter's Left > Flare > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,1,0:29,Darius D.Brown,Transition,To basket,Paint,0,0 Darius D.Brown > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,1,0:59,Darius D.Brown,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-18,Varese@Trento,1,1:34,Papa Cheikh Niang,Transition,To basket,Paint,1,7 Papa Cheikh Niang > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,2:13,Papa Cheikh Niang,Spot Up,To basket,Paint,1,7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,2:48,Isaiah Bigelow,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,24 Isaiah Bigelow > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-18,Varese@Trento,1,3:54,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,1,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-18,Varese@Trento,1,4:32,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Corner 3,0,4 Charlie C.Brown > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,1,5:24,Quincy Olivari,Offensive Rebounds (Put Backs),To basket,Paint,1,8 Quincy Olivari > Offensive Rebound > Long > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,5:24,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-18,Varese@Trento,1,6:49,Jordan Bayehe,Cut,Other,Mid-range,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Flash > Miss 2 Pts
+2026-10-18,Varese@Trento,1,7:16,Charlie C.Brown,Transition,To basket,Paint,0,4 Charlie C.Brown > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-18,Varese@Trento,1,7:28,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,8:04,Charlie C.Brown,Transition,To basket,Paint,1,4 Charlie C.Brown > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,9:13,Jordan Bayehe,Cut,To basket,Paint,1,26 Jordan Bayehe > Cut > Basket > Make 2 Pts
+2026-10-18,Varese@Trento,1,9:32,Charlie C.Brown,Other,To basket,Mid-range,0,4 Charlie C.Brown > Hand Off > From Dribble > Top > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,0:21,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,1:47,Darius D.Brown,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,1,0 Darius D.Brown > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-10,Trento@APU Udine,4,2:42,Papa Cheikh Niang,Spot Up,"Open, 3PT",Wing 3,1,0 Darius D.Brown > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,4,3:47,Quincy Olivari,Spot Up,To basket,Paint,1,8 Quincy Olivari > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-10,Trento@APU Udine,4,4:34,Quincy Olivari,Spot Up,"Dribble jumper, 3PT",Corner 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,4,5:00,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > ISO > Top > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,4,5:41,Darius D.Brown,Transition,To basket,Paint,0,0 Darius D.Brown > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,,Charlie C.Brown,Other,To basket,Paint,0,4 Charlie C.Brown > No Play Type > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,6:57,Federico Cattapan,Cut,To basket,Paint,0,11 Federico Cattapan > Cut > Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,7:22,Federico Cattapan,Off Screen,"Guarded, 3PT",Corner 3,0,11 Federico Cattapan > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,4,7:25,Charlie C.Brown,Cut,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Cut > Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,7:54,Federico Cattapan,Cut,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Federico Cattapan > Cut > Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,4,8:41,Federico Cattapan,Transition,"Open, 3PT",Corner 3,1,11 Federico Cattapan > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,4,9:10,Isaiah Bigelow,Cut,To basket,Paint,1,24 Isaiah Bigelow > Cut > Basket > Make 2 Pts
+2026-10-10,Trento@APU Udine,4,9:18,Quincy Olivari,Off Screen,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Off Screen > To Shooter's Right > Flare > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,3,,Darius D.Brown,Other,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,3,0:56,Darius D.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,1,0 Darius D.Brown > ISO > Right > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,3,1:37,Papa Cheikh Niang,Other,"Guarded, 3PT",Wing 3,0,7 Papa Cheikh Niang > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,3,1:59,Jordan Bayehe,Other,Other,Paint,0,26 Jordan Bayehe > Post-Up > Left Block > Left Shoulder > Dribble Move > To Up and Under > Miss 2 Pts
+2026-10-10,Trento@APU Udine,3,2:36,Isaiah Bigelow,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,24 Isaiah Bigelow > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-10,Trento@APU Udine,3,3:18,Charlie C.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,3,4:27,Isaiah Bigelow,Cut,Other,Mid-range,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Flash > Make 2 Pts
+2026-10-10,Trento@APU Udine,3,5:33,Quincy Olivari,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-10,Trento@APU Udine,3,6:58,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,1,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,3,8:13,Darius D.Brown,Spot Up,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 Darius D.Brown > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,0:46,Quincy Olivari,Spot Up,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-10,Trento@APU Udine,2,1:16,Darius D.Brown,Spot Up,To basket,Paint,0,0 Darius D.Brown > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,2,1:27,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,2:10,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-10,Trento@APU Udine,2,2:15,Jordan Bayehe,P&R Roll Man,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,2:41,Quincy Olivari,Spot Up,"Open, 3PT",Wing 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,3:44,Darius D.Brown,Other,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > Hand Off > From Dribble > Top > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,4:33,Charlie C.Brown,Cut,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Cut > Basket > Make 2 Pts
+2026-10-10,Trento@APU Udine,2,5:15,Toto Forray,P&R Ball Handler,"Guarded, 3PT",Wing 3,0,10 Toto Forray > P&R Ball Handler > Right P&R > Baseline > Takes Early Jump Shot > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,5:34,Antonio Barra,Transition,"Guarded, 3PT",Corner 3,0,12 Antonio Barra > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,6:07,Quincy Olivari,Transition,"Open, 3PT",Corner 3,1,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,2,6:32,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,7:17,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,2,7:37,Papa Cheikh Niang,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,0,7 Papa Cheikh Niang > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-10,Trento@APU Udine,2,7:37,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,8:09,Papa Cheikh Niang,Spot Up,"Guarded, 3PT",Corner 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,2,9:09,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,0:03,Papa Cheikh Niang,Offensive Rebounds (Put Backs),To basket,Paint,0,7 Papa Cheikh Niang > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,1,0:03,Federico Cattapan,Spot Up,"Open, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Federico Cattapan > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,1,0:52,Isaiah Bigelow,P&R Roll Man,"Guarded, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,1:38,Isaiah Bigelow,Spot Up,"Open, 3PT",Wing 3,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,2:04,Charlie C.Brown,P&R Ball Handler,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-10,Trento@APU Udine,1,3:06,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,1,3:38,Charlie C.Brown,Spot Up,"Dribble jumper, 3PT",Top 3,1,4 Charlie C.Brown > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,3:45,Charlie C.Brown,P&R Ball Handler,To basket,Paint,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,1,4:02,Selom Mawugbe,Cut,To basket,Paint,1,21 Selom Mawugbe > Cut > Basket > Make 2 Pts Foul > 0 Pts
+2026-10-10,Trento@APU Udine,1,4:11,Selom Mawugbe,Cut,To basket,Paint,0,0 Darius D.Brown > ISO > Left > Drives Right > Defense Commits > Ball Delivered > 21 Selom Mawugbe > Cut > Basket > Miss 2 Pts
+2026-10-10,Trento@APU Udine,1,4:58,Quincy Olivari,Transition,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Left Wing > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,5:11,Quincy Olivari,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,8 Quincy Olivari > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-10,Trento@APU Udine,1,6:25,Charlie C.Brown,Spot Up,"Dribble jumper, short (<17 ft)",Paint,0,4 Charlie C.Brown > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-10,Trento@APU Udine,1,7:12,Quincy Olivari,Other,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Hand Off > From Dribble > Top > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-10,Trento@APU Udine,1,7:41,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-10,Trento@APU Udine,1,9:24,Charlie C.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,,Darius D.Brown,Other,"Guarded, 3PT",Corner 3,0,0 Darius D.Brown > No Play Type > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,0:05,Quincy Olivari,Spot Up,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,0:37,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,4,1:04,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,1:31,Quincy Olivari,Other,To basket,Paint,1,8 Quincy Olivari > Hand Off > From Dribble > Top > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,2:34,Papa Cheikh Niang,Spot Up,To basket,Paint,0,7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,4,2:49,Darius D.Brown,Offensive Rebounds (Put Backs),To basket,Paint,1,0 Darius D.Brown > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts Foul > 0 Pts
+2026-10-03,Treviso@Trento,4,2:49,Quincy Olivari,Other,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Hand Off > From Dribble > Top > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,3:10,Papa Cheikh Niang,Cut,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Cut > Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,4:04,Charlie C.Brown,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-03,Treviso@Trento,4,4:18,Darius D.Brown,Isolation,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,4:48,Jose Medina Bouza,Other,To basket,Paint,0,30 Jose Medina Bouza > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-10-03,Treviso@Trento,4,,Jose Medina Bouza,Other,To basket,Paint,1,30 Jose Medina Bouza > No Play Type > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,5:51,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,4,6:10,Papa Cheikh Niang,Transition,"Open, 3PT",Wing 3,1,7 Papa Cheikh Niang > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,4,6:55,Isaiah Bigelow,Transition,To basket,Paint,1,24 Isaiah Bigelow > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,7:15,Isaiah Bigelow,Cut,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,4,7:57,Alessandro Bertini,Spot Up,"Guarded, 3PT",Corner 3,1,5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,4,8:33,Alessandro Bertini,Spot Up,"Open, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,4,9:10,Darius D.Brown,Spot Up,"Dribble jumper, 3PT",Top 3,1,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 0 Darius D.Brown > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,0:07,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,0,0 Darius D.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,3,0:54,Isaiah Bigelow,Transition,"Open, 3PT",Wing 3,1,24 Isaiah Bigelow > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,1:22,Alessandro Bertini,Transition,"Open, 3PT",Corner 3,1,5 Alessandro Bertini > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,1:31,Charlie C.Brown,Transition,"Open, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,3,2:02,Charlie C.Brown,P&R Ball Handler,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-03,Treviso@Trento,3,3:17,Darius D.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > Transition > First Middle > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,3,3:52,Jordan Bayehe,P&R Roll Man,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,3,4:14,Isaiah Bigelow,Transition,To basket,Paint,0,24 Isaiah Bigelow > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,3,4:37,Charlie C.Brown,Off Screen,"Guarded, mid-range",Mid-range,1,4 Charlie C.Brown > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Medium/17' to <3p > Make 2 Pts
+2026-10-03,Treviso@Trento,3,4:42,Charlie C.Brown,Transition,To basket,Paint,0,4 Charlie C.Brown > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,3,5:08,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,5:38,Isaiah Bigelow,Transition,To basket,Paint,0,24 Isaiah Bigelow > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,3,5:58,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,3,6:03,Jordan Bayehe,Cut,To basket,Paint,0,26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,3,6:34,Papa Cheikh Niang,Off Screen,"Guarded, 3PT",Top 3,1,7 Papa Cheikh Niang > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,7:20,Isaiah Bigelow,Cut,Other,Mid-range,1,8 Quincy Olivari > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Flash > Make 2 Pts
+2026-10-03,Treviso@Trento,3,8:04,Darius D.Brown,P&R Ball Handler,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,3,8:34,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Corner 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,3,8:55,Darius D.Brown,Other,"Open, 3PT",Corner 3,0,0 Darius D.Brown > Hand Off > From Stationary > Right > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,3,9:00,Quincy Olivari,Isolation,To basket,Paint,0,8 Quincy Olivari > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,3,9:14,Quincy Olivari,Other,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Hand Off > From Dribble > Top > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,0:04,Papa Cheikh Niang,Cut,To basket,Paint,1,0 Darius D.Brown > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Cut > Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,2,0:47,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,1:23,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,2,1:23,Papa Cheikh Niang,Spot Up,"Open, 3PT",Wing 3,0,7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,1:28,Jordan Bayehe,Cut,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,2:17,Jordan Bayehe,Spot Up,"Open, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,3:02,Selom Mawugbe,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Selom Mawugbe > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts Foul > 1 Pts
+2026-10-03,Treviso@Trento,2,3:02,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,4:21,Selom Mawugbe,P&R Roll Man,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,4:58,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,2,5:13,Darius D.Brown,P&R Ball Handler,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,5:56,Isaiah Bigelow,Offensive Rebounds (Put Backs),To basket,Paint,1,24 Isaiah Bigelow > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts Foul > 1 Pts
+2026-10-03,Treviso@Trento,2,5:56,Jordan Bayehe,Other,To basket,Paint,0,26 Jordan Bayehe > Post-Up > Flash Middle > Right Shoulder > No Dribble Move > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,6:18,Isaiah Bigelow,Cut,To basket,Paint,0,24 Isaiah Bigelow > Cut > Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,6:24,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Corner 3,0,24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,7:06,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,2,8:44,Papa Cheikh Niang,Offensive Rebounds (Put Backs),To basket,Paint,1,7 Papa Cheikh Niang > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,2,8:44,Jordan Bayehe,P&R Roll Man,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,2,9:17,Charlie C.Brown,Spot Up,"Guarded, 3PT",Top 3,0,4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,2,9:59,Jose Medina Bouza,Spot Up,"Guarded, 3PT",Corner 3,1,4 Charlie C.Brown > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,1,,Toto Forray,Other,"Dribble jumper, 3PT",Wing 3,0,10 Toto Forray > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,0:38,Jordan Bayehe,P&R Roll Man,To basket,Mid-range,0,7 Papa Cheikh Niang > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,1,1:01,Toto Forray,Other,To basket,Paint,0,10 Toto Forray > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-10-03,Treviso@Trento,1,1:13,Charlie C.Brown,Off Screen,"Dribble jumper, short (<17 ft)",Mid-range,0,4 Charlie C.Brown > Off Screen > To Shooter's Left > Straight > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-03,Treviso@Trento,1,1:40,Papa Cheikh Niang,Transition,"Open, 3PT",Wing 3,0,7 Papa Cheikh Niang > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,2:12,Charlie C.Brown,Transition,"Guarded, 3PT",Corner 3,0,4 Charlie C.Brown > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,2:36,Toto Forray,Spot Up,"Guarded, 3PT",Wing 3,1,10 Toto Forray > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,1,3:02,Selom Mawugbe,P&R Roll Man,To basket,Paint,1,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-03,Treviso@Trento,1,4:01,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,4:21,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Wing 3,0,4 Charlie C.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,5:19,Quincy Olivari,Spot Up,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-03,Treviso@Trento,1,6:11,Quincy Olivari,Spot Up,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,6:11,Darius D.Brown,P&R Ball Handler,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,1,6:11,Jordan Bayehe,Spot Up,"Guarded, 3PT",Top 3,0,5 Alessandro Bertini > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,6:12,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-03,Treviso@Trento,1,6:45,Alessandro Bertini,Spot Up,"Open, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,6:54,Quincy Olivari,Off Screen,"Open, 3PT",Corner 3,0,8 Quincy Olivari > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,7:27,Jordan Bayehe,Cut,Other,Mid-range,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Cut > Flash > Make 2 Pts
+2026-10-03,Treviso@Trento,1,8:21,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,8:35,Quincy Olivari,Other,"Guarded, 3PT",Wing 3,0,8 Quincy Olivari > Hand Off > From Dribble > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-03,Treviso@Trento,1,9:12,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,8 Quincy Olivari > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,0:19,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,4,0:43,Quincy Olivari,P&R Ball Handler,To basket,Paint,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,4,2:17,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,2:26,Charlie C.Brown,Spot Up,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,,Darius D.Brown,Other,To basket,Mid-range,0,0 Darius D.Brown > No Play Type > To Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,4,3:47,Quincy Olivari,Other,"Guarded, 3PT",Wing 3,1,8 Quincy Olivari > Hand Off > From Dribble > Left > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,4:29,Quincy Olivari,Spot Up,"Open, 3PT",Wing 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,4:49,Quincy Olivari,Spot Up,"Guarded, 3PT",Corner 3,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,5:25,Charlie C.Brown,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,6:48,Alessandro Bertini,P&R Ball Handler,To basket,Paint,1,5 Alessandro Bertini > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,4,8:08,Quincy Olivari,Transition,To basket,Paint,0,8 Quincy Olivari > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,4,8:31,Jose Medina Bouza,Spot Up,"Open, 3PT",Corner 3,1,30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,9:04,Quincy Olivari,Transition,"Open, 3PT",Wing 3,1,8 Quincy Olivari > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,4,9:28,Darius D.Brown,Spot Up,"Open, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 Darius D.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,0:17,Quincy Olivari,Isolation,To basket,Paint,0,8 Quincy Olivari > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,3,0:30,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,7 Papa Cheikh Niang > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,1:03,Isaiah Bigelow,Other,"Guarded, 3PT",Wing 3,0,24 Isaiah Bigelow > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,1:43,Papa Cheikh Niang,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,7 Papa Cheikh Niang > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,3:48,Isaiah Bigelow,Transition,"Open, 3PT",Wing 3,0,24 Isaiah Bigelow > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,4:58,Charlie C.Brown,Transition,"Open, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Trailer > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,6:08,Quincy Olivari,Transition,To basket,Paint,1,8 Quincy Olivari > Transition > First Middle > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,3,6:23,Darius D.Brown,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,3,6:42,Jordan Bayehe,Spot Up,"Open, 3PT",Corner 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,7:11,Darius D.Brown,Spot Up,"Open, 3PT",Corner 3,1,0 Darius D.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,7:47,Charlie C.Brown,Spot Up,To basket,Paint,1,0 Darius D.Brown > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > Drives Left > To Basket > Make 2 Pts Foul > 1 Pts
+2026-09-26,Trento@Reggio Emilia,3,8:16,Jordan Bayehe,Spot Up,"Open, 3PT",Corner 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,8:46,Selom Mawugbe,Transition,To basket,Paint,1,21 Selom Mawugbe > Transition > First Middle > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,3,9:05,Darius D.Brown,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,3,9:41,Charlie C.Brown,Spot Up,"Open, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,,Quincy Olivari,Other,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,0:32,Quincy Olivari,Spot Up,"Open, 3PT",Wing 3,0,5 Alessandro Bertini > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,1:05,Alessandro Bertini,Spot Up,"Open, 3PT",Wing 3,1,5 Alessandro Bertini > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,1:10,Alessandro Bertini,Spot Up,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Alessandro Bertini > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,1:45,Jordan Bayehe,P&R Roll Man,To basket,Paint,1,10 Toto Forray > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 26 Jordan Bayehe > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,2,2:28,Quincy Olivari,Spot Up,"Open, 3PT",Corner 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Quincy Olivari > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,3:03,Darius D.Brown,Transition,To basket,Paint,1,0 Darius D.Brown > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,2,3:20,Isaiah Bigelow,Spot Up,"Guarded, 3PT",Top 3,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,3:47,Charlie C.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,4 Charlie C.Brown > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,4:16,Charlie C.Brown,Spot Up,"Guarded, 3PT",Corner 3,1,0 Darius D.Brown > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 Charlie C.Brown > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,6:18,Papa Cheikh Niang,Spot Up,"Open, 3PT",Corner 3,1,7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,6:49,Papa Cheikh Niang,Spot Up,To basket,Mid-range,0,4 Charlie C.Brown > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,2,7:17,Alessandro Bertini,Transition,To basket,Paint,1,5 Alessandro Bertini > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,2,7:39,Quincy Olivari,Transition,"Guarded, 3PT",Corner 3,0,8 Quincy Olivari > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,7:59,Papa Cheikh Niang,Spot Up,"Open, 3PT",Corner 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Papa Cheikh Niang > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,,Alessandro Bertini,Other,"Dribble jumper, 3PT",Wing 3,0,5 Alessandro Bertini > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,2,9:23,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,2,9:31,Jose Medina Bouza,Spot Up,"Guarded, 3PT",Wing 3,0,10 Toto Forray > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 30 Jose Medina Bouza > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,,Quincy Olivari,Other,"Dribble jumper, 3PT",Top 3,0,8 Quincy Olivari > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,0:31,Quincy Olivari,P&R Ball Handler,To basket,Paint,1,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,1:38,Darius D.Brown,Transition,"Dribble jumper, 3PT",Wing 3,0,0 Darius D.Brown > Transition > Left Wing > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,2:37,Isaiah Bigelow,Spot Up,"Open, 3PT",Wing 3,1,10 Toto Forray > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,2:47,Isaiah Bigelow,Cut,To basket,Paint,0,0 Darius D.Brown > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 24 Isaiah Bigelow > Cut > Basket > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,4:10,Quincy Olivari,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,8 Quincy Olivari > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,5:46,Quincy Olivari,Other,"Dribble jumper, 3PT",Wing 3,1,8 Quincy Olivari > Hand Off > From Dribble > Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,6:14,Jordan Bayehe,Other,Other,Paint,0,26 Jordan Bayehe > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,6:49,Jordan Bayehe,Transition,To basket,Paint,1,26 Jordan Bayehe > Transition > First Middle > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,7:25,Darius D.Brown,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,0 Darius D.Brown > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,8:59,Jordan Bayehe,Transition,To basket,Paint,1,26 Jordan Bayehe > Transition > First Middle > To Basket > Make 2 Pts
+2026-09-26,Trento@Reggio Emilia,1,9:18,Jordan Bayehe,Transition,"Open, 3PT",Corner 3,1,26 Jordan Bayehe > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-26,Trento@Reggio Emilia,1,9:47,Selom Mawugbe,Cut,Other,Mid-range,0,8 Quincy Olivari > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Selom Mawugbe > Cut > Flash > Miss 2 Pts

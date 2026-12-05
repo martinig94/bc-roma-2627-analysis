@@ -1,0 +1,1203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf8f3">
+<title>Trento: strong wall, loose ball</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<!--
+HOW THIS PAGE WORKS
+- The text is written by hand in this file. Every chart is drawn by the script at the bottom from the JSON block "story-data".
+- Refresh the data with: python -m hudl.story_data "Dolomiti Energia Trentino" 2026-12-06 (it rewrites only that block; Hudl feed only).
+- Hand-entered numbers (EuroCup ranks, drives, player notes) are in the constants at the top of the script, with their source.
+-->
+<style>
+:root {
+  --bg: #faf8f3; --panel: #ffffff; --line: #e4dfd3; --text: #1a1a2e; --muted: #5a5e73;
+  --accent: #F2C300; --teal: #1a1a2e; --violet: #9aa0b4; --grey: #b9bcc8; --pale: #dcdde5;
+  --mark: linear-gradient(transparent 56%, var(--accent) 56%);
+  --serif: Merriweather, Georgia, serif; --sans: Roboto, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.5; overflow-x: hidden; }
+a { color: var(--text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+strong, .mark { font-weight: 700; color: var(--text); background: var(--mark) no-repeat 0 0 / 100% 100%; padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.card strong { background-size: 0 100%; transition: background-size .9s cubic-bezier(.2, .7, .2, 1) .25s; }
+.step.active .card strong { background-size: 100% 100%; }
+.kicker { font: 500 12px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+.progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 20; }
+.progress span { display: block; height: 100%; width: 0; background: var(--accent); }
+
+/* text blocks */
+.hero, .prose, .part { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+.hero h1 { font: 900 clamp(36px, 6.5vw, 60px)/1.1 var(--serif); margin: 0 0 20px; }
+.hero p, .prose p { font: 400 18px/1.7 var(--serif); margin: 0 0 18px; }
+.hero .scroll { font: 500 13px var(--sans); color: var(--muted); margin-top: 20px; animation: bob 1.8s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(6px); } }
+.tiles { display: flex; gap: 14px; flex-wrap: wrap; margin: 14px 0 6px; }
+.tile { flex: 1 1 150px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.tile b { display: block; width: fit-content; background: var(--mark); padding: 0 3px; font: 900 34px/1.1 var(--serif); color: var(--text); font-variant-numeric: tabular-nums; }
+.tile span { font: 400 13px/1.35 var(--sans); color: var(--muted); }
+.prose { padding-top: 10vh; padding-bottom: 10vh; }
+.part { max-width: none; margin: 12vh 0 6vh; padding: 9vh max(24px, calc(50% - 366px)); background: var(--text); color: #fff; }
+.part .kicker { color: var(--accent); }
+.part h2 { font: 900 clamp(28px, 4.6vw, 42px)/1.2 var(--serif); margin: 0 0 12px; }
+.part p.lead { font: 400 18px/1.65 var(--serif); color: #d5d7e0; margin: 0; }
+.keyline { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+/* scrolling text + fixed chart */
+.scrolly { display: grid; grid-template-columns: minmax(260px, 30%) 1fr; gap: 32px; max-width: 1500px; margin: 0 auto; padding: 0 24px; }
+.steps { padding-bottom: 30vh; }
+.step { min-height: 88vh; display: flex; align-items: center; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 26px rgba(26, 26, 46, .07); padding: 22px 24px; opacity: .3; transition: opacity .3s; }
+.step.active .card { opacity: 1; }
+.card p { font: 400 16px/1.65 var(--serif); margin: 0; }
+.card p + p { margin-top: 12px; }
+.card .short { font: 500 13px/1.5 var(--sans); color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+.card .short b { color: var(--text); letter-spacing: .1em; background: var(--mark); padding: 0 2px; }
+.kicker.who { display: flex; align-items: center; gap: 10px; }
+.kicker.who img, .face { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; background: #fff; flex: none; }
+.stage { position: sticky; top: 0; height: 100vh; }
+.stage figure { position: absolute; inset: 3vh 0; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transform: translateY(28px) scale(.96); transition: opacity .5s, visibility .5s, transform .6s cubic-bezier(.2, .7, .2, 1); }
+.stage figure.on { opacity: 1; visibility: visible; transform: none; }
+
+/* chart frame */
+.chart { width: min(660px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 26px rgba(26, 26, 46, .07); padding: 22px 26px; }
+.chart.wide { width: min(820px, 100%); }
+.chart h3 { font: 700 19px/1.3 var(--sans); margin: 0 0 4px; }
+.chart .sub { font: 400 13px/1.4 var(--sans); color: var(--muted); margin: 0 0 16px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font: 500 12px var(--sans); color: var(--muted); margin-bottom: 12px; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+.sw.ring { background: none; border: 2px solid var(--grey); }
+.teal { background: var(--teal); } .violet { background: var(--violet); } .amber { background: var(--accent); }
+.white { background: var(--text); } .grey { background: var(--grey); } .pale { background: var(--pale); color: var(--text) !important; }
+.red { background: repeating-linear-gradient(135deg, var(--panel) 0 4px, var(--violet) 4px 6px); box-shadow: inset 0 0 0 1.5px var(--violet); }
+
+/* animation: everything marked .g grows in when its chart is on screen */
+.g { transform: scaleX(0); transform-origin: left center; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.g.up { transform: scaleY(0); transform-origin: center bottom; }
+.rise > * { opacity: 0; transform: translateY(26px); transition: opacity .7s, transform .7s cubic-bezier(.2, .7, .2, 1); }
+.rise > :nth-child(2) { transition-delay: .12s; } .rise > :nth-child(3) { transition-delay: .24s; } .rise > :nth-child(4) { transition-delay: .36s; }
+.rise.seen > * { opacity: 1; transform: none; }
+.hero h1 span:nth-child(2), .hero h1 span:nth-child(3) { background: var(--mark); }
+.hero h1 span { display: inline-block; padding: 0 .08em; opacity: 0; transform: translateY(.6em) rotate(3deg); animation: word .7s cubic-bezier(.2, .7, .2, 1) forwards; }
+@keyframes word { to { opacity: 1; transform: none; } }
+.player .jersey { transition: transform 1s cubic-bezier(.2, .7, .2, 1), opacity 1s; transform: translateX(60px); opacity: 0; }
+.player.seen .jersey { transform: none; opacity: 1; }
+.player li { opacity: 0; transform: translateX(24px); transition: opacity .5s, transform .5s; }
+.player.seen li { opacity: 1; transform: none; }
+.player.seen li:nth-child(2) { transition-delay: .12s; } .player.seen li:nth-child(3) { transition-delay: .24s; }
+.player.seen ul.w li { transition-delay: .4s; } .player.seen ul.w li:nth-child(2) { transition-delay: .52s; } .player.seen ul.w li:nth-child(3) { transition-delay: .64s; }
+.rotation .cell { opacity: 0; transform: scale(.6); transition: opacity .4s, transform .4s, outline-color .2s; }
+.rotation.seen .cell { opacity: 1; transform: none; }
+.pop { opacity: 0; transform: translateY(14px) scale(.9); transition: opacity .5s, transform .5s; }
+.on .g, .seen .g, .on .pop, .seen .pop { transform: none; opacity: 1; }
+.dim { opacity: .28; }
+[data-key] { transition: opacity .3s; }
+
+/* results */
+.results { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; align-items: end; height: 250px; }
+.results .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; font: 500 11px/1.25 var(--sans); color: var(--muted); text-align: center; }
+.results .score { color: var(--text); font-weight: 700; font-size: 13px; margin-bottom: 4px; }
+.results .bar { width: 100%; border-radius: 4px 4px 0 0; position: relative; }
+.results .bar i { position: absolute; left: -3px; right: -3px; height: 4px; background: var(--accent); border-radius: 2px; }
+.results .opp { margin-top: 6px; color: var(--text); }
+
+/* ranks, rows of bars */
+.rank { margin-bottom: 12px; }
+.rank .name { font: 500 13px var(--sans); margin-bottom: 3px; }
+.track { position: relative; height: 18px; display: flex; align-items: center; }
+.track::before { content: ""; position: absolute; left: 0; right: 68px; height: 2px; background: var(--line); }
+.track .sw { position: absolute; margin: 0 0 0 -5px; transition: left 1s cubic-bezier(.2, .7, .2, 1); }
+.track .val { margin-left: auto; font: 500 12px var(--sans); color: var(--muted); width: 62px; text-align: right; }
+.axis { display: flex; justify-content: space-between; font: 400 11px var(--sans); color: var(--muted); padding-right: 68px; }
+.rows { display: grid; gap: 7px; font: 500 13px var(--sans); }
+.row { display: grid; grid-template-columns: var(--label, 150px) 1fr auto; gap: 10px; align-items: center; }
+.row .lab { display: flex; align-items: center; gap: 8px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.row .lab .face { width: 26px; height: 26px; }
+.row .bar { height: 20px; border-radius: 3px; min-width: 3px; }
+.row .num { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 92px; text-align: right; font-size: 12px; }
+.row .num b { color: var(--text); font-size: 13px; }
+.chip { display: inline-block; font: 700 11px/1 var(--sans); padding: 3px 6px; border-radius: 3px; background: var(--line); color: var(--text); margin-left: 6px; }
+.chip.good { background: var(--accent); } .chip.bad { background: none; box-shadow: inset 0 0 0 1px var(--violet); color: var(--muted); }
+.duel { display: grid; grid-template-columns: 1fr; gap: 3px; }
+[data-chart="compare"] .duel { gap: 7px; padding: 4px; }
+.row .num.vals { display: grid; gap: 7px; padding: 4px 0; line-height: 14px; min-width: 84px; }
+.duel .bar { height: 14px; }
+.bars { display: grid; grid-template-columns: 96px 1fr; gap: 8px 12px; align-items: center; font: 500 13px var(--sans); }
+.bars .bar { height: 22px; border-radius: 3px; display: flex; align-items: center; padding: 0 8px; min-width: max-content; color: var(--bg); font-weight: 700; white-space: nowrap; }
+.bars .group { grid-column: 1 / -1; color: var(--muted); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin-top: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 32px 1fr 40px; gap: 8px; align-items: center; font: 500 14px var(--sans); margin-bottom: 9px; }
+.pair span { display: flex; align-items: center; gap: 8px; }
+.pair .arrow { height: 3px; background: var(--accent); border-radius: 2px; position: relative; }
+.pair .arrow::after { content: ""; position: absolute; right: -2px; top: -4px; border: 5px solid transparent; border-left-color: var(--accent); }
+.pair b { font: 900 20px var(--serif); color: var(--text); text-align: right; }
+
+/* court */
+.courtbox { position: relative; width: min(100%, calc(74vh * 1.357)); margin: 0 auto; }
+svg.court { display: block; width: 100%; height: auto; }
+.court .l { fill: none; stroke: #c2bba8; stroke-width: 6; }
+.court .floor { fill: #f4f0e7; stroke: none; }
+.court .s { transform-box: fill-box; transform-origin: center; transform: scale(0); opacity: 0; transition: transform .35s, opacity .35s; }
+.court .s.in { fill: var(--teal); }
+.court .s.out { fill: none; stroke: var(--grey); stroke-width: 4; }
+.on .court .s, .seen .court .s { transform: none; opacity: .9; }
+.courtbox.zoom { overflow: hidden; border-radius: 8px; }
+.courtbox.zoom svg { transition: transform 1.3s cubic-bezier(.3, .6, .2, 1); transform-origin: 50% 15.6%; }
+[data-zoom="rim"] .courtbox.zoom svg { transform: scale(2.5); }
+[data-zoom="mid"] .courtbox.zoom svg { transform: scale(1.45); transform-origin: 50% 22%; }
+[data-zoom="rim"].on .court .s:not(.z-rim), [data-zoom="mid"].on .court .s:not(.z-mid) { opacity: .07; }
+.zoomnote { font: 700 13px var(--sans); color: var(--text); width: fit-content; margin: 10px auto 0; min-height: 20px; background: var(--mark); padding: 0 4px; }
+.zoomnote:empty { background: none; }
+.spot { position: absolute; transform: translate(-50%, -50%); text-align: center; font: 700 12px/1.2 var(--sans); width: 96px; }
+.spot img { display: block; margin: 0 auto 4px; width: clamp(44px, 9vh, 72px); height: clamp(44px, 9vh, 72px); border-radius: 50%; object-fit: cover; object-position: top; background: #fff; border: 3px solid var(--text); }
+.spot small { display: block; font: 400 11px var(--sans); color: var(--muted); }
+
+/* rotation */
+.rotation { max-width: 1100px; margin: 0 auto; padding: 2vh 24px 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.chips button { font: 500 12px var(--sans); color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 5px 12px; cursor: pointer; }
+.chips button.sel { background: var(--accent); border-color: var(--accent); color: var(--text); font-weight: 700; }
+.info { min-height: 46px; font: 400 14px/1.5 var(--sans); color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; }
+.info b { color: var(--text); }
+.qscroll { overflow-x: auto; }
+.q { display: grid; grid-template-columns: 34px repeat(10, minmax(58px, 1fr)); gap: 2px; margin-bottom: 14px; min-width: 640px; }
+.q .ql { font: 900 16px var(--serif); color: var(--text); display: flex; align-items: center; }
+.q .mh { font: 400 10px var(--sans); color: var(--muted); text-align: center; }
+.cell { border-radius: 3px; padding: 5px 2px; text-align: center; font: 700 11px/1.2 var(--sans); cursor: pointer; overflow: hidden; white-space: nowrap; transition: opacity .2s, outline-color .2s; outline: 2px solid transparent; outline-offset: -2px; }
+.cell small { display: block; font: 400 10px var(--sans); opacity: .85; }
+.qt { display: none; font: 900 18px var(--serif); color: var(--text); margin: 14px 0 6px; }
+.q .ql em { display: none; font: 700 11px var(--sans); font-style: normal; color: var(--muted); }
+.cell, .chips button { -webkit-tap-highlight-color: transparent; }
+.chart { transform-origin: top center; }
+.cell.same { outline-color: var(--accent); }
+.cell.same { outline-width: 3px; }
+.cell.pick { outline-color: var(--text); }
+.rotation.seen.focus .cell:not(.same) { opacity: .22; }
+
+/* players */
+.player { max-width: 1200px; margin: 0 auto; padding: 9vh 24px; display: grid; grid-template-columns: 240px minmax(300px, 1fr) 280px; gap: 24px; align-items: center; border-top: 1px solid var(--line); }
+.player .id { position: relative; }
+.player .jersey { position: absolute; top: -40px; right: 0; font: 900 120px/1 var(--serif); color: var(--line); z-index: 0; }
+.player .photo { position: relative; z-index: 1; width: 170px; height: 170px; border-radius: 50%; object-fit: cover; object-position: top; background: #fff; border: 4px solid var(--text); transition: transform .7s cubic-bezier(.2, .7, .2, 1), opacity .7s; transform: translateX(-40px); opacity: 0; }
+.player.seen .photo { transform: none; opacity: 1; }
+.player h3 { font: 900 32px/1.15 var(--serif); margin: 16px 0 4px; }
+.player .role { font: 500 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--teal); margin: 0 0 14px; }
+.player .hook { font: 400 16px/1.6 var(--serif); color: var(--text); margin: 0 0 16px; }
+.nums { display: flex; gap: 18px; }
+.shoot { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.shoot div { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 7px 8px; }
+.shoot span { display: block; font: 500 10px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.shoot b { display: block; font: 900 21px/1.25 var(--serif); color: var(--text); font-variant-numeric: tabular-nums; }
+.shoot small { display: block; font: 400 11px var(--sans); color: var(--muted); white-space: nowrap; }
+.nums div { font: 400 11px var(--sans); color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.nums b { display: block; font: 900 24px var(--serif); color: var(--text); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.player .map .cap { font: 400 12px var(--sans); color: var(--muted); text-align: center; margin: 8px 0 0; }
+.player h4 { font: 700 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; }
+.player h4.s { color: var(--text); } .player h4.w { color: var(--muted); margin-top: 20px; }
+.player ul { list-style: none; margin: 0; padding: 0; }
+.player li { font: 400 15px/1.5 var(--serif); padding: 8px 12px; margin-bottom: 6px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); color: var(--text); }
+.player ul.w li { border-left-color: var(--grey); }
+.player .know { font: 400 13px/1.5 var(--sans); color: var(--muted); margin-top: 14px; }
+.mixbar { display: flex; height: 18px; border-radius: 3px; overflow: hidden; gap: 2px; margin-top: 12px; }
+.mixbar i { font: 700 11px/18px var(--sans); font-style: normal; color: var(--bg); text-align: center; min-width: 4px; }
+
+/* scatter */
+.scatter { position: relative; width: min(100%, 68vh); aspect-ratio: 1; margin: 6px auto 26px; border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
+.scatter::before, .scatter::after { content: ""; position: absolute; background: var(--line); opacity: .6; }
+.scatter::before { left: 50%; top: 0; bottom: 0; width: 1px; } .scatter::after { top: 50%; left: 0; right: 0; height: 1px; }
+.scatter .pt { position: absolute; transform: translate(-50%, 50%); text-align: center; font: 500 10px var(--sans); transition: left 1s cubic-bezier(.2, .7, .2, 1), bottom 1s cubic-bezier(.2, .7, .2, 1); }
+.scatter .pt img { display: block; width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: top; background: #fff; border: 2px solid var(--teal); margin: 0 auto; }
+.scatter .pt:hover { z-index: 3; }
+.scatter .ax { position: absolute; font: 500 11px var(--sans); color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.scatter .ax.x { right: 0; bottom: -22px; } .scatter .ax.y { left: 6px; top: 0; }
+.scatter .quad { position: absolute; left: 54%; top: 6px; font: 700 11px var(--sans); color: var(--text); background: var(--mark); padding: 0 3px; }
+
+/* closing */
+.expect { max-width: 880px; margin: 0 auto; padding: 4vh 24px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.expect article { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.expect .n { font: 900 28px var(--serif); color: var(--text); width: fit-content; background: var(--mark); padding: 0 6px; }
+.expect h3 { font: 700 17px/1.3 var(--sans); margin: 6px 0 8px; }
+.expect p { font: 400 14.5px/1.6 var(--serif); margin: 0; color: var(--text); }
+.prose h3 { font: 700 20px var(--sans); margin: 34px 0 10px; }
+.prose li { font: 400 16px/1.65 var(--serif); margin-bottom: 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.links a { font: 500 14px var(--sans); text-decoration: none; border: 1px solid var(--line); border-radius: 20px; padding: 7px 16px; background: var(--panel); }
+.more { font: 500 13px var(--sans); }
+footer { max-width: 780px; margin: 0 auto; padding: 0 24px 60px; font: 400 12.5px/1.6 var(--sans); color: var(--muted); }
+
+/* Trento page: strip of results, split bars, on/off axis, court highlights */
+.strip { display: flex; gap: 3px; margin: 0 0 14px; }
+.strip i { flex: 1; font: 700 10px/20px var(--sans); font-style: normal; text-align: center; color: #fff; border-radius: 3px; }
+.strip i.red { color: var(--muted); }
+.split { display: flex; gap: 2px; }
+.bar.seg { display: flex; align-items: center; justify-content: center; font: 700 11px var(--sans); color: #fff; overflow: hidden; white-space: nowrap; min-width: 34px; }
+.sides { grid-column: 1 / -1; align-self: start; background: var(--panel); border: 1px solid var(--line); border-bottom: 3px solid var(--accent); border-radius: 10px; padding: 12px 20px; }
+.sides summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; font: 700 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+.sides summary::-webkit-details-marker { display: none; }
+.sides summary::after { content: "+"; font: 700 18px/1 var(--sans); color: var(--teal); }
+.sides[open] summary::after { content: "2"; }
+.sides summary small { display: block; font: 400 12px var(--sans); letter-spacing: 0; text-transform: none; color: var(--muted); margin-top: 2px; }
+.sides .head { margin-top: 12px; }
+.sides .head .legend { margin: 0; }
+.sides .block { border-top: 1px solid var(--line); margin-top: 0; padding-top: 12px; }
+.sides .block + .block { margin-top: 12px; }
+.sides .block h4 { color: var(--teal); }
+.halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px 40px; align-items: start; }
+.sides .row { --label: 44px !important; }
+.sides h5 { font: 500 12px var(--sans); color: var(--muted); margin: 0 0 6px; }
+.sides .know { margin: 8px 0 0; } .sides .know b { color: var(--text); font-weight: 500; }
+.sides .foot { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 12px; font-size: 12px; }
+.axis2 { display: grid; grid-template-columns: 1fr 1fr; }
+.axis2 .neg { display: flex; justify-content: flex-end; border-right: 2px solid var(--text); }
+.axis2 .neg .bar { transform-origin: right center; }
+.row .num small { color: var(--muted); font-size: 10px; }
+[data-zoom="three"].on .court .s:not(.z-arc):not(.z-corner), [data-zoom="corner"].on .court .s:not(.z-corner) { opacity: .07; }
+
+/* two competitions: one square per team; player card: shot zones and play types */
+.facegroup { font: 700 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 10px 0 6px; }
+.cmp { margin-bottom: 9px; }
+.cmp .name { font: 500 13px var(--sans); margin-bottom: 2px; }
+.ticks { display: grid; grid-template-columns: 54px 1fr 34px; gap: 8px; align-items: center; height: 16px; font: 400 11px var(--sans); color: var(--muted); }
+.ticks .sq { display: flex; gap: 2px; align-items: center; }
+.ticks .sq i { flex: 1; height: 9px; border-radius: 2px; background: var(--pale); }
+.ticks .sq i.me { height: 15px; background: var(--text); }
+.ticks b { color: var(--text); font-size: 12px; text-align: right; }
+.faceaxis { display: flex; justify-content: space-between; font: 400 11px var(--sans); color: var(--muted); padding: 0 42px 0 62px; }
+.player .map h4 { margin: 16px 0 8px; }
+.player .map .row .num { min-width: 0; }
+.plays { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 20px; }
+.plays div { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 6px; padding: 8px 10px; }
+.plays span { display: block; font: 700 10px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.plays b { display: block; font: 700 15px/1.3 var(--sans); margin: 3px 0 2px; }
+.plays small { font: 400 12px/1.4 var(--sans); color: var(--muted); }
+.rows .grp { font: 700 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.rows .grp:first-child { margin-top: 0; }
+
+.faces .track::before { right: 132px; }
+.faces .track .val { width: 124px; }
+.faces .track .val b { color: var(--text); }
+.faces + .axis { padding-right: 132px; }
+.faces .rank { margin-bottom: 8px; }
+
+/* assist pairs: where the pass comes from; the next six players, folded */
+.pair ul { grid-column: 1 / -1; list-style: none; margin: -4px 0 6px; padding: 0 0 8px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.pair li { font: 400 12px/1.4 var(--sans); color: var(--muted); }
+.pair li b { font: 700 12px var(--sans); color: var(--text); text-align: left; }
+.pair li.shot { flex-basis: 100%; }
+.nextsix { max-width: 1200px; margin: 0 auto; padding: 0 24px 6vh; }
+.nextsix > summary { cursor: pointer; list-style: none; width: fit-content; margin: 0 auto; font: 700 15px var(--sans); color: var(--text); background: var(--panel); border: 1px solid var(--line); border-bottom: 4px solid var(--accent); border-radius: 8px; padding: 12px 22px; }
+.nextsix > summary::-webkit-details-marker { display: none; }
+.nextsix > summary::after { content: " +"; }
+.nextsix[open] > summary::after { content: " \2212"; }
+.nextsix > summary small { display: block; font: 400 12px var(--sans); color: var(--muted); margin-top: 2px; }
+.nextsix .player { padding: 6vh 0; }
+.nextsix .player:first-of-type { border-top: 0; }
+.flag { font: 700 12px/1.4 var(--sans); color: var(--text); border: 1px dashed var(--text); border-radius: 6px; padding: 6px 10px; margin: 0 0 14px; }
+
+@media (max-width: 900px) {
+  .hero { min-height: 100vh; min-height: 100svh; padding: 0 20px; }
+  .hero p, .prose p, .part p.lead { font-size: 16.5px; }
+  .tiles { gap: 8px; } .tile { flex: 1 1 96px; padding: 10px 12px; } .tile b { font-size: 26px; } .tile span { font-size: 11.5px; }
+  .part { margin: 9vh 0 4vh; padding: 6vh 20px; }
+  .scrolly { display: flex; flex-direction: column; padding: 0; }
+  .stage { order: -1; flex: none; height: 54vh; height: 54svh; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 10px 18px -10px rgba(26, 26, 46, .35); }
+  .stage figure { inset: 8px 10px; justify-content: flex-start; }
+  .chart, .chart.wide { width: 100%; padding: 12px 14px; }
+  .chart h3 { font-size: 16px; } .chart .sub { font-size: 11.5px; line-height: 1.35; margin-bottom: 8px; }
+  .legend { gap: 12px; font-size: 11px; margin-bottom: 8px; }
+  .rank { margin-bottom: 4px; } .rank .name { font-size: 12px; margin: 0; } .track { height: 15px; } .track .val { font-size: 11px; }
+  .rows { gap: 4px; font-size: 12px; } .row { --label: 112px !important; gap: 6px; } .row .bar { height: 15px; } .row .lab .face { display: none; }
+  .row .num { min-width: 64px; font-size: 11px; } .row .num b { font-size: 12px; } .chip { margin-left: 4px; padding: 2px 4px; font-size: 10px; }
+  .duel .bar { height: 9px; }
+  .results { height: 190px; gap: 4px; } .results .col { font-size: 9.5px; } .results .score { font-size: 10px; }
+  .bars { grid-template-columns: 70px 1fr; gap: 5px 8px; font-size: 12px; } .bars .bar { height: 20px; font-size: 11px; }
+  .pair { grid-template-columns: 1fr 22px 1fr 26px; font-size: 13px; margin-bottom: 6px; } .pair .face { width: 28px; height: 28px; } .pair b { font-size: 17px; }
+  .courtbox { width: min(100%, calc(36svh * 1.357)); }
+  .spot { width: 74px; font-size: 11px; } .spot img { width: 38px; height: 38px; border-width: 2px; } .spot small { font-size: 10px; } .spot .r { display: none; }
+  .scatter { width: min(100%, 35svh); margin-bottom: 22px; } .scatter .pt img { width: 24px; height: 24px; } .scatter .pt { font-size: 8.5px; }
+  .stage .tiles .tile { flex: 1 1 40%; }
+  .steps { padding: 0 16px 16vh; } .step { min-height: 50vh; min-height: 50svh; align-items: flex-start; padding-top: 18px; }
+  .card { padding: 16px 18px; } .card p { font-size: 15.5px; line-height: 1.6; }
+  .rotation { padding: 0 12px; }
+  .rot-top { position: sticky; top: 0; z-index: 6; background: var(--bg); padding: 8px 0 2px; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 8px; } .chips::-webkit-scrollbar { display: none; }
+  .chips button { flex: none; padding: 8px 14px; font-size: 13px; }
+  .info { font-size: 13px; min-height: 62px; margin-bottom: 6px; }
+  .qscroll { overflow: visible; }
+  .qt { display: block; }
+  .q { min-width: 0; grid-auto-flow: column; grid-template-columns: 40px repeat(5, minmax(0, 1fr)); grid-template-rows: auto repeat(10, auto); gap: 3px; margin-bottom: 6px; }
+  .q .mh { display: flex; align-items: center; font-size: 10.5px; } .q .ql { justify-content: center; }
+  .q .ql b { display: none; } .q .ql em { display: block; }
+  .cell { padding: 6px 1px; font-size: 11px; }
+  .player { grid-template-columns: 1fr; gap: 18px; padding: 6vh 20px; } .player .photo { width: 120px; height: 120px; }
+  .player .jersey { font-size: 96px; top: -10px; } .player h3 { font-size: 28px; }
+  .player .map .courtbox { width: 100%; } .player li { font-size: 14.5px; }
+  .expect { padding: 2vh 16px 0; grid-template-columns: 1fr; } .prose { padding: 7vh 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
+<script>
+// Preview from weekly/games/<date>/ (before the site build): photos missing here are taken from the built site folder.
+const BUILT = "../../../docs/opponent/matchup_BC_Roma_vs_Dolomiti_Energia_Trentino_before_2026-12-06/";
+addEventListener("error", (event) => {
+  const img = event.target;
+  if (img.tagName !== "IMG" || img.dataset.fallback) return;
+  img.dataset.fallback = "1";
+  img.src = BUILT + img.getAttribute("src");
+}, true);
+</script>
+</head>
+<body>
+<div class="progress"><span id="progress"></span></div>
+
+<header class="hero">
+  <p class="kicker">Meet the opponent · Trento · Serie A, 6 Dec 2026 · Hudl data only</p>
+  <h1><span style="animation-delay:0ms">Trento:</span> <span style="animation-delay:90ms">strong</span> <span style="animation-delay:180ms">wall,</span> <span style="animation-delay:270ms">loose</span> <span style="animation-delay:360ms">ball</span></h1>
+  <p>One of the three best defenses in Italy. And the team that gives the ball away more than anyone else.</p>
+  <div class="tiles" data-reveal>
+    <div class="tile"><b data-count="94.2" data-decimals="1">94.2</b><span>points allowed per 100 possessions, 3rd best</span></div>
+    <div class="tile"><b data-count="19" data-suffix="%">19%</b><span>of possessions end in a turnover, most in the league</span></div>
+    <div class="tile"><b data-count="21.6" data-decimals="1">21.6</b><span>points a game for Quincy Olivari</span></div>
+  </div>
+  <p>Who are they, how do they score, and where can they be hurt? Five minutes, a few pictures.</p>
+  <p class="scroll">Scroll ↓</p>
+</header>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter one</p>
+  <h2>Seventeen games in eight weeks</h2>
+  <p class="lead">Two competitions, two games a week, and two very different teams.</p>
+</section>
+
+<div class="scrolly">
+  <div class="steps">
+    <section class="step" data-fig="results"><div class="card">
+      <p class="kicker">Serie A so far</p>
+      <p>Trento is 11th at 4-5. It lost <strong>four league games in a row</strong> (Scafati, Maxima Roma, Milano, Bologna), then scored 100 against Napoli.</p>
+      <p>BC Roma is 14th, at 2-6.</p>
+    </div></section>
+    <section class="step" data-fig="results"><div class="card">
+      <p class="kicker">The calendar</p>
+      <p>Look at the strip on top: one league game and one EuroCup game every week since September. <strong>Seventeen games</strong>, 7 wins.</p>
+      <p>The last two were wins: Neptunas and Napoli.</p>
+    </div></section>
+    <section class="step" data-fig="faces" data-hl="Points allowed per 100 possessions,Opponents' effective FG%,Opponents' free throws per 100 FGA"><div class="card">
+      <p class="kicker">Two faces</p>
+      <p>Follow the dots: the further left, the better. In Italy Trento allows 94 points per 100 possessions: <strong>3rd of 16</strong>. In Europe it allows 99: 24th of 32.</p>
+      <p>There, opponents shoot better (51.9% against 49.3%) and go to the free-throw line more often (38 free throws per 100 shots against 36).</p>
+    </div></section>
+    <section class="step" data-fig="faces" data-hl="Defensive rebound %,Points per 100 possessions,Turnovers per 100 possessions"><div class="card">
+      <p class="kicker">What does not change</p>
+      <p>The attack: 94 points per 100 possessions in both. And <strong>the defensive rebound, near the bottom in both</strong>: Trento takes two of every three opponents' misses, 15th of 16 and 29th of 32.</p>
+      <p>Turnovers are a little fewer in Europe, 17 per 100 possessions against 19, and still in the bottom half.</p>
+    </div></section>
+    <section class="step" data-fig="compare"><div class="card">
+      <p class="kicker">Next to BC Roma</p>
+      <p>A mirror image. BC Roma has the <strong>best attack</strong> of the league and the last defense. Trento has the 3rd best defense and the 13th attack.</p>
+      <p>Trento also plays slower: 88 possessions a game against 92.</p>
+      <p class="short"><b>IN SHORT</b> Best attack against a top-three defense.</p>
+    </div></section>
+  </div>
+  <div class="stage">
+    <figure data-id="results"><div class="chart">
+      <h3>Nine league games, five losses</h3>
+      <p class="sub">Top strip: all 17 games in order (L = Serie A, E = EuroCup). Bars: points scored in Serie A, gold line = points allowed.</p>
+      <div class="legend"><span><i class="sw teal"></i>win</span><span><i class="sw red"></i>loss</span></div>
+      <div class="strip" data-chart="strip"></div>
+      <div class="results" data-chart="results"></div>
+    </div></figure>
+    <figure data-id="faces"><div class="chart">
+      <h3>Top three defense in Italy, bottom third in Europe</h3>
+      <p class="sub">Each line goes from the best team (left) to the worst (right); the dot is Trento. Next to it: Trento's value, then its rank. Serie A: 16 teams, 9 games. EuroCup: 32 teams, 8 games.</p>
+      <div class="legend"><span><i class="sw teal"></i>Serie A</span><span><i class="sw violet"></i>EuroCup</span></div>
+      <div class="faces" data-chart="faces"></div>
+      <div class="axis"><span>best</span><span>worst</span></div>
+    </div></figure>
+    <figure data-id="compare"><div class="chart">
+      <h3>Trento and BC Roma, side by side</h3>
+      <p class="sub">Serie A. On the right of each bar: the value, then the rank among the 16 teams.</p>
+      <div class="legend"><span><i class="sw white"></i>Trento</span><span><i class="sw amber"></i>BC Roma</span><span><i class="sw" style="background:none;border-radius:2px;box-shadow:inset 0 0 0 2px var(--teal)"></i>outlined = better of the two</span></div>
+      <div class="rows" data-chart="compare" style="--label: 170px; gap: 12px"></div>
+    </div></figure>
+  </div>
+</div>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter two</p>
+  <h2>Who walks out for the tip</h2>
+  <p class="lead">Three names never change. The rest moves a lot.</p>
+</section>
+
+<div class="scrolly">
+  <div class="steps">
+    <section class="step" data-fig="lineup"><div class="card">
+      <p class="kicker">The usual five</p>
+      <p><strong>Olivari, Darius Brown and Charlie Brown</strong> are on the floor at the tip of almost every game. Mawugbe is the usual center.</p>
+      <p>The fifth spot rotates between Bayehe and Medina Bouza.</p>
+    </div></section>
+    <section class="step" data-fig="minutes"><div class="card">
+      <p class="kicker">The minutes</p>
+      <p>Olivari plays the most: 29 minutes. The two Browns follow at 26.</p>
+      <p>No five-man unit has played more than 44 minutes together in 17 games: the combinations keep changing.</p>
+    </div></section>
+    <section class="step" data-fig="minutes" data-hl="Bigelow"><div class="card">
+      <p class="kicker">The sixth man</p>
+      <p><strong>Bigelow</strong> has never started. He plays 21 minutes and scores 12 points a game, second on the team.</p>
+      <p class="short"><b>IN SHORT</b> Three fixed starters, one key reserve.</p>
+    </div></section>
+  </div>
+  <div class="stage">
+    <figure data-id="lineup"><div class="chart wide">
+      <h3>The five on the floor at the tip</h3>
+      <p class="sub">Most frequent players in the first minute, with the share of that minute they are on the court. 17 games.</p>
+      <div class="courtbox" data-chart="lineup"></div>
+    </div></figure>
+    <figure data-id="minutes"><div class="chart">
+      <h3>Who plays, and how much</h3>
+      <p class="sub">Minutes and points per game, Serie A, 9 games.</p>
+      <div class="rows" data-chart="minutes" style="--label: 120px"></div>
+    </div></figure>
+  </div>
+</div>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Try it</p>
+  <h2>Who is on the floor, minute by minute</h2>
+  <p class="lead">Pick a player to see when he plays. Tap a minute to see who else could be there. The stronger the colour, the more often he is on the court at that moment.</p>
+</section>
+<section class="rotation" id="rotation" data-reveal>
+  <div class="rot-top"><div class="chips" id="rotation-chips"></div>
+  <div class="info" id="rotation-info"></div></div>
+  <div class="qscroll" id="rotation-grid"></div>
+</section>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter three</p>
+  <h2>Where the points come from</h2>
+  <p class="lead">From far away, and early in the clock.</p>
+</section>
+
+<div class="scrolly">
+  <div class="steps">
+    <section class="step" data-fig="teamshots" data-zoom="all" data-note=""><div class="card">
+      <p class="kicker">Every shot of the season</p>
+      <p>Each dot is a Trento shot, filled if it went in. Seventeen games on one floor.</p>
+      <p>Now watch the arc.</p>
+    </div></section>
+    <section class="step" data-fig="teamshots" data-zoom="three" data-note="Threes: half of all the shots"><div class="card">
+      <p class="kicker">Half of it from three</p>
+      <p><strong>One shot in two is a three</strong>. Most of them from above the break, where Trento shoots more than any team in the league, and makes 31%.</p>
+    </div></section>
+    <section class="step" data-fig="teamshots" data-zoom="corner" data-note="Corner threes: 52%, best in the league"><div class="card">
+      <p class="kicker">The corners</p>
+      <p>Few shots, but the best ones: <strong>27 of 52 from the corners</strong>. No team in Serie A shoots them better.</p>
+    </div></section>
+    <section class="step" data-fig="teamshots" data-zoom="rim" data-note="At the rim: 60%, 15th of 16"><div class="card">
+      <p class="kicker">Zoom in: the rim</p>
+      <p>Close to the basket the story changes: <strong>60% at the rim</strong>, 15th of 16. Trento is last in points in the paint.</p>
+    </div></section>
+    <section class="step" data-fig="zones"><div class="card">
+      <p class="kicker">The whole menu</p>
+      <p>Five zones, one line each: how often Trento shoots from there, and how well.</p>
+      <p>Best from the corners, worst where the game is usually easiest.</p>
+    </div></section>
+    <section class="step" data-fig="offense" data-hl="Transition"><div class="card">
+      <p class="kicker">They run</p>
+      <p><strong>Transition</strong> is 16% of the possessions and the best play they have: 1.28 points each time, 2nd in the league.</p>
+    </div></section>
+    <section class="step" data-fig="offense" data-hl="P&R ball handler,P&R roll man,Cut,Post-up,Off screen"><div class="card">
+      <p class="kicker">When the game slows down</p>
+      <p>The <strong>pick-and-roll does not pay</strong>: 13th for the ball handler, last for the roll man. Cuts, post-ups and plays off screens are last too.</p>
+    </div></section>
+    <section class="step" data-fig="clock"><div class="card">
+      <p class="kicker">Early or never</p>
+      <p>More than <strong>1 play in 3 comes in the first 8 seconds</strong>. When the clock runs down, Trento scores 0.77 points per play; the league makes 0.95.</p>
+    </div></section>
+    <section class="step" data-fig="turnovers"><div class="card">
+      <p class="kicker">The loose ball</p>
+      <p><strong>Fifteen turnovers or more in 7 games of 9.</strong> Six in ten are steals: live balls, going the other way.</p>
+      <p>Charlie Brown (4.1 a game) and Darius Brown (3.6) lose the most.</p>
+    </div></section>
+    <section class="step" data-fig="assists"><div class="card">
+      <p class="kicker">The hands behind it</p>
+      <p><strong>Darius Brown</strong> hands out 7 assists a game: he is the passer in four of the six most frequent pairs. His first target is Olivari: 25 assists, 21 of them threes.</p>
+      <p>The usual link is a shot on the catch or a fast break.</p>
+      <p class="short"><b>IN SHORT</b> Threes and fast breaks; little inside, many turnovers.</p>
+    </div></section>
+  </div>
+  <div class="stage">
+    <figure data-id="teamshots"><div class="chart wide">
+      <h3>Every Trento shot</h3>
+      <p class="sub">Serie A and EuroCup, 17 games. Basket at the top.</p>
+      <div class="legend"><span><i class="sw teal"></i>made</span><span><i class="sw ring"></i>missed</span></div>
+      <div class="courtbox zoom" data-chart="teamshots"></div>
+      <p class="zoomnote" id="zoomnote"></p>
+    </div></figure>
+    <figure data-id="zones"><div class="chart">
+      <h3>Five zones</h3>
+      <p class="sub">Bar = share of the shots. Number = percentage made, with the rank in Serie A (16 teams).</p>
+      <div class="rows" data-chart="zones" style="--label: 150px"></div>
+    </div></figure>
+    <figure data-id="offense"><div class="chart">
+      <h3>How Trento ends its possessions</h3>
+      <p class="sub">Bar = share of the possessions. Number = points per possession, with the rank in Serie A.</p>
+      <div class="rows" data-chart="offense" style="--label: 150px"></div>
+    </div></figure>
+    <figure data-id="clock"><div class="chart">
+      <h3>When the shot comes</h3>
+      <p class="sub">Share of the plays by seconds into the possession, and points per play.</p>
+      <div class="legend"><span><i class="sw white"></i>Trento</span><span><i class="sw violet"></i>Serie A average</span></div>
+      <div class="rows" data-chart="clock" style="--label: 70px"></div>
+    </div></figure>
+    <figure data-id="turnovers"><div class="chart">
+      <h3>Turnovers, game by game</h3>
+      <p class="sub">Serie A, 9 games. Gold line = 13 a game, the league average.</p>
+      <div class="results" data-chart="turnovers"></div>
+    </div></figure>
+    <figure data-id="assists"><div class="chart">
+      <h3>Favourite connections</h3>
+      <p class="sub">Most frequent passer and scorer pairs, number of assists. Under each pair: how the pass and the basket are connected (the three most frequent ways), and the kind of shot when one prevails. 17 games.</p>
+      <div data-chart="assists"></div>
+    </div></figure>
+  </div>
+</div>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter four</p>
+  <h2>Six players to know</h2>
+  <p class="lead">They take most of the shots. For each one: where he shoots from, the play he uses most and the one that pays most, what he does best, and where his numbers drop.</p>
+</section>
+<div class="legend keyline"><span><i class="sw teal"></i>made</span><span><i class="sw ring"></i>missed</span></div>
+<div id="players"></div>
+<details class="nextsix">
+  <summary>The next six players<small>The rest of the rotation, by minutes played. Open to see their cards.</small></summary>
+  <div id="players-next"></div>
+</details>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter five</p>
+  <h2>Habits and hidden value</h2>
+  <p class="lead">Three things a box score does not show.</p>
+</section>
+
+<div class="scrolly">
+  <div class="steps">
+    <section class="step" data-fig="pnr-0"><div class="card">
+      <p class="kicker">After the screen: Olivari</p>
+      <p><strong>He keeps the ball five times in six.</strong> One in three is a three off the dribble, and he is the only handler who gets to the rim: 23 times.</p>
+      <p>The screener gets the ball 19 times in 112.</p>
+    </div></section>
+    <section class="step" data-fig="pnr-1"><div class="card">
+      <p class="kicker">After the screen: Darius Brown</p>
+      <p><strong>The one who finds the screener</strong>: one pick-and-roll in three ends with him. The pass to the screener who pops out is the ending that pays most, 25 points in 16 plays.</p>
+      <p>He reaches the rim 6 times in 86.</p>
+    </div></section>
+    <section class="step" data-fig="pnr-2"><div class="card">
+      <p class="kicker">After the screen: Charlie Brown</p>
+      <p>A three or a pull-up, <strong>rarely the rim</strong>. When he passes, it goes to the roll man twice as often as to the pop.</p>
+      <p>For all three the most frequent screener is Mawugbe.</p>
+    </div></section>
+    <section class="step" data-fig="drives"><div class="card">
+      <p class="kicker">Which way they go</p>
+      <p><strong>Olivari drives right</strong>: 39 of his 55 drives. The two Browns go the other way: Charlie left on 26 of 31, Darius on 16 of 20.</p>
+      <p>Niang is the only one who goes both ways.</p>
+    </div></section>
+    <section class="step" data-fig="onoff"><div class="card">
+      <p class="kicker">Who changes the team</p>
+      <p>With <strong>Bigelow</strong> on the floor Trento outscores opponents by 7 points per 100 possessions. Without him it loses by 15.</p>
+      <p>With Niang and Medina Bouza the team does worse. Small samples: a question for the film, not a ranking.</p>
+    </div></section>
+  </div>
+  <div class="stage">
+    <figure data-id="pnr-0"><div class="chart">
+      <h3>Olivari: mostly his own shot</h3>
+      <p class="sub">How his pick-and-rolls end, 17 games: share of the endings, number, points per play. Only those that end with his shot or the screener's are in the feed: no kick-outs, no turnovers.</p>
+      <div class="rows" data-chart="pnr-0" style="--label: 160px"></div>
+    </div></figure>
+    <figure data-id="pnr-1"><div class="chart">
+      <h3>Darius Brown: one in three to the screener</h3>
+      <p class="sub">How his pick-and-rolls end, 17 games: share of the endings, number, points per play. Only those that end with his shot or the screener's are in the feed: no kick-outs, no turnovers.</p>
+      <div class="rows" data-chart="pnr-1" style="--label: 160px"></div>
+    </div></figure>
+    <figure data-id="pnr-2"><div class="chart">
+      <h3>Charlie Brown: the three first, the rim last</h3>
+      <p class="sub">How his pick-and-rolls end, 17 games: share of the endings, number, points per play. Only those that end with his shot or the screener's are in the feed: no kick-outs, no turnovers.</p>
+      <div class="rows" data-chart="pnr-2" style="--label: 160px"></div>
+    </div></figure>
+    <figure data-id="drives"><div class="chart">
+      <h3>Left or right</h3>
+      <p class="sub">Direction of the drives, 17 games. The darker side is the one he prefers.</p>
+      <div class="rows" data-chart="drives" style="--label: 120px"></div>
+    </div></figure>
+    <figure data-id="onoff"><div class="chart">
+      <h3>The team with him, minus the team without him</h3>
+      <p class="sub">Points per 100 possessions, scored minus allowed. Players with 100 minutes or more, 17 games.</p>
+      <div class="rows onoff" data-chart="onoff" style="--label: 120px"></div>
+    </div></figure>
+  </div>
+</div>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Chapter six</p>
+  <h2>The wall, and its cracks</h2>
+  <p class="lead">Third best defense in Italy. It starts on the screen.</p>
+</section>
+
+<div class="scrolly">
+  <div class="steps">
+    <section class="step" data-fig="coverage"><div class="card">
+      <p class="kicker">On the screen</p>
+      <p>Man-to-man, never zone. On the pick-and-roll Trento <strong>switches 36% of the time</strong>; the league switches 27%, BC Roma 19%.</p>
+      <p>That is why the center Mawugbe so often ends up guarding the ball handler.</p>
+    </div></section>
+    <section class="step" data-fig="defense" data-hl="P&R ball handler,P&R roll man,Handoff,Transition"><div class="card">
+      <p class="kicker">What is closed</p>
+      <p>The <strong>best pick-and-roll defense in the league</strong>, for the ball handler and for the roll man. Handoffs and fast breaks are 2nd.</p>
+    </div></section>
+    <section class="step" data-fig="defense" data-hl="Cut,Off screen,Put-back"><div class="card">
+      <p class="kicker">What is open</p>
+      <p><strong>Cuts and plays off screens</strong>: last in the league on both, 1.32 points each time.</p>
+      <p>And the glass: opponents take back 1 miss in 3, and no team faces more put-backs.</p>
+      <p class="short"><b>IN SHORT</b> Hard to beat with the ball; easier without it, and on the second shot.</p>
+    </div></section>
+  </div>
+  <div class="stage">
+    <figure data-id="coverage"><div class="chart">
+      <h3>How they defend the pick-and-roll</h3>
+      <p class="sub">Share of the screens defended each way, Serie A (about 17 a game).</p>
+      <div class="legend"><span><i class="sw white"></i>Trento</span><span><i class="sw violet"></i>Serie A average</span><span><i class="sw amber"></i>BC Roma</span></div>
+      <div class="rows" data-chart="coverage" style="--label: 80px"></div>
+    </div></figure>
+    <figure data-id="defense"><div class="chart">
+      <h3>What a possession is worth against Trento</h3>
+      <p class="sub">Points allowed per possession by play type, cheapest first, with the rank in Serie A (1 = allows least).</p>
+      <div class="rows" data-chart="defense" style="--label: 150px"></div>
+    </div></figure>
+  </div>
+</div>
+
+<section class="part rise" data-reveal>
+  <p class="kicker">Last chapter</p>
+  <h2>Six places where the game is played</h2>
+  <p class="lead">Put Trento's habits next to BC Roma's.</p>
+</section>
+
+<div class="expect" data-reveal>
+  <article class="pop"><div class="n">1</div><h3>The pick-and-roll</h3><p>BC Roma's ball handlers score 1.10 points per possession, 2nd in the league. Trento allows 0.87, the least of all.</p></article>
+  <article class="pop" style="transition-delay:.08s"><div class="n">2</div><h3>The ball</h3><p>Trento loses it on 19% of its possessions. BC Roma forces few turnovers (13th) but is 6th in points scored after them.</p></article>
+  <article class="pop" style="transition-delay:.16s"><div class="n">3</div><h3>The race</h3><p>The two teams that run the most. Trento's fast-break defense is 2nd; BC Roma's is 14th.</p></article>
+  <article class="pop" style="transition-delay:.24s"><div class="n">4</div><h3>Without the ball</h3><p>Cuts and plays off screens are what Trento defends worst. BC Roma is 6th on cuts and 13th off screens.</p></article>
+  <article class="pop" style="transition-delay:.32s"><div class="n">5</div><h3>The second shot</h3><p>Trento is 15th on the defensive glass. BC Roma allows the most points per put-back, and Trento's own put-backs are 3rd.</p></article>
+  <article class="pop" style="transition-delay:.4s"><div class="n">6</div><h3>The corners</h3><p>Trento makes 52% of its corner threes, 1st. BC Roma allows 61% from there, the most in the league.</p></article>
+</div>
+
+<section class="prose">
+  <h3>Six things to watch on Sunday</h3>
+  <ul>
+    <li>BC Roma's pick-and-roll: points per possession, and how many screens Trento switches.</li>
+    <li>Trento's turnovers, and BC Roma's points after them.</li>
+    <li>Fast-break points of both teams.</li>
+    <li>BC Roma's points on cuts and off screens.</li>
+    <li>Offensive rebounds and put-backs, at both ends.</li>
+    <li>Trento's corner threes: how many, how many made.</li>
+  </ul>
+  <h3>Want the full picture?</h3>
+  <p>Every table, shot chart and clip behind this story:</p>
+  <div class="links">
+    <a href="./">Analysis</a>
+    <a href="offense_tendencies.html">Offense</a>
+    <a href="defense_tendencies.html">Defense</a>
+    <a href="individual_tendencies.html">Players</a>
+    <a href="key_numbers.html">Key numbers</a>
+  </div>
+</section>
+
+<footer>
+  Tendencies, not predictions. Every number comes from the Hudl Instat feed up to 21 Nov 2026: 9 Serie A and 8 EuroCup games of Trento, 8 Serie A games of BC Roma (its game of 22 Nov is not in the feed). Ranks are within each competition (16 Serie A teams, 32 EuroCup teams in Hudl). Shot maps, players' play types (10 plays or more), pick-and-roll endings, drives, on/off and rotation use the 17 games; team numbers and play types are Serie A unless said. Roles in the rotation come from the roster and are approximate. Photos: LBA.
+</footer>
+
+<script id="story-data" type="application/json">{"team":"Dolomiti Energia Trentino","us":"BC Roma","day":"2026-12-06","source":"Hudl Instat","games":{"LBA":9,"EuroCup":8},"results":[{"competition":"LBA","opponent":"Reggio Emilia","home":false,"scored":83,"allowed":78},{"competition":"EuroCup","opponent":"Neptunas","home":false,"scored":76,"allowed":73},{"competition":"LBA","opponent":"Treviso","home":true,"scored":90,"allowed":93},{"competition":"EuroCup","opponent":"Wroclaw","home":true,"scored":81,"allowed":94},{"competition":"LBA","opponent":"Udine","home":false,"scored":74,"allowed":66},{"competition":"EuroCup","opponent":"Chemnitz","home":true,"scored":80,"allowed":88},{"competition":"LBA","opponent":"Varese","home":true,"scored":87,"allowed":85},{"competition":"EuroCup","opponent":"Bourg-en-Bresse","home":false,"scored":79,"allowed":90},{"competition":"LBA","opponent":"Scafati","home":false,"scored":81,"allowed":87},{"competition":"EuroCup","opponent":"Buducnost","home":true,"scored":94,"allowed":92},{"competition":"LBA","opponent":"Maxima Roma","home":true,"scored":62,"allowed":88},{"competition":"EuroCup","opponent":"Napoli","home":false,"scored":79,"allowed":90},{"competition":"LBA","opponent":"Milano","home":false,"scored":86,"allowed":88},{"competition":"EuroCup","opponent":"Bursa","home":true,"scored":86,"allowed":96},{"competition":"LBA","opponent":"Bologna","home":true,"scored":75,"allowed":88},{"competition":"EuroCup","opponent":"Neptunas","home":true,"scored":96,"allowed":83},{"competition":"LBA","opponent":"Napoli","home":true,"scored":100,"allowed":86}],"players":[{"id":9328,"name":"Olivari","full":"Quincy Olivari","games":9,"min":29.0,"pts":21.6,"ast":2.9,"tov":2.4,"ppp":1.13,"twos":[25,55],"threes":[36,84],"ft":[36,44]},{"id":9329,"name":"C. Brown","full":"Charlie Brown","games":9,"min":26.0,"pts":11.3,"ast":2.7,"tov":4.1,"ppp":0.83,"twos":[17,40],"threes":[14,41],"ft":[26,29]},{"id":9330,"name":"D. Brown","full":"Darius Brown","games":9,"min":26.0,"pts":8.3,"ast":7.0,"tov":3.6,"ppp":0.66,"twos":[18,34],"threes":[5,36],"ft":[24,32]},{"id":378,"name":"Bayehe","full":"Philippe Jordan Bayehe","games":8,"min":25.0,"pts":8.4,"ast":1.1,"tov":1.2,"ppp":1.0,"twos":[17,34],"threes":[6,15],"ft":[15,19]},{"id":7449,"name":"Mawugbe","full":"Selom Mawugbe","games":9,"min":23.0,"pts":4.7,"ast":0.7,"tov":1.3,"ppp":0.97,"twos":[15,23],"threes":[0,0],"ft":[12,20]},{"id":9327,"name":"Bigelow","full":"Isaiah Bigelow","games":9,"min":21.0,"pts":12.2,"ast":1.2,"tov":1.0,"ppp":1.16,"twos":[23,38],"threes":[15,42],"ft":[19,26]},{"id":439,"name":"Bertini","full":"Alessandro Bertini","games":7,"min":20.0,"pts":5.3,"ast":0.7,"tov":0.7,"ppp":1.09,"twos":[4,8],"threes":[8,23],"ft":[5,7]},{"id":7279,"name":"Niang","full":"Cheickh Niang","games":9,"min":18.0,"pts":7.8,"ast":0.7,"tov":0.8,"ppp":0.96,"twos":[18,36],"threes":[8,23],"ft":[10,16]},{"id":9170,"name":"Bouza","full":"Jose Alfred Medina Bouza","games":6,"min":12.0,"pts":3.2,"ast":0.2,"tov":0.2,"ppp":1.27,"twos":[2,5],"threes":[4,7],"ft":[3,4]},{"id":2148,"name":"Forray","full":"Toto Forray","games":8,"min":9.0,"pts":1.6,"ast":1.6,"tov":0.8,"ppp":0.5,"twos":[2,7],"threes":[2,9],"ft":[3,4]},{"id":7599,"name":"Barra","full":"Antonio Barra","games":1,"min":4.0,"pts":0.0,"ast":0.0,"tov":0.0,"ppp":0.0,"twos":[0,0],"threes":[0,1],"ft":[0,0]},{"id":9431,"name":"Bayo","full":"Mansour Bayo","games":3,"min":4.0,"pts":1.0,"ast":0.0,"tov":0.0,"ppp":1.0,"twos":[1,2],"threes":[0,0],"ft":[1,2]},{"id":7119,"name":"Cattapan","full":"Federico Cattapan","games":4,"min":3.0,"pts":1.5,"ast":0.2,"tov":0.2,"ppp":0.75,"twos":[1,3],"threes":[1,3],"ft":[1,2]}],"shots":{"Barra":[[-679,157,0,3]],"Bayehe":[[142,-11,1,2],[46,188,0,2],[-37,62,1,2],[-111,34,1,2],[-51,7,1,2],[-9,725,0,3],[484,23,0,2],[185,88,1,2],[144,10,0,2],[-9,207,1,2],[-12,207,1,2],[-38,344,0,2],[-440,559,0,3],[-268,669,1,3],[-93,157,0,2],[38,164,1,2],[0,162,1,2],[228,662,0,3],[-53,69,1,2],[9,155,0,2],[276,739,0,3],[170,726,1,3],[-14,14,0,2],[-14,702,1,3],[-8,21,0,2],[66,294,0,2],[117,211,1,2],[12,68,1,2],[-179,348,0,2],[696,0,1,3],[598,473,1,3],[-175,680,0,3],[139,168,0,2],[16,314,1,2],[5,700,0,3],[110,280,0,2],[-215,105,0,2],[-179,48,0,2],[334,604,0,3],[28,71,0,2],[-3,139,0,2],[201,73,1,2],[-707,111,1,3],[68,102,1,2],[0,5,1,2],[-13,227,0,2],[-2,-6,1,2],[694,0,0,3],[707,-16,0,3],[-683,71,0,3],[-8,150,0,2],[208,118,1,2],[20,69,1,2],[-36,698,1,3],[4,741,0,3],[-207,157,1,2],[643,255,0,3],[51,39,1,2],[-53,27,0,2],[-646,132,1,2],[498,-13,1,2],[-7,57,1,2],[63,69,1,2],[222,239,0,2],[259,709,0,3],[-93,214,1,2],[-240,720,1,3],[-136,135,1,2],[-39,35,1,2],[-35,0,1,2],[76,-11,1,2],[-104,261,1,2],[-28,52,0,2],[-25,80,1,2],[-50,41,1,2],[120,180,0,2],[35,89,0,2],[-504,511,1,3],[-56,23,1,2],[606,364,0,3],[-225,669,0,3],[-123,89,1,2],[99,-2,1,2],[21,457,0,2],[175,753,0,3],[-250,303,0,2],[-21,730,1,3],[-21,178,1,2],[-16,89,1,2],[31,225,1,2],[-2,164,1,2],[328,650,0,3],[-41,14,0,2],[-288,646,0,3],[-43,91,1,2],[60,64,0,2],[-425,594,0,3],[26,23,1,2],[-30,61,1,2],[4,112,0,2]],"Bayo":[[161,91,1,2],[12,96,0,2],[10,137,1,2],[27,118,0,2],[29,130,0,2],[113,39,0,2],[-591,343,0,3],[-43,214,1,2],[-27,66,0,2],[-111,16,1,2],[-34,123,1,2]],"Bertini":[[377,590,0,3],[522,496,0,3],[-602,175,0,2],[-710,216,0,3],[633,328,1,3],[624,293,1,3],[257,187,1,2],[-501,504,0,3],[194,9,0,2],[628,316,0,3],[13,21,0,2],[680,146,1,3],[-648,389,1,3],[283,80,0,2],[-616,536,0,3],[-524,636,0,3],[47,752,0,3],[-684,178,0,3],[606,385,0,3],[691,-43,1,3],[6,400,1,2],[-108,757,0,3],[-265,644,0,3],[658,204,1,3],[-357,582,0,3],[672,87,1,3],[429,616,0,3],[-91,16,1,2],[380,632,1,3],[623,473,0,3],[90,12,1,2],[77,41,1,2],[262,86,0,2],[-386,84,0,2],[536,594,1,3],[462,503,0,3],[-207,657,0,3],[-163,41,1,2],[-604,328,0,3],[78,19,0,2],[-41,39,1,2],[109,184,0,2],[-710,25,1,3],[603,475,1,3],[655,321,1,3],[-716,246,0,3],[653,314,1,3],[-609,400,0,3],[-66,141,0,2],[571,461,1,3],[239,704,0,3],[-58,5,1,2]],"Bigelow":[[-582,427,0,3],[-510,524,1,3],[-689,12,1,3],[-5,123,0,2],[459,538,0,3],[365,684,0,3],[236,371,0,2],[-55,10,1,2],[10,794,0,3],[207,620,1,2],[215,705,0,3],[621,207,0,2],[-466,512,0,3],[350,646,1,3],[7,227,0,2],[-459,524,1,3],[520,475,0,3],[586,409,0,3],[-64,714,0,3],[9,91,0,2],[-12,172,1,2],[80,39,0,2],[314,111,1,2],[-74,45,0,2],[461,557,0,3],[84,48,1,2],[534,509,0,3],[-334,662,0,3],[530,516,0,3],[-698,227,1,3],[575,522,1,3],[-478,546,1,3],[581,0,1,2],[12,725,0,3],[678,19,0,3],[417,-20,1,2],[301,-62,1,2],[-340,664,0,3],[23,450,1,2],[-55,372,0,2],[19,86,1,2],[189,405,0,2],[-27,18,1,2],[275,318,0,2],[4,-4,1,2],[-368,586,0,3],[-681,130,1,3],[-496,16,1,2],[484,600,0,3],[-532,522,1,3],[-90,739,0,3],[-31,71,1,2],[622,332,1,3],[540,12,0,2],[10,80,1,2],[681,34,0,3],[97,618,1,2],[569,432,1,3],[345,634,1,3],[-416,704,0,3],[-341,112,1,2],[256,207,1,2],[110,91,1,2],[565,578,0,3],[-432,587,0,3],[-658,207,0,3],[-98,38,0,2],[117,7,1,2],[-683,168,1,3],[240,432,1,2],[-231,37,0,2],[176,48,0,2],[457,544,1,3],[34,23,1,2],[34,41,1,2],[-112,69,0,2],[-551,469,1,3],[188,823,0,3],[-664,348,0,3],[-303,725,0,3],[681,39,1,3],[-94,75,1,2],[645,227,0,3],[75,52,1,2],[203,309,0,2],[92,96,1,2],[-500,560,0,3],[283,64,0,2],[-646,286,1,3],[-440,562,1,3],[691,57,1,3],[-62,78,1,2],[494,477,0,3],[-166,287,1,2],[56,30,1,2],[-84,23,0,2],[-35,330,0,2],[-388,23,0,2],[-43,59,1,2],[281,120,0,2],[-53,21,1,2],[286,220,0,2],[137,100,0,2],[-79,27,1,2],[519,453,0,3],[651,23,1,2],[-459,512,0,3],[-65,23,1,2],[-138,690,1,3],[179,714,0,3],[-216,488,0,2],[594,432,0,3],[367,178,0,2],[-703,188,0,3],[-668,375,0,3],[-165,60,0,2],[-61,23,1,2],[719,205,0,3],[-431,21,0,2],[186,388,0,2],[-276,635,0,3],[102,102,1,2],[138,21,0,2],[-268,364,1,2],[-102,653,0,2],[500,45,1,2],[592,454,0,3],[-51,10,1,2],[-459,607,0,3],[48,37,0,2],[-390,606,0,3],[685,41,0,3],[38,82,1,2],[482,214,0,2],[6,21,1,2],[583,478,1,3],[-122,14,0,2],[-680,175,0,3],[166,21,0,2],[4,95,1,2],[-453,7,0,2],[-700,412,0,3],[-646,400,0,3],[-36,464,1,2],[93,0,1,2],[676,193,1,3],[-673,450,1,3],[-397,671,1,3],[271,764,1,3],[-93,135,1,2],[34,98,1,2],[-8,625,0,2],[49,726,0,3],[666,155,0,3],[412,622,1,3],[-398,600,1,3],[686,155,0,3],[-263,690,0,3],[540,441,0,3],[125,89,1,2],[423,123,0,2],[-52,414,1,2],[6,175,1,2],[519,510,0,3],[182,244,1,2],[382,614,1,3],[569,172,0,2],[612,425,0,3],[-437,141,0,2],[-500,514,0,3],[638,348,0,3],[-681,12,0,3],[-711,95,0,3]],"Bouza":[[-3,148,1,2],[581,494,1,3],[-468,557,0,3],[-687,-9,0,3],[31,221,0,2],[38,79,0,2],[670,25,1,3],[-675,57,1,3],[-3,91,1,2],[223,-11,0,2],[-454,507,0,3],[-716,-5,1,3],[-432,27,1,2],[-58,23,0,2],[684,30,1,3],[-41,-4,1,2],[38,46,1,2],[36,50,1,2],[-208,104,0,2],[682,109,1,3],[-531,444,1,3],[381,600,0,3],[460,538,0,3],[-300,732,0,3],[523,480,1,3],[-678,114,0,3],[22,2,0,2],[-21,14,1,2],[27,23,1,2],[43,0,1,2],[143,30,0,2],[708,157,0,3],[19,34,1,2],[688,168,0,3],[-686,39,0,3],[-64,89,1,2],[210,189,1,2],[700,114,0,3],[92,94,0,2],[-284,700,0,3],[11,264,0,2]],"C. Brown":[[447,570,0,3],[-148,137,1,2],[175,100,0,2],[164,112,1,2],[143,91,0,2],[23,760,1,3],[189,144,1,2],[420,566,1,3],[-336,625,1,3],[-701,23,1,3],[689,173,1,3],[116,725,0,3],[-56,710,0,3],[-120,166,0,2],[4,325,1,2],[-140,535,0,2],[686,-5,0,3],[112,46,0,2],[-120,23,0,2],[-32,93,0,2],[-173,246,1,2],[-12,189,1,2],[-290,724,0,3],[454,532,1,3],[696,82,0,3],[86,77,0,2],[-465,576,0,3],[341,416,0,2],[56,35,1,2],[444,584,0,3],[142,138,0,2],[-98,48,1,2],[-262,676,0,3],[-38,710,1,3],[-12,36,1,2],[-695,-45,1,3],[-576,421,1,3],[6,-7,1,2],[-73,275,0,2],[-48,95,0,2],[-677,66,1,3],[-309,646,0,3],[-485,496,0,3],[67,286,0,2],[99,39,1,2],[41,71,1,2],[74,10,0,2],[683,16,0,3],[-71,732,1,3],[41,82,0,2],[687,16,0,3],[-117,80,0,2],[-549,457,0,3],[-659,212,0,3],[-257,141,0,2],[-118,712,1,3],[60,277,0,2],[339,630,0,3],[190,170,1,2],[-117,57,1,2],[685,16,1,3],[302,639,0,3],[-198,172,0,2],[101,80,0,2],[680,102,0,3],[299,173,0,2],[-109,702,0,3],[652,214,0,3],[198,125,0,2],[-432,14,1,2],[218,28,1,2],[605,366,0,3],[683,84,0,3],[237,48,0,2],[700,209,1,3],[-437,573,0,3],[684,238,0,3],[-108,84,1,2],[282,624,0,3],[614,362,0,3],[-470,587,0,3],[-63,80,1,2],[411,593,0,3],[92,28,1,2],[483,519,1,3],[-626,475,0,3],[63,128,1,2],[-82,70,1,2],[-251,168,0,2],[-589,375,0,3],[-30,232,0,2],[254,170,0,2],[-81,94,1,2],[-543,27,0,2],[53,27,0,2],[-674,21,1,3],[56,27,0,2],[59,91,0,2],[0,248,0,2],[319,628,1,3],[286,625,0,3],[240,662,0,3],[-315,272,1,2],[356,605,0,3],[347,605,0,3],[-44,211,0,2],[-59,27,0,2],[-383,573,0,3],[-625,434,1,3],[-385,-31,0,2],[-671,245,0,3],[181,48,1,2],[-327,637,1,3],[331,703,0,3],[-652,366,1,3],[709,164,1,3],[97,216,0,2],[-635,435,0,3],[370,598,0,3],[38,268,0,2],[383,604,1,3],[202,102,0,2],[622,0,0,2],[-683,86,0,3],[-675,60,1,3],[448,480,0,2],[186,123,1,2],[2,725,0,3],[-51,146,1,2],[225,144,0,2],[-34,175,0,2],[133,114,1,2],[0,109,0,2],[230,150,0,2],[430,550,0,3],[-530,473,0,3],[211,716,1,3],[143,89,1,2],[-8,788,0,3],[-230,191,0,2],[237,668,1,3],[650,-9,1,2],[171,716,1,3],[-510,546,0,3],[-104,91,0,2],[-31,820,0,3],[38,138,1,2],[683,110,0,3],[315,-18,0,2],[-617,168,0,2],[104,757,1,3],[681,-57,0,3],[-694,-13,0,3],[474,541,1,3],[-565,491,0,3],[104,98,0,2],[-488,514,0,3],[87,95,0,2],[128,182,1,2],[545,450,1,3],[398,924,0,3],[663,325,0,3],[-72,132,1,2],[28,210,0,2],[-273,680,0,3],[416,564,0,3],[610,48,0,2],[47,96,0,2],[-394,594,0,3],[-517,582,0,3]],"Cattapan":[[-97,68,1,2],[368,614,0,3],[695,110,1,3],[-137,61,0,2],[-692,96,0,3],[-130,48,0,2],[-108,144,0,2],[-448,630,0,3]],"D. Brown":[[128,139,1,2],[149,96,1,2],[-222,648,0,3],[20,712,0,3],[-371,607,0,3],[5,178,1,2],[691,12,0,3],[-166,569,0,2],[201,204,0,2],[99,434,1,2],[-692,-27,0,3],[-61,62,1,2],[-83,30,1,2],[268,691,0,3],[177,737,0,3],[97,522,0,2],[9,162,1,2],[-448,593,0,3],[17,86,1,2],[251,660,0,3],[-287,710,0,3],[91,55,0,2],[-191,28,0,2],[-290,687,0,3],[692,423,0,3],[424,666,0,3],[-84,45,0,2],[-310,660,0,3],[-550,457,1,3],[26,12,0,2],[600,696,0,3],[-422,591,0,3],[32,57,1,2],[-155,712,0,3],[-315,650,0,3],[22,255,0,2],[302,453,1,2],[-79,119,0,2],[442,73,1,2],[634,375,0,3],[692,241,0,3],[296,328,0,2],[-202,662,1,3],[88,710,0,3],[-295,141,0,2],[-273,636,0,3],[-422,557,1,3],[-611,1523,0,3],[65,253,0,2],[-227,506,1,2],[164,62,0,2],[-45,38,1,2],[-140,678,0,3],[-680,150,0,3],[39,170,1,2],[-175,669,0,3],[-173,678,1,3],[75,744,0,3],[-53,28,1,2],[209,53,1,2],[613,338,0,3],[-330,184,0,2],[547,510,0,3],[-84,16,1,2],[-317,666,0,3],[-699,189,1,3],[-96,466,0,2],[-271,757,0,3],[261,5,0,2],[-75,25,1,2],[451,564,0,3],[-75,100,1,2],[-21,132,1,2],[-2,721,1,3],[-121,704,1,3],[405,639,0,3],[12,264,0,2],[96,118,1,2],[50,48,1,2],[-32,728,0,3],[453,523,1,3],[120,688,1,3],[93,687,0,3],[674,27,0,3],[-56,30,0,2],[-56,30,0,2],[281,694,0,3],[-592,422,0,3],[224,534,0,2],[-396,686,1,3],[-81,452,0,2],[157,36,0,2],[213,71,1,2],[-57,273,0,2],[-122,69,1,2],[274,725,1,3],[-11,614,1,2],[112,182,1,2],[194,155,1,2],[380,587,1,3],[-182,689,0,3],[-448,562,0,3],[-47,2,1,2],[15,807,1,3],[-63,730,0,3],[-271,544,0,2],[-363,696,1,3],[600,446,1,3],[178,85,0,2],[-165,118,1,2],[148,137,1,2],[-5,120,1,2],[-578,388,1,3],[312,516,0,2],[195,280,1,2],[-221,123,0,2],[-295,735,0,3],[705,300,0,3],[-72,725,0,3],[708,93,1,3],[81,82,1,2],[-323,689,0,3],[81,478,0,2],[-60,27,1,2],[-56,32,1,2],[-30,54,1,2],[-43,61,1,2],[120,703,0,3],[58,102,1,2],[80,57,1,2],[-487,550,1,3]],"Forray":[[13,119,1,2],[-709,14,0,3],[225,220,0,2],[541,509,0,3],[81,214,1,2],[-505,-2,0,2],[686,73,0,3],[-256,37,0,2],[-26,50,0,2],[625,423,0,3],[-12,789,0,3],[670,335,1,3],[-310,752,0,3],[-370,788,0,3],[346,600,1,3],[-266,105,0,2],[104,282,1,2],[282,352,1,2],[-484,546,0,3],[-713,82,1,3],[-698,23,1,3],[112,98,1,2],[589,448,0,3],[649,318,0,3],[77,45,1,2]],"Jahovics":[[700,114,0,3]],"Mawugbe":[[12,132,1,2],[-6,141,1,2],[162,11,0,2],[-102,14,0,2],[-28,25,1,2],[-10,54,1,2],[55,236,0,2],[55,178,1,2],[-12,123,1,2],[-77,35,1,2],[95,55,1,2],[-74,69,1,2],[35,2,0,2],[6,66,1,2],[71,52,0,2],[151,198,0,2],[89,86,1,2],[32,62,1,2],[78,30,0,2],[-45,52,1,2],[42,52,1,2],[-327,50,0,2],[-11,-18,1,2],[-54,73,1,2],[-73,30,1,2],[27,41,1,2],[61,37,0,2],[-95,253,1,2],[25,66,0,2],[221,130,0,2],[-42,25,0,2],[43,175,0,2],[-259,5,0,2],[81,78,0,2],[1,114,0,2],[151,-2,0,2],[-93,123,0,2],[102,100,1,2],[79,75,1,2],[17,53,0,2],[-58,36,1,2],[84,28,0,2],[26,52,0,2]],"Niang":[[719,39,1,3],[-134,89,1,2],[90,112,0,2],[452,164,1,2],[-91,71,1,2],[-713,36,0,3],[-150,11,1,2],[37,726,1,3],[97,239,0,2],[19,470,0,2],[-127,5,0,2],[-664,-43,1,3],[48,39,1,2],[-537,536,0,3],[10,198,1,2],[-35,157,0,2],[-53,102,0,2],[266,705,0,3],[70,45,1,2],[393,598,1,3],[547,419,0,3],[-67,28,0,2],[-87,62,1,2],[527,512,0,3],[-12,16,1,2],[619,-55,0,2],[-13,23,0,2],[-1,12,1,2],[32,10,1,2],[-175,685,0,3],[243,266,0,2],[63,-15,1,2],[-6,79,1,2],[604,466,0,3],[-79,132,1,2],[129,791,0,3],[-38,110,1,2],[311,259,0,2],[667,294,0,3],[187,18,0,2],[-89,96,0,2],[676,41,0,3],[-490,-9,0,2],[-279,518,0,2],[-169,691,0,3],[-380,664,1,3],[410,564,0,3],[3,88,1,2],[451,559,0,3],[-153,46,1,2],[-100,689,1,3],[488,519,1,3],[-11,5,1,2],[8,112,0,2],[-639,39,0,2],[-240,153,0,2],[701,-5,1,3],[79,775,0,3],[435,664,0,3],[67,238,0,2],[58,54,1,2],[-180,57,1,2],[-645,28,0,2],[-682,41,1,3],[-110,23,0,2],[712,105,0,3],[-5,482,0,2],[-3,53,1,2],[236,30,1,2],[-520,477,0,3],[-164,79,0,2],[72,25,1,2],[197,835,0,3],[691,-14,0,3],[530,507,0,3],[14,153,1,2],[-28,205,1,2],[82,750,1,3],[-323,626,1,3],[-191,112,1,2],[706,170,0,3],[34,466,1,2],[-397,666,1,3],[-303,672,1,3],[53,-11,0,2],[-83,34,1,2],[420,619,0,3],[-83,73,0,2],[-690,116,0,3],[22,121,0,2],[497,669,0,3],[445,0,0,2],[105,88,1,2],[282,510,0,2],[-679,294,1,3],[129,724,0,3],[507,502,0,3],[-63,198,0,2],[-235,182,0,2],[683,272,0,3],[223,457,0,2],[135,39,0,2],[-4,100,1,2],[56,187,0,2],[-43,75,1,2],[48,62,1,2],[-495,510,1,3],[48,411,1,2],[-479,588,1,3]],"Olivari":[[476,562,0,3],[-499,491,0,3],[-26,775,0,3],[-341,462,1,2],[-529,562,0,3],[-423,680,0,3],[-493,400,1,2],[-727,27,1,3],[-210,91,1,2],[-478,398,1,2],[195,116,0,2],[-695,4,1,3],[-152,138,1,2],[-357,637,0,3],[703,50,1,3],[674,53,1,3],[531,625,1,3],[20,135,1,2],[52,690,0,3],[-103,96,1,2],[551,730,0,3],[-460,636,0,3],[120,-18,1,2],[-106,-7,0,2],[-491,576,0,3],[-171,166,1,2],[-731,77,0,3],[442,614,1,3],[636,382,0,3],[668,403,1,3],[113,70,0,2],[-2,112,0,2],[-103,37,1,2],[-687,-48,1,3],[470,535,1,3],[-97,34,1,2],[280,366,1,2],[216,732,0,3],[-508,510,1,3],[679,166,1,3],[569,459,1,3],[-130,723,0,3],[9,220,1,2],[542,500,0,3],[6,150,0,2],[392,603,1,3],[-297,610,0,3],[35,478,0,2],[283,686,1,3],[-17,130,0,2],[447,562,0,3],[601,356,1,3],[53,154,0,2],[437,673,0,3],[526,543,0,3],[-252,69,0,2],[-80,728,1,3],[-77,14,1,2],[-200,739,0,3],[-695,59,0,3],[-341,656,0,3],[-705,66,0,3],[-345,323,0,2],[-273,439,0,2],[712,104,1,3],[-74,41,0,2],[-38,71,1,2],[19,11,1,2],[407,46,0,2],[80,735,0,3],[686,-12,1,3],[-392,589,0,3],[399,635,1,3],[166,211,0,2],[439,556,0,3],[683,-15,0,3],[677,7,1,3],[-30,-2,1,2],[-489,652,0,3],[-100,71,1,2],[-46,112,1,2],[108,88,0,2],[-103,45,0,2],[2,139,0,2],[-52,114,0,2],[220,825,1,3],[-114,682,0,3],[306,640,0,3],[-176,284,0,2],[494,532,1,3],[416,622,1,3],[-380,660,1,3],[-419,891,0,3],[669,109,1,3],[266,660,0,3],[689,173,0,3],[-217,259,1,2],[490,5,0,2],[-588,375,0,3],[-679,-13,1,3],[146,185,1,2],[-166,128,0,2],[123,685,1,3],[669,204,0,3],[676,107,0,3],[-265,60,0,2],[370,720,0,3],[52,62,0,2],[328,637,1,3],[86,704,0,3],[-460,690,1,3],[-209,60,0,2],[271,644,0,3],[-228,78,0,2],[-530,452,1,3],[547,557,1,3],[-212,95,0,2],[257,700,0,3],[-217,103,1,2],[-217,37,0,2],[-226,650,0,3],[430,626,1,3],[471,591,0,3],[-153,2,1,2],[-168,793,0,3],[230,46,1,2],[700,141,0,3],[708,166,0,3],[575,706,0,3],[-40,909,0,3],[75,27,1,2],[-121,125,0,2],[-621,407,1,3],[-64,77,0,2],[700,-30,0,3],[658,209,1,3],[487,493,1,3],[-253,854,1,3],[-96,62,0,2],[-666,221,0,3],[10,125,1,2],[570,396,1,3],[-516,488,1,3],[628,416,0,3],[-622,366,0,3],[-500,643,0,3],[-162,135,0,2],[539,427,0,3],[-630,360,0,3],[-655,266,0,3],[-148,50,1,2],[626,394,1,3],[-615,380,0,3],[-474,643,1,3],[-441,607,1,3],[269,304,0,2],[202,675,0,3],[-160,744,1,3],[-403,444,0,2],[-648,286,0,3],[-240,389,0,2],[-324,625,0,3],[569,414,0,3],[-94,55,0,2],[671,27,0,3],[359,239,0,2],[105,36,1,2],[-123,30,0,2],[-467,680,0,3],[-623,422,1,3],[-650,291,0,3],[31,7,1,2],[236,270,0,2],[-659,332,0,3],[700,0,0,3],[-544,446,0,3],[-603,423,0,3],[705,139,0,3],[-317,562,0,2],[-88,61,1,2],[703,25,0,3],[-489,605,1,3],[-569,382,1,3],[-225,86,1,2],[-183,128,1,2],[162,78,0,2],[-283,728,0,3],[412,571,0,3],[566,438,0,3],[595,-27,0,2],[-266,638,0,3],[-211,121,0,2],[-62,762,1,3],[518,157,0,2],[-401,45,0,2],[-231,650,0,3],[467,-18,0,2],[155,700,0,3],[686,2,1,3],[385,616,1,3],[-698,62,0,3],[422,62,1,2],[514,541,0,3],[158,155,0,2],[-690,86,0,3],[544,674,0,3],[-327,609,0,3],[192,269,0,2],[6,837,0,3],[-428,91,0,2],[682,103,0,3],[-123,700,0,3],[243,273,0,2],[-578,368,0,3],[526,671,0,3],[703,-34,0,3],[88,161,1,2],[-8,135,1,2],[-82,93,0,2],[42,830,1,3],[690,103,1,3],[-200,696,0,3],[362,640,1,3],[-140,787,1,3],[514,516,0,3],[59,112,0,2],[676,53,0,3],[453,602,0,3],[-272,655,1,3],[26,774,1,3],[-405,591,0,3],[-41,50,1,2],[78,753,0,3],[-71,45,0,2],[513,600,1,3],[47,38,0,2],[526,560,0,3],[-52,29,1,2],[-485,475,0,3],[-41,100,0,2],[-89,84,1,2],[34,93,0,2],[-28,46,0,2],[2,55,1,2],[-15,162,0,2],[-54,39,1,2],[-37,39,0,2],[-61,84,0,2],[-440,636,0,3],[-20,123,1,2],[500,560,0,3],[-76,75,0,2],[-33,39,1,2],[-63,50,1,2]],"Triggiani":[[-221,456,0,2]]},"zones":[{"zone":"Rim","share":23.4,"fg":60.2,"made":80,"attempts":133,"rank":15,"allowedFg":59.6,"allowedRank":3},{"zone":"Paint","share":16.9,"fg":42.7,"made":41,"attempts":96,"rank":14,"allowedFg":40.7,"allowedRank":3},{"zone":"Mid-range","share":9.8,"fg":39.3,"made":22,"attempts":56,"rank":8,"allowedFg":30.4,"allowedRank":2},{"zone":"Corner three","share":9.1,"fg":51.9,"made":27,"attempts":52,"rank":1,"allowedFg":33.3,"allowedRank":4},{"zone":"Above-break three","share":40.8,"fg":31.0,"made":72,"attempts":232,"rank":13,"allowedFg":35.1,"allowedRank":10}],"offense":[{"type":"P&R ball handler","share":18.7,"ppp":0.81,"rank":13},{"type":"Catch and shoot","share":18.5,"ppp":1.11,"rank":9},{"type":"Transition","share":16.3,"ppp":1.28,"rank":2},{"type":"Catch and drive","share":10.1,"ppp":0.97,"rank":3},{"type":"Cut","share":7.7,"ppp":0.75,"rank":16},{"type":"P&R roll man","share":5.5,"ppp":0.54,"rank":16},{"type":"Handoff","share":5.1,"ppp":0.86,"rank":7},{"type":"Isolation","share":5.1,"ppp":0.97,"rank":4},{"type":"Put-back","share":4.1,"ppp":1.45,"rank":3},{"type":"Off screen","share":3.2,"ppp":0.52,"rank":16},{"type":"Pick and pop","share":2.8,"ppp":1.15,"rank":2},{"type":"Post-up","share":2.8,"ppp":0.2,"rank":16}],"defense":[{"type":"P&R ball handler","share":22.9,"ppp":0.87,"rank":1},{"type":"Catch and shoot","share":15.2,"ppp":1.12,"rank":6},{"type":"Transition","share":11.6,"ppp":0.94,"rank":2},{"type":"Cut","share":8.2,"ppp":1.32,"rank":16},{"type":"Catch and drive","share":8.0,"ppp":0.9,"rank":9},{"type":"P&R roll man","share":6.1,"ppp":0.64,"rank":1},{"type":"Handoff","share":6.1,"ppp":0.55,"rank":2},{"type":"Put-back","share":6.0,"ppp":1.23,"rank":4},{"type":"Isolation","share":4.7,"ppp":0.82,"rank":8},{"type":"Post-up","share":4.6,"ppp":0.79,"rank":9},{"type":"Off screen","share":3.5,"ppp":1.32,"rank":16},{"type":"Pick and pop","share":3.2,"ppp":0.61,"rank":3}],"assists":[{"passer":"D. Brown","scorer":"Olivari","n":25,"plays":[["Catch and shoot",11],["Transition",7],["Catch and drive",3]],"shot":"threes","shotN":21},{"passer":"D. Brown","scorer":"Bigelow","n":23,"plays":[["Transition",7],["Catch and shoot",6],["Pick and pop",4]],"shot":"threes","shotN":12},{"passer":"D. Brown","scorer":"C. Brown","n":13,"plays":[["Transition",7],["Catch and shoot",4],["Cut",1]],"shot":"threes","shotN":7},{"passer":"C. Brown","scorer":"Bayehe","n":12,"plays":[["Transition",5],["Cut",2],["Pick and pop",2]],"shot":"baskets at the rim","shotN":5},{"passer":"D. Brown","scorer":"Niang","n":11,"plays":[["Catch and shoot",3],["Transition",3],["Cut",3]],"shot":"baskets at the rim","shotN":4},{"passer":"Olivari","scorer":"Bigelow","n":10,"plays":[["Catch and shoot",4],["Transition",3],["Catch and drive",1]],"shot":"threes","shotN":5}],"allgames":[{"name":"Olivari","full":"Quincy Olivari","games":17,"minutes":488,"min":28.7,"pts":18.5,"reb":4.5,"ast":3.2,"tov":2.5,"twos":[43,103],"threes":[55,151],"plays":306,"ppp":0.97,"ft":[63,78]},{"name":"C. Brown","full":"Charlie Brown","games":17,"minutes":442,"min":26.0,"pts":11.2,"reb":4.1,"ast":2.6,"tov":3.5,"twos":[32,84],"threes":[29,86],"plays":226,"ppp":0.77,"ft":[40,48]},{"name":"D. Brown","full":"Darius Brown","games":17,"minutes":441,"min":26.0,"pts":10.8,"reb":3.2,"ast":6.8,"tov":3.2,"twos":[39,67],"threes":[18,64],"plays":180,"ppp":0.89,"ft":[51,62]},{"name":"Bigelow","full":"Isaiah Bigelow","games":17,"minutes":396,"min":23.3,"pts":12.6,"reb":5.5,"ast":1.9,"tov":1.0,"twos":[50,89],"threes":[28,84],"plays":189,"ppp":1.08,"ft":[31,46]},{"name":"Mawugbe","full":"Selom Mawugbe","games":17,"minutes":381,"min":22.4,"pts":3.7,"reb":5.9,"ast":0.9,"tov":1.5,"twos":[22,43],"threes":[0,0],"plays":75,"ppp":0.76,"ft":[19,32]},{"name":"Bayehe","full":"Philippe Jordan Bayehe","games":15,"minutes":361,"min":24.1,"pts":9.3,"reb":5.3,"ast":1.2,"tov":1.3,"twos":[43,71],"threes":[10,29],"plays":117,"ppp":1.08,"ft":[23,29]},{"name":"Niang","full":"Cheickh Niang","games":17,"minutes":308,"min":18.1,"pts":7.8,"reb":2.5,"ast":0.8,"tov":1.2,"twos":[33,66],"threes":[16,43],"plays":130,"ppp":0.94,"ft":[18,27]},{"name":"Bertini","full":"Alessandro Bertini","games":12,"minutes":230,"min":19.1,"pts":5.7,"reb":2.1,"ast":0.5,"tov":0.6,"twos":[8,17],"threes":[14,35],"plays":56,"ppp":1.18,"ft":[10,16]},{"name":"Bouza","full":"Jose Alfred Medina Bouza","games":12,"minutes":134,"min":11.2,"pts":4.7,"reb":1.8,"ast":0.2,"tov":0.5,"twos":[12,21],"threes":[8,20],"plays":51,"ppp":1.06,"ft":[8,10]},{"name":"Forray","full":"Toto Forray","games":14,"minutes":131,"min":9.4,"pts":1.9,"reb":0.6,"ast":1.3,"tov":0.5,"twos":[6,11],"threes":[4,14],"plays":32,"ppp":0.78,"ft":[3,4]},{"name":"Bayo","full":"Mansour Bayo","games":7,"minutes":50,"min":7.1,"pts":2.1,"reb":1.7,"ast":0.0,"tov":0.4,"twos":[5,10],"threes":[0,1],"plays":13,"ppp":0.92,"ft":[5,6]},{"name":"Cattapan","full":"Federico Cattapan","games":8,"minutes":26,"min":3.3,"pts":0.8,"reb":0.4,"ast":0.2,"tov":0.1,"twos":[1,4],"threes":[1,4],"plays":10,"ppp":0.6,"ft":[1,2]},{"name":"Barra","full":"Antonio Barra","games":2,"minutes":6,"min":3.0,"pts":0.0,"reb":0.0,"ast":0.0,"tov":0.0,"twos":[0,0],"threes":[0,1],"plays":1,"ppp":0.0,"ft":[0,0]},{"name":"Jahovics","full":"Markuss Jahovics","games":1,"minutes":4,"min":3.6,"pts":0.0,"reb":0.0,"ast":0.0,"tov":0.0,"twos":[0,0],"threes":[0,1],"plays":1,"ppp":0.0,"ft":[0,0]},{"name":"Triggiani","full":"Vittorio Triggiani","games":1,"minutes":2,"min":1.7,"pts":0.0,"reb":1.0,"ast":0.0,"tov":0.0,"twos":[0,1],"threes":[0,0],"plays":1,"ppp":0.0,"ft":[0,0]}],"comparison":[{"stat":"Points per 100 possessions","opp":93.7,"team":107.6,"oppRank":13,"teamRank":1},{"stat":"Points allowed per 100 possessions","opp":94.2,"team":107.7,"oppRank":3,"teamRank":16},{"stat":"Turnovers per 100 possessions","opp":19.0,"team":13.9,"oppRank":16,"teamRank":6},{"stat":"Effective FG%","opp":51.2,"team":59.5,"oppRank":12,"teamRank":1},{"stat":"Opponents' effective FG%","opp":49.3,"team":56.4,"oppRank":2,"teamRank":14},{"stat":"Defensive rebound %","opp":66.3,"team":67.7,"oppRank":15,"teamRank":11},{"stat":"Paint points per game","opp":26.9,"team":41.0,"oppRank":16,"teamRank":1}],"coverage":{"labels":["over","switch","under","hedge","double"],"opp":[45.0,36.0,9.0,8.0,2.0],"team":[54.0,19.0,12.0,11.0,3.0],"league":[53.0,27.0,9.0,10.0,1.0]},"onoff":[{"name":"Bigelow","id":9327,"diff":22.1,"on":6.7,"off":-15.4,"minutes":394},{"name":"Bertini","id":439,"diff":9.6,"on":3.7,"off":-5.9,"minutes":227},{"name":"D. Brown","id":9330,"diff":4.8,"on":-1.0,"off":-5.8,"minutes":442},{"name":"Mawugbe","id":7449,"diff":-2.6,"on":-3.7,"off":-1.1,"minutes":382},{"name":"Forray","id":2148,"diff":-2.6,"on":-4.7,"off":-2.1,"minutes":131},{"name":"C. Brown","id":9329,"diff":-2.7,"on":-3.6,"off":-0.9,"minutes":445},{"name":"Olivari","id":9328,"diff":-4.3,"on":-3.8,"off":0.5,"minutes":489},{"name":"Bayehe","id":378,"diff":-6.7,"on":-5.8,"off":0.9,"minutes":362},{"name":"Bouza","id":9170,"diff":-10.9,"on":-11.3,"off":-0.4,"minutes":135},{"name":"Niang","id":7279,"diff":-13.4,"on":-9.9,"off":3.5,"minutes":308}],"shotclock":{"bins":["0-8 s","8-16 s","16-24 s"],"share":[36.0,40.0,24.0],"leagueShare":[29.0,45.0,26.0],"ppp":[1.08,1.07,0.77],"leaguePpp":[1.07,1.04,0.95]},"turnovers":[21,18,16,21,13,15,13,18,15],"faces":{"teams":{"LBA":16,"EuroCup":32},"rows":[{"stat":"Points allowed per 100 possessions","LBA":{"value":94.2,"rank":3},"EuroCup":{"value":98.9,"rank":24}},{"stat":"Opponents' effective FG%","LBA":{"value":49.3,"rank":2},"EuroCup":{"value":51.9,"rank":12}},{"stat":"Opponents' free throws per 100 FGA","LBA":{"value":35.6,"rank":10},"EuroCup":{"value":38.4,"rank":28}},{"stat":"Defensive rebound %","LBA":{"value":66.3,"rank":15},"EuroCup":{"value":67.4,"rank":29}},{"stat":"Points per 100 possessions","LBA":{"value":93.7,"rank":13},"EuroCup":{"value":93.8,"rank":23}},{"stat":"Turnovers per 100 possessions","LBA":{"value":19.0,"rank":16},"EuroCup":{"value":17.3,"rank":21}}]},"playtypes":{"Bertini":[{"type":"Catch and shoot","n":14,"share":0.25,"ppp":1.93},{"type":"P&R ball handler","n":11,"share":0.196,"ppp":0.82}],"C. Brown":[{"type":"P&R ball handler","n":50,"share":0.221,"ppp":0.9},{"type":"Transition","n":48,"share":0.212,"ppp":0.98},{"type":"Catch and shoot","n":36,"share":0.159,"ppp":0.72},{"type":"Catch and drive","n":32,"share":0.142,"ppp":0.62},{"type":"Cut","n":13,"share":0.058,"ppp":0.69},{"type":"Isolation","n":12,"share":0.053,"ppp":0.75},{"type":"Off screen","n":10,"share":0.044,"ppp":0.7}],"Niang":[{"type":"Catch and shoot","n":25,"share":0.192,"ppp":0.72},{"type":"Transition","n":22,"share":0.169,"ppp":1.18},{"type":"Catch and drive","n":21,"share":0.162,"ppp":1.0},{"type":"P&R ball handler","n":15,"share":0.115,"ppp":1.0},{"type":"Handoff","n":12,"share":0.092,"ppp":0.75},{"type":"Cut","n":11,"share":0.085,"ppp":1.27},{"type":"Put-back","n":11,"share":0.085,"ppp":0.82}],"D. Brown":[{"type":"P&R ball handler","n":64,"share":0.356,"ppp":0.94},{"type":"Transition","n":36,"share":0.2,"ppp":1.08},{"type":"Isolation","n":16,"share":0.089,"ppp":1.25},{"type":"Handoff","n":14,"share":0.078,"ppp":0.43},{"type":"Catch and shoot","n":11,"share":0.061,"ppp":1.09}],"Bigelow":[{"type":"Catch and shoot","n":56,"share":0.296,"ppp":0.82},{"type":"Transition","n":34,"share":0.18,"ppp":1.21},{"type":"Catch and drive","n":22,"share":0.116,"ppp":1.0},{"type":"Put-back","n":13,"share":0.069,"ppp":1.92},{"type":"Cut","n":13,"share":0.069,"ppp":1.15},{"type":"Pick and pop","n":12,"share":0.063,"ppp":1.17},{"type":"P&R roll man","n":11,"share":0.058,"ppp":0.82}],"Bouza":[{"type":"Catch and shoot","n":18,"share":0.353,"ppp":1.33}],"Bayehe":[{"type":"Catch and shoot","n":19,"share":0.162,"ppp":1.16},{"type":"P&R roll man","n":18,"share":0.154,"ppp":0.94},{"type":"Cut","n":17,"share":0.145,"ppp":0.94},{"type":"Post-up","n":16,"share":0.137,"ppp":0.62},{"type":"Transition","n":13,"share":0.111,"ppp":1.92},{"type":"Put-back","n":11,"share":0.094,"ppp":1.55},{"type":"Pick and pop","n":11,"share":0.094,"ppp":0.82}],"Olivari":[{"type":"P&R ball handler","n":99,"share":0.324,"ppp":0.84},{"type":"Transition","n":61,"share":0.199,"ppp":1.31},{"type":"Catch and shoot","n":54,"share":0.176,"ppp":1.28},{"type":"Isolation","n":22,"share":0.072,"ppp":0.59},{"type":"Catch and drive","n":21,"share":0.069,"ppp":0.76},{"type":"Handoff","n":20,"share":0.065,"ppp":1.05},{"type":"Off screen","n":17,"share":0.056,"ppp":0.29}],"Mawugbe":[{"type":"P&R roll man","n":17,"share":0.227,"ppp":0.76},{"type":"Post-up","n":14,"share":0.187,"ppp":0.5},{"type":"Put-back","n":11,"share":0.147,"ppp":1.18},{"type":"Cut","n":11,"share":0.147,"ppp":0.82},{"type":"Transition","n":10,"share":0.133,"ppp":1.5}],"Forray":[{"type":"Catch and shoot","n":13,"share":0.406,"ppp":0.92}]},"pnr":[{"name":"Olivari","n":112,"screener":"Mawugbe","screenerN":41,"solutions":[{"label":"Three off the dribble","n":37,"pts":36},{"label":"Floater or mid-range","n":33,"pts":25},{"label":"Drive to the rim","n":23,"pts":22},{"label":"Roll man","n":13,"pts":11},{"label":"Pick and pop","n":6,"pts":3}]},{"name":"D. Brown","n":86,"screener":"Mawugbe","screenerN":32,"solutions":[{"label":"Three off the dribble","n":27,"pts":27},{"label":"Floater or mid-range","n":24,"pts":27},{"label":"Drive to the rim","n":6,"pts":6},{"label":"Roll man","n":13,"pts":18},{"label":"Pick and pop","n":16,"pts":25}]},{"name":"C. Brown","n":64,"screener":"Mawugbe","screenerN":27,"solutions":[{"label":"Three off the dribble","n":20,"pts":24},{"label":"Floater or mid-range","n":16,"pts":13},{"label":"Drive to the rim","n":6,"pts":8},{"label":"Roll man","n":15,"pts":12},{"label":"Pick and pop","n":7,"pts":9}]}],"rotation":[[{"lanes":[["D. Brown",0.89],["Olivari",1.0],["C. Brown",0.94],["Mawugbe",0.83],["Bayehe",0.64]],"alts":[["Bouza",0.48],["Bertini",0.18],["Niang",0.05]]},{"lanes":[["D. Brown",0.87],["Olivari",1.0],["C. Brown",0.92],["Mawugbe",0.83],["Bayehe",0.64]],"alts":[["Bouza",0.45],["Bertini",0.18],["Niang",0.09]]},{"lanes":[["D. Brown",0.88],["Olivari",1.0],["C. Brown",0.86],["Mawugbe",0.81],["Bayehe",0.66]],"alts":[["Bouza",0.48],["Bertini",0.17],["Niang",0.13],["Forray",0.01]]},{"lanes":[["D. Brown",0.82],["Olivari",1.0],["C. Brown",0.81],["Mawugbe",0.74],["Bayehe",0.66]],"alts":[["Bouza",0.44],["Bertini",0.19],["Niang",0.13],["Forray",0.12],["Bigelow",0.08]]},{"lanes":[["D. Brown",0.6],["Olivari",0.92],["C. Brown",0.73],["Mawugbe",0.67],["Bayehe",0.55]],"alts":[["Bigelow",0.42],["Niang",0.38],["Bouza",0.32],["Bertini",0.24],["Forray",0.17]]},{"lanes":[["Olivari",0.76],["Bigelow",0.65],["C. Brown",0.64],["Niang",0.55],["Mawugbe",0.64]],"alts":[["D. Brown",0.54],["Bayehe",0.47],["Forray",0.33],["Bouza",0.23],["Bertini",0.18]]},{"lanes":[["Forray",0.56],["Olivari",0.61],["Bigelow",0.94],["Niang",0.65],["Mawugbe",0.58]],"alts":[["C. Brown",0.55],["Bayehe",0.42],["D. Brown",0.33],["Bertini",0.25],["Bouza",0.11]]},{"lanes":[["Forray",0.56],["Bigelow",0.95],["Niang",0.68],["C. Brown",0.49],["Bayehe",0.47]],"alts":[["Mawugbe",0.43],["Olivari",0.42],["Bertini",0.41],["D. Brown",0.3],["Bouza",0.17],["Bayo",0.1],["Cattapan",0.02]]},{"lanes":[["D. Brown",0.4],["Bertini",0.51],["Bigelow",0.91],["Niang",0.78],["Bayehe",0.5]],"alts":[["C. Brown",0.39],["Forray",0.35],["Olivari",0.34],["Mawugbe",0.32],["Bouza",0.21],["Bayo",0.15],["Cattapan",0.12]]},{"lanes":[["D. Brown",0.51],["Bertini",0.49],["Bigelow",0.88],["Niang",0.75],["Bayehe",0.48]],"alts":[["Forray",0.34],["Mawugbe",0.34],["Bouza",0.31],["C. Brown",0.27],["Olivari",0.26],["Bayo",0.2],["Cattapan",0.19]]}],[{"lanes":[["D. Brown",0.65],["Bertini",0.46],["Bigelow",0.8],["Niang",0.68],["Bayehe",0.46]],"alts":[["Olivari",0.41],["C. Brown",0.36],["Bouza",0.36],["Mawugbe",0.31],["Bayo",0.17],["Forray",0.16],["Jahovics",0.06],["Barra",0.06],["Cattapan",0.06]]},{"lanes":[["D. Brown",0.62],["Olivari",0.46],["Bertini",0.49],["Bigelow",0.78],["Niang",0.69]],"alts":[["C. Brown",0.43],["Bayehe",0.41],["Mawugbe",0.36],["Bouza",0.24],["Forray",0.18],["Bayo",0.17],["Barra",0.06],["Jahovics",0.05],["Cattapan",0.04]]},{"lanes":[["D. Brown",0.6],["Olivari",0.63],["Bigelow",0.73],["C. Brown",0.55],["Niang",0.53]],"alts":[["Bertini",0.45],["Mawugbe",0.45],["Bayehe",0.44],["Forray",0.2],["Bayo",0.2],["Bouza",0.14],["Jahovics",0.05],["Barra",0.02]]},{"lanes":[["D. Brown",0.64],["Olivari",0.72],["C. Brown",0.65],["Bigelow",0.58],["Mawugbe",0.53]],"alts":[["Bayehe",0.52],["Niang",0.37],["Bertini",0.31],["Forray",0.27],["Bouza",0.18],["Bayo",0.13],["Barra",0.06],["Jahovics",0.04]]},{"lanes":[["D. Brown",0.59],["Olivari",0.81],["C. Brown",0.68],["Mawugbe",0.61],["Bayehe",0.54]],"alts":[["Bigelow",0.53],["Niang",0.42],["Bouza",0.29],["Bertini",0.22],["Forray",0.19],["Bayo",0.05],["Barra",0.05],["Cattapan",0.02]]},{"lanes":[["D. Brown",0.62],["Olivari",0.85],["C. Brown",0.79],["Bayehe",0.61],["Mawugbe",0.59]],"alts":[["Bigelow",0.51],["Niang",0.4],["Bouza",0.21],["Forray",0.18],["Bertini",0.14],["Barra",0.05],["Cattapan",0.05]]},{"lanes":[["Olivari",0.82],["C. Brown",0.67],["Bigelow",0.57],["Bayehe",0.7],["Mawugbe",0.57]],"alts":[["Niang",0.55],["D. Brown",0.52],["Forray",0.18],["Bertini",0.16],["Cattapan",0.11],["Bouza",0.08],["Barra",0.06]]},{"lanes":[["Olivari",0.81],["C. Brown",0.69],["Bigelow",0.68],["Mawugbe",0.62],["Bayehe",0.57]],"alts":[["D. Brown",0.44],["Niang",0.42],["Forray",0.24],["Bertini",0.23],["Cattapan",0.18],["Bouza",0.08],["Bayo",0.04]]},{"lanes":[["Olivari",0.69],["C. Brown",0.68],["Bigelow",0.65],["Bayehe",0.68],["Mawugbe",0.52]],"alts":[["D. Brown",0.48],["Niang",0.4],["Cattapan",0.33],["Bertini",0.27],["Forray",0.14],["Bouza",0.1],["Bayo",0.05]]},{"lanes":[["D. Brown",0.51],["Olivari",0.72],["C. Brown",0.55],["Bigelow",0.49],["Bayehe",0.68]],"alts":[["Niang",0.47],["Bertini",0.46],["Mawugbe",0.41],["Forray",0.25],["Bouza",0.19],["Cattapan",0.14],["Bayo",0.12]]}],[{"lanes":[["D. Brown",0.77],["Olivari",1.0],["C. Brown",0.76],["Bigelow",0.47],["Mawugbe",0.83]],"alts":[["Bayehe",0.4],["Bertini",0.36],["Bouza",0.24],["Niang",0.17]]},{"lanes":[["D. Brown",0.77],["Olivari",1.0],["C. Brown",0.75],["Mawugbe",0.8],["Bayehe",0.43]],"alts":[["Bigelow",0.43],["Bertini",0.34],["Niang",0.25],["Bouza",0.22]]},{"lanes":[["D. Brown",0.73],["Olivari",0.9],["Bertini",0.42],["C. Brown",0.75],["Mawugbe",0.84]],"alts":[["Bigelow",0.39],["Bayehe",0.38],["Bouza",0.27],["Niang",0.24],["Forray",0.07]]},{"lanes":[["D. Brown",0.66],["Olivari",0.9],["C. Brown",0.72],["Bigelow",0.53],["Mawugbe",0.69]],"alts":[["Bayehe",0.48],["Bertini",0.45],["Niang",0.31],["Bouza",0.2],["Forray",0.06]]},{"lanes":[["D. Brown",0.7],["Olivari",0.81],["Bigelow",0.7],["C. Brown",0.63],["Mawugbe",0.57]],"alts":[["Bayehe",0.53],["Niang",0.43],["Bertini",0.3],["Forray",0.15],["Bouza",0.13],["Bayo",0.05]]},{"lanes":[["D. Brown",0.58],["Olivari",0.55],["Bigelow",0.9],["C. Brown",0.64],["Niang",0.52]],"alts":[["Mawugbe",0.51],["Bayehe",0.48],["Forray",0.36],["Bertini",0.35],["Bayo",0.06],["Bouza",0.05]]},{"lanes":[["D. Brown",0.56],["Bigelow",0.8],["C. Brown",0.67],["Niang",0.6],["Bayehe",0.58]],"alts":[["Olivari",0.46],["Mawugbe",0.46],["Forray",0.35],["Bertini",0.31],["Bouza",0.15],["Bayo",0.06]]},{"lanes":[["Olivari",0.47],["Niang",0.78],["Bigelow",0.68],["C. Brown",0.64],["Bayehe",0.73]],"alts":[["D. Brown",0.43],["Forray",0.41],["Bertini",0.29],["Mawugbe",0.28],["Bouza",0.21],["Bayo",0.08]]},{"lanes":[["D. Brown",0.58],["Niang",0.72],["Bigelow",0.6],["C. Brown",0.58],["Bayehe",0.58]],"alts":[["Olivari",0.5],["Bertini",0.37],["Forray",0.37],["Mawugbe",0.32],["Bouza",0.2],["Bayo",0.16],["Cattapan",0.02]]},{"lanes":[["D. Brown",0.58],["Olivari",0.52],["Bigelow",0.62],["Niang",0.61],["C. Brown",0.6]],"alts":[["Bayehe",0.44],["Forray",0.43],["Bertini",0.39],["Mawugbe",0.34],["Bayo",0.21],["Bouza",0.18],["Cattapan",0.07]]}],[{"lanes":[["Olivari",0.56],["C. Brown",0.68],["Bigelow",0.67],["Niang",0.53],["Bayehe",0.62]],"alts":[["D. Brown",0.53],["Bertini",0.42],["Mawugbe",0.31],["Forray",0.28],["Bayo",0.18],["Bouza",0.17],["Cattapan",0.06]]},{"lanes":[["Olivari",0.6],["C. Brown",0.7],["Bigelow",0.64],["Niang",0.52],["Bayehe",0.67]],"alts":[["D. Brown",0.51],["Bertini",0.37],["Forray",0.31],["Mawugbe",0.29],["Bouza",0.17],["Bayo",0.16],["Cattapan",0.05]]},{"lanes":[["D. Brown",0.66],["Olivari",0.66],["C. Brown",0.75],["Bigelow",0.69],["Bayehe",0.57]],"alts":[["Mawugbe",0.45],["Bertini",0.39],["Niang",0.25],["Forray",0.18],["Bayo",0.17],["Bouza",0.17],["Cattapan",0.06]]},{"lanes":[["D. Brown",0.71],["Olivari",0.71],["C. Brown",0.71],["Bigelow",0.71],["Mawugbe",0.72]],"alts":[["Bertini",0.4],["Niang",0.3],["Bayehe",0.28],["Forray",0.2],["Bouza",0.17],["Bayo",0.07],["Cattapan",0.02]]},{"lanes":[["D. Brown",0.78],["Olivari",0.75],["C. Brown",0.63],["Bigelow",0.59],["Mawugbe",0.68]],"alts":[["Bertini",0.49],["Bayehe",0.39],["Niang",0.37],["Bouza",0.14],["Forray",0.11],["Bayo",0.07]]},{"lanes":[["D. Brown",0.89],["Olivari",0.71],["C. Brown",0.76],["Bigelow",0.53],["Mawugbe",0.77]],"alts":[["Bayehe",0.44],["Bertini",0.43],["Niang",0.35],["Bouza",0.06],["Bayo",0.05],["Forray",0.01]]},{"lanes":[["D. Brown",0.91],["Olivari",0.8],["C. Brown",0.66],["Mawugbe",0.68],["Bayehe",0.56]],"alts":[["Bigelow",0.53],["Niang",0.47],["Bertini",0.33],["Bouza",0.05]]},{"lanes":[["D. Brown",0.94],["Olivari",0.89],["C. Brown",0.62],["Niang",0.55],["Mawugbe",0.59]],"alts":[["Bayehe",0.53],["Bigelow",0.48],["Bertini",0.31],["Bayo",0.05],["Bouza",0.03]]},{"lanes":[["D. Brown",0.94],["Olivari",0.85],["C. Brown",0.67],["Bigelow",0.55],["Bayehe",0.58]],"alts":[["Mawugbe",0.55],["Niang",0.47],["Bertini",0.3],["Bayo",0.06],["Triggiani",0.03]]},{"lanes":[["D. Brown",0.9],["Olivari",0.81],["C. Brown",0.59],["Niang",0.58],["Mawugbe",0.58]],"alts":[["Bigelow",0.52],["Bayehe",0.52],["Bertini",0.37],["Bayo",0.06],["Triggiani",0.06]]}]],"hands":{"Bertini":["Right",40,40],"C. Brown":["Right",121,123],"Niang":["Right",60,60],"D. Brown":["Right",86,86],"Cattapan":["Left",5,5],"Bigelow":["Right",124,125],"Bouza":["Right",22,23],"Bayehe":["Right",48,55],"Olivari":["Right",189,189],"Mawugbe":["Right",6,6],"Forray":["Right",21,21]},"sides":{"Bertini":{"pnr":[{"label":"Drives left","n":4,"pts":4,"n3":0,"pts3":0},{"label":"Drives right","n":1,"pts":2,"n3":0,"pts3":0},{"label":"Shoots, left side","n":3,"pts":3,"n3":3,"pts3":3},{"label":"Shoots, right side","n":2,"pts":0,"n3":2,"pts3":0}]},"C. Brown":{"pnr":[{"label":"Drives left","n":13,"pts":16,"n3":0,"pts3":0},{"label":"Drives right","n":3,"pts":3,"n3":0,"pts3":0},{"label":"Shoots, left side","n":17,"pts":18,"n3":13,"pts3":18},{"label":"Shoots, right side","n":9,"pts":8,"n3":7,"pts3":6}]},"Niang":{"pnr":[{"label":"Drives left","n":2,"pts":4,"n3":0,"pts3":0},{"label":"Drives right","n":1,"pts":2,"n3":0,"pts3":0},{"label":"Shoots, left side","n":4,"pts":3,"n3":3,"pts3":3},{"label":"Shoots, right side","n":5,"pts":6,"n3":4,"pts3":6}]},"D. Brown":{"pnr":[{"label":"Drives left","n":13,"pts":18,"n3":0,"pts3":0},{"label":"Drives right","n":3,"pts":4,"n3":0,"pts3":0},{"label":"Shoots, left side","n":14,"pts":15,"n3":8,"pts3":9},{"label":"Shoots, right side","n":27,"pts":23,"n3":19,"pts3":18}],"iso":[{"label":"Drives left","n":2,"pts":3,"n3":0,"pts3":0},{"label":"Drives right","n":3,"pts":5,"n3":0,"pts3":0},{"label":"Shoots, left side","n":6,"pts":4,"n3":4,"pts3":2},{"label":"Shoots, right side","n":5,"pts":8,"n3":1,"pts3":3}]},"Olivari":{"pnr":[{"label":"Drives left","n":15,"pts":12,"n3":0,"pts3":0},{"label":"Drives right","n":26,"pts":27,"n3":0,"pts3":0},{"label":"Shoots, left side","n":22,"pts":13,"n3":16,"pts3":12},{"label":"Shoots, right side","n":30,"pts":31,"n3":21,"pts3":24}]}}}</script>
+<script>
+const DATA = JSON.parse(document.getElementById("story-data").textContent);
+
+// ---- hand-entered (source: reports/hudl_api/trento_hudl_only, Hudl numbers) ----
+// Labels and groups of the two-competition chart (DATA.faces, in this order).
+const FACE_LABELS = {
+  "Points allowed per 100 possessions": ["Points allowed per 100 possessions", ""],
+  "Opponents' effective FG%": ["Opponents' effective field-goal %", "%"],
+  "Opponents' free throws per 100 FGA": ["Opponents' free throws per 100 shots", ""],
+  "Defensive rebound %": ["Defensive rebounds: share of opponents' misses taken", "%"],
+  "Points per 100 possessions": ["Points scored per 100 possessions", ""],
+  "Turnovers per 100 possessions": ["Turnovers per 100 possessions", ""],
+};
+const FACE_GROUPS = { "Points allowed per 100 possessions": "Defense", "Points per 100 possessions": "Attack" };
+const KEEPS = 3;   // the first three pick-and-roll endings are the handler's own shot, the others a pass to the screener
+const LOWER_IS_BETTER = new Set(["Points allowed per 100 possessions", "Turnovers per 100 possessions", "Opponents' effective FG%"]);
+const STAT_LABELS = {
+  "Points per 100 possessions": "Scored per 100 poss.", "Points allowed per 100 possessions": "Allowed per 100 poss.",
+  "Turnovers per 100 possessions": "Turnovers per 100", "Effective FG%": "Effective FG%", "Opponents' effective FG%": "Opponents' eFG%",
+  "Defensive rebound %": "Defensive rebound %", "Paint points per game": "Paint points a game",
+};
+const ZONE_LABELS = { "Rim": "At the rim", "Paint": "Rest of the paint", "Mid-range": "Mid-range", "Corner three": "Corner three", "Above-break three": "Three above the break" };
+const LEAGUE_TURNOVERS = 13;   // Serie A average per game, rounded [numbers.txt, team table]
+// Drives left / right [individual_tendencies.md, drives and shot habits].
+const DRIVES = [["Olivari", 16, 39], ["C. Brown", 26, 5], ["D. Brown", 16, 4], ["Niang", 11, 8], ["Bigelow", 7, 2]];
+const TIP_SPOTS = [[0, 790], [-500, 500], [500, 500], [-390, 130], [330, 60]];
+const SIDE_MIN = 5;      // plays on each side before the two sides are compared
+const SIDE_LEAN = 0.65;  // share of one side from which a player "goes mostly" there
+const SIDE_GAP = 0.25;   // difference in points per play worth a sentence
+const CORNER_MAX_Y = 142.5;    // a three taken within 1.43 m of the baseline is a corner three (hudl.opponent_report)
+// The next six: role in the rotation (roster and starts) and ball screens set [Hudl events, 17 games].
+const NEXT_ROLES = { "Mawugbe": "Starting center", "Bertini": "Guard off the bench", "Bouza": "Forward off the bench", "Forray": "Backup point guard", "Bayo": "Backup center", "Cattapan": "End of the bench" };
+const SCREENS = { "Mawugbe": 111, "Bayo": 17, "Bouza": 16 };
+const FEW_MINUTES = 100;   // total minutes under which a card is flagged as a small sample
+// The six highest-volume shooters [individual_tendencies.md, defense_tendencies.md].
+const SIX = [
+  { name: "Olivari", number: 8, role: "The scorer",
+    hook: "Twenty-one points a night. Sooner or later every Trento possession looks for him.",
+    strengths: ["21.6 points a game, 43% from three on 9 attempts", "1.13 points per play, on the most plays of the team", "Shoots threes from everywhere, both corners included"],
+    weaknesses: ["28% from three in the EuroCup (19 of 67)", "As a defender he allows the most points per shot of the starters", "2.4 turnovers a game"],
+    know: "Drives right on 39 of 55 drives. Nine step-backs, the most of the team." },
+  { name: "D. Brown", number: 0, role: "The passer",
+    hook: "He sets the table: seven assists a game. The shot is another story.",
+    strengths: ["7.0 assists a game", "The team is 5 points per 100 better with him on the floor", "46% from three in the EuroCup (13 of 28)"],
+    weaknesses: ["5 of 36 from three in Serie A", "3.6 turnovers a game", "0.66 points per play in Serie A"],
+    know: "Drives left on 16 of 20 drives. His threes come from the top and the right wing." },
+  { name: "C. Brown", number: 4, role: "The third ball handler",
+    hook: "The wing who handles the ball, and the one who loses it most.",
+    strengths: ["11.3 points a game", "One play in five is a fast break", "As a defender he allows 41% shooting"],
+    weaknesses: ["4.1 turnovers a game, the most of the team", "0.83 points per play"],
+    know: "Drives left on 26 of 31 drives." },
+  { name: "Bigelow", number: 24, role: "The sixth man",
+    hook: "Never a starter, and the player Trento misses most when he sits.",
+    strengths: ["12.2 points in 21 minutes off the bench", "Best on/off of the team: 22 points per 100", "1.16 points per play"],
+    weaknesses: ["Rarely creates: 9 drives in 173 shots", "31% from three in the EuroCup (13 of 42)"],
+    know: "Third screener of the team: 56 of the 309 pick-and-rolls in the feed." },
+  { name: "Bayehe", number: 26, role: "The big man who scores",
+    hook: "Rim first, with a three from the top when left alone.",
+    strengths: ["5.8 rebounds a game", "26 of 37 on two-point shots in the EuroCup", "Adds threes from the top: 6 of 15 in Serie A"],
+    weaknesses: ["The team is 7 points per 100 worse with him on the floor", "Allows 1.08 points per shot as a defender"],
+    know: "Second screener of the team: 75 of the 309 pick-and-rolls in the feed (Mawugbe 111)." },
+  { name: "Niang", number: 7, role: "The stopper",
+    hook: "Comes in to defend. Opponents shoot 34% against him.",
+    strengths: ["Allows 0.78 points per shot, the fewest of the team", "40% of his shots are lay-ups or dunks", "Drives both ways: 11 left, 8 right"],
+    weaknesses: ["Worst on/off of the rotation: 13 points per 100 worse", "1.8 turnovers a game in the EuroCup"],
+    know: "Handles the ball on 16 pick-and-rolls in 17 games, an occasional option." },
+];
+
+// ---- helpers ----
+const $ = (name) => document.querySelector(`[data-chart="${name}"]`);
+const byName = new Map(DATA.players.map((p) => [p.name, p]));
+const photo = (name, cls = "face") => (byName.get(name)?.id ? `<img class="${cls}" src="photo_${byName.get(name).id}.jpg" alt="${name}" loading="lazy" onerror="this.remove()">` : "");
+const ordinal = (n) => n + (["th", "st", "nd", "rd"][n % 100 > 10 && n % 100 < 14 ? 0 : n % 10] || "th");
+const pct = (share) => `${Math.round(share * 100)}%`;
+const rankChip = (rank, of = 16) => `<span class="chip ${rank <= 5 ? "good" : rank >= of - 4 ? "bad" : ""}">${ordinal(rank)}</span>`;
+const shotZone = ([x, y, , pts]) => (pts === 3 ? (y <= CORNER_MAX_Y ? "corner" : "arc") : Math.hypot(x, y) <= 150 ? "rim" : "mid");
+
+const COURT_VIEW = { x: -760, y: -175, w: 1520, h: 1120 };
+const COURT_LINES = `<rect class="floor" x="-750" y="-157.5" width="1500" height="1110"/>
+  <path class="l" d="M-750,945 V-157.5 H750 V945"/><rect class="l" x="-245" y="-157.5" width="490" height="580"/>
+  <circle class="l" cx="0" cy="422.5" r="180"/><path class="l" d="M-660,-157.5 V140 A675,675 0 0 0 660,140 V-157.5"/>
+  <path class="l" d="M-125,0 A125,125 0 0 0 125,0"/><line class="l" x1="-91.5" x2="91.5" y1="-37.5" y2="-37.5"/><circle class="l" r="22.5"/>`;
+
+/** Half court with the basket at the top (180-degree rotation of the data frame, as in every court of the site). */
+function court(shots, radius = 15) {
+  const step = Math.min(8, 1400 / Math.max(shots.length, 1));
+  const dots = shots.map((shot, i) =>
+    `<circle class="s ${shot[2] ? "in" : "out"} z-${shotZone(shot)}" cx="${-shot[0]}" cy="${shot[1]}" r="${radius}" style="transition-delay:${Math.round(i * step)}ms"/>`).join("");
+  return `<svg class="court" viewBox="${COURT_VIEW.x} ${COURT_VIEW.y} ${COURT_VIEW.w} ${COURT_VIEW.h}" role="img">${COURT_LINES}${dots}</svg>`;
+}
+const barRow = (key, label, width, cls, num, delay = 0) =>
+  `<div class="row" data-key="${key}"><span class="lab">${label}</span>` +
+  `<div class="bar ${cls} g" style="width:${Math.max(width, 1)}%;transition-delay:${delay}ms"></div><span class="num">${num}</span></div>`;
+const duel = (values, classes, top, delay) => `<div class="duel">${values.map((v, i) =>
+  `<div class="bar ${classes[i]} g" style="width:${Math.max((v / top) * 100, 1)}%;transition-delay:${delay}ms"></div>`).join("")}</div>`;
+
+// ---- charts ----
+function drawResults() {
+  $("strip").innerHTML = DATA.results.map((g, i) =>
+    `<i class="${g.scored > g.allowed ? "teal" : "red"} pop" style="transition-delay:${i * 45}ms" title="${g.opponent} ${g.scored}-${g.allowed}">${g.competition[0]}</i>`).join("");
+  const league = DATA.results.filter((g) => g.competition === "LBA");
+  const top = Math.max(...league.map((g) => Math.max(g.scored, g.allowed)));
+  $("results").innerHTML = league.map((g, i) => {
+    const won = g.scored > g.allowed;
+    return `<div class="col"><span class="score" style="margin-bottom:${Math.round(Math.max(4, ((g.allowed - g.scored) / top) * 170 + 8))}px">${g.scored}-${g.allowed}</span>` +
+      `<div class="bar ${won ? "teal" : "red"} g up" style="height:${(g.scored / top) * 68}%;transition-delay:${i * 70}ms">` +
+      `<i style="bottom:${(g.allowed / g.scored) * 100}%"></i></div>` +
+      `<span class="opp">${g.opponent}</span><span>${g.home ? "home" : "away"}</span></div>`;
+  }).join("");
+}
+
+function drawFaces() {
+  const colors = { LBA: "teal", EuroCup: "violet" };
+  const track = (row, key, unit) => {
+    const teams = DATA.faces.teams[key];
+    return `<div class="track"><i class="sw ${colors[key]}" data-left="calc((100% - 132px) * ${(row[key].rank - 1) / (teams - 1)})" style="left:0"></i>` +
+      `<span class="val"><b>${row[key].value.toFixed(1)}${unit}</b> · ${ordinal(row[key].rank)} of ${teams}</span></div>`;
+  };
+  $("faces").innerHTML = DATA.faces.rows.map((row) => {
+    const [label, unit] = FACE_LABELS[row.stat];
+    return (FACE_GROUPS[row.stat] ? `<div class="facegroup">${FACE_GROUPS[row.stat]}</div>` : "") +
+      `<div class="rank" data-key="${row.stat}"><div class="name">${label}</div>${Object.keys(colors).map((key) => track(row, key, unit)).join("")}</div>`;
+  }).join("");
+}
+
+function drawPickAndRoll() {
+  DATA.pnr.forEach((handler, h) => {
+    const top = Math.max(...handler.solutions.map((s) => s.n));
+    const row = (s, i) => barRow(s.label, s.label, (s.n / top) * 100, i < KEEPS ? "teal" : "violet",
+      `<b>${pct(s.n / handler.n)}</b> · ${s.n} · ${s.n ? (s.pts / s.n).toFixed(2) : "-"} pts`, i * 70);
+    $(`pnr-${h}`).innerHTML = `<div class="grp">He shoots</div>${handler.solutions.slice(0, KEEPS).map(row).join("")}` +
+      `<div class="grp">He passes to the screener</div>${handler.solutions.slice(KEEPS).map((s, i) => row(s, i + KEEPS)).join("")}`;
+  });
+}
+
+function drawCompare() {
+  $("compare").innerHTML = DATA.comparison.map((r, i) => {
+    const themBetter = LOWER_IS_BETTER.has(r.stat) ? r.opp < r.team : r.opp > r.team;
+    const top = Math.max(r.opp, r.team);
+    const bar = (value, cls, better) => `<div class="bar ${cls} g" style="width:${(value / top) * 100}%;${better ? "box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--teal);" : ""}transition-delay:${i * 60}ms"></div>`;
+    return `<div class="row"><span class="lab">${STAT_LABELS[r.stat]}</span><div class="duel">${bar(r.opp, "white", themBetter)}${bar(r.team, "amber", !themBetter)}</div>` +
+      `<span class="num vals"><span><b>${r.opp.toFixed(1)}</b> · ${ordinal(r.oppRank)}</span><span><b>${r.team.toFixed(1)}</b> · ${ordinal(r.teamRank)}</span></span></div>`;
+  }).join("");
+}
+
+function drawLineup() {
+  const roles = ["Point guard", "Guard", "Wing", "Forward", "Center"];
+  const five = DATA.rotation[0][0].lanes.map(([name, share], i) => {
+    const [x, y] = TIP_SPOTS[i];
+    return `<div class="spot pop" style="left:${((x - COURT_VIEW.x) / COURT_VIEW.w) * 100}%;top:${((y - COURT_VIEW.y) / COURT_VIEW.h) * 100}%;transition-delay:${i * 130}ms">` +
+      `${photo(name, "")}${name}<small><span class="r">${roles[i]} · </span>${pct(share)}</small></div>`;
+  }).join("");
+  $("lineup").innerHTML = court([]) + five;
+}
+
+function drawMinutes() {
+  const rows = DATA.players.filter((p) => p.games > 3 && p.min >= 9);
+  $("minutes").innerHTML = rows.map((p, i) =>
+    barRow(p.name, photo(p.name) + p.name, (p.min / 30) * 100, "teal", `<b>${Math.round(p.min)}'</b> · ${p.pts.toFixed(1)} pts`, i * 40)).join("");
+}
+
+function drawZones() {
+  const top = Math.max(...DATA.zones.map((z) => z.share));
+  $("zones").innerHTML = DATA.zones.map((z, i) =>
+    barRow(z.zone, ZONE_LABELS[z.zone], (z.share / top) * 100, "teal", `<b>${Math.round(z.fg)}%</b>${rankChip(z.rank)}`, i * 60)).join("");
+}
+
+function drawPlayTypes(name, rows, value, number) {
+  const top = Math.max(...rows.map(value));
+  $(name).innerHTML = rows.map((r, i) => barRow(r.type, r.type, (value(r) / top) * 100, "teal", number(r), i * 45)).join("");
+}
+
+function drawClock() {
+  const c = DATA.shotclock;
+  const top = Math.max(...c.share, ...c.leagueShare);
+  $("clock").innerHTML = c.bins.map((bin, i) =>
+    `<div class="row"><span class="lab">${bin}</span>${duel([c.share[i], c.leagueShare[i]], ["white", "violet"], top, i * 90)}` +
+    `<span class="num"><b>${Math.round(c.share[i])}%</b> · ${c.ppp[i].toFixed(2)} pts <small>(${c.leaguePpp[i].toFixed(2)})</small></span></div>`).join("");
+}
+
+function drawTurnovers() {
+  const top = Math.max(...DATA.turnovers);
+  $("turnovers").innerHTML = DATA.turnovers.map((n, i) =>
+    `<div class="col"><span class="score">${n}</span><div class="bar ${n >= 15 ? "teal" : "violet"} g up" style="height:${(n / top) * 78}%;transition-delay:${i * 70}ms">` +
+    `<i style="bottom:${(LEAGUE_TURNOVERS / n) * 100}%"></i></div><span class="opp">game ${i + 1}</span></div>`).join("");
+}
+
+// How passer and scorer are connected: the passer is the assist field of the feed, the play is the scorer's.
+const ASSIST_PLAYS = {
+  "Catch and shoot": "pass for a shot on the catch", "Catch and drive": "pass, then a drive",
+  "P&R ball handler": "pick-and-roll: the scorer shoots off the dribble",
+  "P&R roll man": "pick-and-roll: pass to the roll man", "Pick and pop": "pick-and-roll: pass to the screener who pops out",
+  "Handoff": "handoff", "Cut": "pass to a cut", "Off screen": "pass to a shooter coming off a screen",
+  "Transition": "fast break", "Post-up": "pass into the post", "Isolation": "pass, then one-on-one", "Put-back": "put-back",
+};
+
+function drawAssists() {
+  $("assists").innerHTML = DATA.assists.map((a, i) => {
+    const plays = a.plays.map(([kind, n]) => `<li><b>${n}</b> ${ASSIST_PLAYS[kind]}</li>`).join("");
+    const shot = a.shotN * 2 >= a.n ? `<li class="shot"><b>${a.shotN}</b> of the ${a.n} are ${a.shot}</li>` : "";
+    return `<div class="pair pop" style="transition-delay:${i * 90}ms"><span>${photo(a.passer)}${a.passer}</span><i class="arrow"></i>` +
+      `<span>${photo(a.scorer)}${a.scorer}</span><b>${a.n}</b><ul>${plays}${shot}</ul></div>`;
+  }).join("");
+}
+
+function drawDrives() {
+  $("drives").innerHTML = DRIVES.map(([name, left, right], i) => {
+    const seg = (value, text) => `<div class="bar ${value === Math.max(left, right) ? "teal" : "pale"} g seg" style="flex:${value};transition-delay:${i * 90}ms">${value} ${text}</div>`;
+    return `<div class="row" style="grid-template-columns:var(--label) 1fr"><span class="lab">${photo(name)}${name}</span><div class="split">${seg(left, "left")}${seg(right, "right")}</div></div>`;
+  }).join("");
+}
+
+function drawOnOff() {
+  const top = Math.max(...DATA.onoff.map((p) => Math.abs(p.diff)));
+  $("onoff").innerHTML = DATA.onoff.map((p, i) => {
+    const bar = `<div class="bar ${p.diff >= 0 ? "teal" : "violet"} g" style="width:${(Math.abs(p.diff) / top) * 100}%;transition-delay:${i * 50}ms"></div>`;
+    return `<div class="row" data-key="${p.name}"><span class="lab">${photo(p.name)}${p.name}</span>` +
+      `<div class="axis2"><div class="neg">${p.diff < 0 ? bar : ""}</div><div class="pos">${p.diff >= 0 ? bar : ""}</div></div>` +
+      `<span class="num"><b>${p.diff > 0 ? "+" : ""}${Math.round(p.diff)}</b></span></div>`;
+  }).join("");
+}
+
+function drawCoverage() {
+  const c = DATA.coverage;
+  const top = Math.max(...c.opp, ...c.league, ...c.team);
+  $("coverage").innerHTML = c.labels.slice(0, 4).map((label, i) =>
+    `<div class="row" data-key="${label}"><span class="lab" style="text-transform:capitalize">${label}</span>` +
+    `${duel([c.opp[i], c.league[i], c.team[i]], ["white", "violet", "amber"], top, i * 90)}` +
+    `<span class="num"><b>${Math.round(c.opp[i])}%</b> · ${Math.round(c.league[i])}% · ${Math.round(c.team[i])}%</span></div>`).join("");
+}
+
+/** Shot map with its caption and the share and accuracy of the three zones. */
+function shotPanel(name) {
+  const shots = DATA.shots[name] || [];
+  if (!shots.length) return `<div class="map"><p class="cap">No shot in ${DATA.results.length} games.</p></div>`;
+  const made = shots.filter((shot) => shot[2]).length;
+  const zoneRow = ([label, zones], i) => {
+    const taken = shots.filter((shot) => zones.includes(shotZone(shot)));
+    const share = taken.length / shots.length;
+    const makes = taken.length ? `${pct(taken.filter((shot) => shot[2]).length / taken.length)} made` : "none";
+    return barRow(label, label, share * 100, "teal", `<b>${pct(share)}</b> of his shots · ${makes}`, i * 80);
+  };
+  const zones = [["At the rim", ["rim"]], ["Other twos", ["mid"]], ["Threes", ["corner", "arc"]]].map(zoneRow).join("");
+  return `<div class="map"><div class="courtbox">${court(shots, 19)}</div>
+    <p class="cap">${shots.length} shots in ${DATA.results.length} games, ${made} made (${Math.round((made / shots.length) * 100)}%)</p>
+    <h4>Where his shots come from</h4><div class="rows" style="--label: 84px">${zones}</div></div>`;
+}
+
+/** Favourite and most efficient play of a player (play types with 10 plays or more). */
+function playTiles(name) {
+  const types = DATA.playtypes[name];
+  if (!types) return `<p class="know" style="margin:0 0 18px">No play type with 10 plays or more.</p>`;
+  const best = types.reduce((a, b) => (b.ppp > a.ppp ? b : a));
+  return `<div class="plays"><div><span>Favourite play</span><b>${types[0].type}</b><small>${pct(types[0].share)} of his plays · ${types[0].ppp.toFixed(2)} points each</small></div>` +
+    `<div><span>Most efficient play</span><b>${best.type}</b><small>${best.ppp.toFixed(2)} points each · ${best.n} plays</small></div></div>`;
+}
+const list = (items) => items.map((item) => `<li>${item}</li>`).join("");
+
+/** Percentage made and attempts a game of twos, threes and free throws, from [made, attempted] totals. */
+function shootLine(p) {
+  const cell = (label, shots) => `<div><span>${label}</span><b>${shots[1] ? `${Math.round((shots[0] / shots[1]) * 100)}%` : "-"}</b>` +
+    `<small>${(shots[1] / p.games).toFixed(1)} a game</small></div>`;
+  return `<div class="shoot">${cell("2pt shots", p.twos)}${cell("3pt shots", p.threes)}${cell("Free throws", p.ft)}</div>`;
+}
+
+/** Shooting hand of a player, from his jumpers, floaters and hooks. */
+function handLine(name) {
+  const hand = DATA.hands[name];
+  return hand ? `<p class="know" style="margin:0 0 8px"><b>${hand[0]}-handed</b> (${hand[1]} of ${hand[2]} jump shots, floaters and hooks)</p>` : "";
+}
+
+/** What changes between left and right: said only when both sides have SIDE_MIN plays or more. */
+function sideNote(left, right, what, where) {
+  const notes = [];
+  const total = left.n + right.n;
+  const more = left.n >= right.n ? ["left", left.n] : ["right", right.n];
+  if (total >= SIDE_MIN * 2 && more[1] / total >= SIDE_LEAN) notes.push(`${what} mostly ${where} the ${more[0]}: ${more[1]} of ${total}`);
+  if (left.n >= SIDE_MIN && right.n >= SIDE_MIN && Math.abs(left.pts / left.n - right.pts / right.n) >= SIDE_GAP) {
+    const [best, worst, side] = left.pts / left.n > right.pts / right.n ? [left, right, "left"] : [right, left, "right"];
+    notes.push(`${what} pay more on the ${side}: ${(best.pts / best.n).toFixed(2)} points against ${(worst.pts / worst.n).toFixed(2)}`);
+  }
+  return notes;
+}
+
+/** Left and right after the pick-and-roll (and in isolation, for the players who score well there): a panel under the card. */
+function sidePanel(name) {
+  const sides = DATA.sides[name];
+  if (!sides) return "";
+  const each = (kind, points, plays) => (plays ? `<span>${kind} <b>${(points / plays).toFixed(2)} pts</b></span>` : "");
+  const seg = (plays, cls, delay) => (plays ? `<div class="bar ${cls} g seg" style="flex:${plays};transition-delay:${delay}ms">${plays}</div>` : "");
+  const blocks = [["pnr", "After the pick-and-roll"], ["iso", "In isolation"]].filter(([key]) => sides[key]).map(([key, title]) => {
+    const rows = sides[key];
+    const top = Math.max(...rows.map((r) => r.n));
+    const bar = (r, i) => `<div class="row" data-key="${r.label}"><span class="lab">${i % 2 ? "Right" : "Left"}</span>` +
+      `<div class="split" style="width:${Math.max((r.n / top) * 100, 1)}%">${seg(r.n - r.n3, "teal", i * 70)}${seg(r.n3, "violet", i * 70)}</div>` +
+      `<span class="num vals">${each("2pt", r.pts - r.pts3, r.n - r.n3)}${each("3pt", r.pts3, r.n3)}</span></div>`;
+    const half = (head, from) => `<div><h5>${head}</h5><div class="rows">${rows.slice(from, from + 2).map((r, i) => bar(r, from + i)).join("")}</div></div>`;
+    const notes = [...sideNote(rows[0], rows[1], "Drives", "to"), ...sideNote(rows[2], rows[3], "Shots without a drive", "from")];
+    return `<div class="block"><h4>${title}</h4><div class="halves">${half("Drives", 0)}${half("Shoots without a drive, by side of the floor", 2)}</div>` +
+      `<p class="know"><b>${notes.length ? `${notes.join(". ")}.` : "No clear difference between the two sides."}</b></p></div>`;
+  }).join("");
+  return `<details class="sides"><summary><span>Left or right: pick-and-roll${sides.iso ? " and isolation" : ""}<small>Plays and points per play by side</small></span></summary>` +
+    `<div class="head"><div class="legend"><span><i class="sw teal"></i>two-point plays</span><span><i class="sw violet"></i>three-point plays</span></div></div>` +
+    `${blocks}<p class="know foot">In each bar: number of plays. On the right: points per play, twos and threes apart. "Shoots" = pull-ups and threes without a drive.</p></details>`;
+}
+
+function drawPlayers() {
+  document.getElementById("players").innerHTML = SIX.map((s) => {
+    const p = byName.get(s.name);
+    return `<section class="player" data-reveal>
+      <div class="id"><span class="jersey">${s.number}</span>${photo(s.name, "photo")}
+        <h3>${p.full}</h3><p class="role">${s.role}</p>${handLine(s.name)}<p class="hook">${s.hook}</p>
+        <div class="nums"><div><b>${p.pts.toFixed(1)}</b>points</div><div><b>${Math.round(p.min)}'</b>minutes</div><div><b>${p.ast.toFixed(1)}</b>assists</div></div>${shootLine(p)}
+        <p class="know" style="margin-top:6px">Per game, Serie A. Shooting: % made and attempts a game.</p></div>
+      ${shotPanel(s.name)}
+      <div>${playTiles(s.name)}<h4 class="s">Strengths</h4><ul>${list(s.strengths)}</ul><h4 class="w">Where his numbers drop</h4><ul class="w">${list(s.weaknesses)}</ul>
+        <p class="know">Good to know: ${s.know}</p></div>${sidePanel(s.name)}</section>`;
+  }).join("");
+}
+
+/** Cards of the six players after the first six, by minutes played in all games; numbers only, no hand-written notes. */
+function drawNextPlayers() {
+  const first = new Set(SIX.map((s) => s.name));
+  const games = DATA.results.length;
+  const onOff = new Map(DATA.onoff.map((p) => [p.name, p]));
+  document.getElementById("players-next").innerHTML = DATA.allgames.filter((p) => !first.has(p.name)).slice(0, SIX.length).map((p) => {
+    const flag = p.minutes < FEW_MINUTES ? `<p class="flag">Played very little: ${p.minutes} minutes in ${p.games} of ${games} games. Read these numbers with care.</p>` : "";
+    const facts = [
+      `${p.reb.toFixed(1)} rebounds, ${p.ast.toFixed(1)} assists, ${p.tov.toFixed(1)} turnovers a game`,
+      `Twos: ${p.twos[0]} of ${p.twos[1]}. Threes: ${p.threes[0]} of ${p.threes[1]}`,
+      p.ppp === null ? "No play recorded" : `${p.ppp.toFixed(2)} points per play, on ${p.plays} plays`,
+    ];
+    if (onOff.has(p.name)) facts.push(`With him on the floor the team is ${Math.abs(Math.round(onOff.get(p.name).diff))} points per 100 possessions ${onOff.get(p.name).diff >= 0 ? "better" : "worse"}`);
+    if (SCREENS[p.name]) facts.push(`Sets ${SCREENS[p.name]} of the 309 pick-and-rolls in the feed`);
+    return `<section class="player seen">
+      <div class="id">${photo(p.name, "photo")}
+        <h3>${p.full}</h3><p class="role">${NEXT_ROLES[p.name] || "Bench"}</p>${handLine(p.name)}${flag}
+        <div class="nums"><div><b>${p.pts.toFixed(1)}</b>points</div><div><b>${Math.round(p.min)}'</b>minutes</div><div><b>${p.games}</b>games</div></div>${shootLine(p)}
+        <p class="know" style="margin-top:6px">Per game he played, Serie A and EuroCup (${games} team games). Shooting: % made and attempts a game.</p></div>
+      ${shotPanel(p.name)}
+      <div>${playTiles(p.name)}<h4 class="s">His numbers</h4><ul>${list(facts)}</ul></div>${sidePanel(p.name)}</section>`;
+  }).join("");
+}
+
+function drawRotation() {
+  const section = document.getElementById("rotation");
+  const info = document.getElementById("rotation-info");
+  const ROLE_SHORT = ["PG", "G", "W", "F", "C"];
+  const ROTATION_HELP = "One column or row per role, from point guard to center. Pick a player, or tap a minute. 17 games.";
+  const names = [...new Set(DATA.rotation.flat().flatMap((m) => m.lanes.map(([n]) => n)))];
+  document.getElementById("rotation-chips").innerHTML = names.map((n) => `<button type="button" data-name="${n}">${n}</button>`).join("");
+  document.getElementById("rotation-grid").innerHTML = DATA.rotation.map((quarter, q) => {
+    const head = `<span></span>${quarter.map((_, m) => `<span class="mh">min ${m + 1}</span>`).join("")}`;
+    const lanes = [0, 1, 2, 3, 4].map((lane) => `<span class="ql"><b>${lane ? "" : "Q" + (q + 1)}</b><em>${ROLE_SHORT[lane]}</em></span>` + quarter.map((minute, m) => {
+      const [name, share] = minute.lanes[lane];
+      return `<div class="cell" data-name="${name}" data-q="${q}" data-m="${m}" style="transition-delay:${(q * 10 + m) * 18}ms;background:rgba(26,26,46,${0.06 + share * 0.84});color:${share > 0.45 ? "#fff" : "#1a1a2e"}">${name}<small>${pct(share)}</small></div>`;
+    }).join("")).join("");
+    return `<h4 class="qt">Quarter ${q + 1}</h4><div class="q">${head}${lanes}</div>`;
+  }).join("");
+
+  function focus(name, cell) {
+    section.classList.toggle("focus", Boolean(name));
+    section.querySelectorAll(".cell").forEach((c) => { c.classList.toggle("same", c.dataset.name === name); c.classList.toggle("pick", c === cell); });
+    section.querySelectorAll(".chips button").forEach((b) => b.classList.toggle("sel", b.dataset.name === name));
+    if (!name) { info.textContent = ROTATION_HELP; return; }
+    if (cell) {
+      const minute = DATA.rotation[cell.dataset.q][cell.dataset.m];
+      const share = minute.lanes.find(([n]) => n === name)[1];
+      const others = minute.alts.slice(0, 5).map(([n, s]) => `${n} ${pct(s)}`).join(", ");
+      info.innerHTML = `<b>Quarter ${Number(cell.dataset.q) + 1}, minute ${Number(cell.dataset.m) + 1}:</b> ${name} is on the court ${pct(share)} of the time. Other options: ${others || "none"}.`;
+    } else {
+      const cells = DATA.rotation.flat().filter((m) => m.lanes.some(([n]) => n === name)).length;
+      info.innerHTML = `<b>${name}</b> is among the five most used players in ${cells} of the 40 minutes. Tap a minute for the other options.`;
+    }
+  }
+  focus(null, null);
+  let current = null;
+  section.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-name]");
+    if (!target) return;
+    const cell = target.classList.contains("cell") ? target : null;
+    const repeat = current === target;
+    current = repeat ? null : target;
+    focus(repeat ? null : target.dataset.name, repeat ? null : cell);
+  });
+}
+
+drawResults(); drawFaces(); drawPickAndRoll(); drawCompare(); drawLineup(); drawMinutes(); drawZones();
+drawPlayTypes("offense", DATA.offense, (r) => r.share, (r) => `<b>${r.ppp.toFixed(2)}</b>${rankChip(r.rank)}`);
+drawPlayTypes("defense", [...DATA.defense].sort((a, b) => a.ppp - b.ppp), (r) => r.ppp, (r) => `<b>${r.ppp.toFixed(2)}</b>${rankChip(r.rank)}`);
+drawClock(); drawTurnovers(); drawAssists(); drawDrives(); drawOnOff(); drawCoverage(); drawPlayers(); drawNextPlayers(); drawRotation();
+$("teamshots").innerHTML = court(Object.values(DATA.shots).flat(), 12);
+
+// ---- scroll: which chart is shown, what is highlighted, what has been revealed ----
+const figures = new Map([...document.querySelectorAll(".stage figure")].map((f) => [f.dataset.id, f]));
+const sections = [...document.querySelectorAll(".scrolly")].map((scrolly) => ({
+  stage: scrolly.querySelector(".stage"), steps: [...scrolly.querySelectorAll(".step")], current: null,
+}));
+const reveals = [...document.querySelectorAll("[data-reveal]")];
+const progress = document.getElementById("progress");
+const PHONE = matchMedia("(max-width: 900px)");
+
+/** Move the dots that slide to their place, set the court zoom and dim the rows a step does not talk about. */
+function activate(figure, step) {
+  figure.querySelectorAll("[data-left]").forEach((el) => { el.style.left = el.dataset.left; });
+  if (step.dataset.zoom) {
+    figure.dataset.zoom = step.dataset.zoom;
+    document.getElementById("zoomnote").textContent = step.dataset.note;
+  }
+  const keys = step.dataset.hl ? step.dataset.hl.split(",") : null;
+  figure.querySelectorAll("[data-key]").forEach((row) => row.classList.toggle("dim", Boolean(keys) && !keys.includes(row.dataset.key)));
+}
+
+function countUp(el) {
+  const target = Number(el.dataset.count);
+  const decimals = Number(el.dataset.decimals || 0);
+  const start = performance.now();
+  const tick = (now) => {
+    const t = Math.min((now - start) / 900, 1);
+    el.textContent = (target * (1 - (1 - t) ** 3)).toFixed(decimals) + (el.dataset.suffix || "");
+    if (t < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+/** Shrink a chart that is taller than its stage (small phones, short laptop screens). */
+function fit() {
+  for (const figure of figures.values()) {
+    const chart = figure.firstElementChild;
+    chart.style.transform = "";
+    const scale = Math.min(1, figure.clientHeight / chart.offsetHeight);
+    if (scale < 1) chart.style.transform = `scale(${scale})`;
+  }
+}
+
+function update() {
+  for (const section of sections) {
+    const stageBox = section.stage.getBoundingClientRect();
+    const middle = PHONE.matches ? (stageBox.bottom + innerHeight) / 2 : innerHeight / 2;
+    let best = section.steps[0];
+    let bestDistance = Infinity;
+    for (const step of section.steps) {
+      const box = step.getBoundingClientRect();
+      const distance = Math.abs((box.top + box.bottom) / 2 - middle);
+      if (distance < bestDistance) [best, bestDistance] = [step, distance];
+    }
+    if (best === section.current) continue;
+    const figure = figures.get(best.dataset.fig);
+    if (section.current) {
+      section.current.classList.remove("active");
+      const previous = figures.get(section.current.dataset.fig);
+      if (previous !== figure) previous.classList.remove("on");
+    }
+    best.classList.add("active");
+    figure.classList.add("on");
+    activate(figure, best);
+    section.current = best;
+  }
+  for (let i = reveals.length - 1; i >= 0; i--) {
+    if (reveals[i].getBoundingClientRect().top > innerHeight * 0.82) continue;
+    reveals[i].classList.add("seen");
+    reveals[i].querySelectorAll("[data-count]").forEach(countUp);
+    reveals.splice(i, 1);
+  }
+  progress.style.width = `${(scrollY / (document.documentElement.scrollHeight - innerHeight)) * 100}%`;
+}
+addEventListener("scroll", update, { passive: true });
+addEventListener("resize", () => { fit(); update(); });
+addEventListener("load", () => { fit(); update(); });
+document.fonts?.ready.then(fit);
+fit();
+update();
+</script>
+</body>
+</html>
