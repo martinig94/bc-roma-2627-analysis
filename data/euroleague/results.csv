@@ -125,3 +125,27 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 124,13,2026-11-19,MUN,Fc Bayern Munich,100,BAS,Kosner Baskonia Vitoria-Gasteiz,81,True
 125,13,2026-11-19,PAM,Valencia Basket,92,VIR,Virtus Bologna,87,True
 126,13,2026-11-19,PRS,Paris Basketball,97,HTA,Hapoel Ibi Tel Aviv,96,True
+127,13,2026-11-20,IST,Anadolu Efes Istanbul,107,ASV,Ldlc Asvel Villeurbanne,81,True
+128,13,2026-11-20,BAR,Fc Barcelona,100,RED,Crvena Zvezda Meridianbet Belgrade,103,True
+129,13,2026-11-20,PAR,Partizan Mozzart Bet Belgrade,91,BES,Besiktas Fuzul Istanbul,87,True
+130,13,2026-11-20,OLY,Olympiacos Piraeus,92,MAD,Real Madrid,76,True
+131,14,2026-11-24,RED,Crvena Zvezda Meridianbet Belgrade,84,VIR,Virtus Bologna,108,True
+132,14,2026-11-24,BES,Besiktas Fuzul Istanbul,76,PRS,Paris Basketball,88,True
+133,14,2026-11-24,BAR,Fc Barcelona,77,ULK,Fenerbahce Tarfin Istanbul,83,True
+134,14,2026-11-24,MUN,Fc Bayern Munich,79,TEL,Maccabi Rapyd Tel Aviv,87,True
+135,14,2026-11-24,PAM,Valencia Basket,83,PAN,Panathinaikos Aktor Athens,86,True
+136,14,2026-11-24,ASV,Ldlc Asvel Villeurbanne,91,MIL,Armani Olimpia Milan,95,True
+137,14,2026-11-25,DUB,Dubai Basketball,71,PAR,Partizan Mozzart Bet Belgrade,84,True
+138,14,2026-11-25,BAS,Kosner Baskonia Vitoria-Gasteiz,86,IST,Anadolu Efes Istanbul,81,True
+139,14,2026-11-25,MAD,Real Madrid,108,ZAL,Zalgiris Kaunas,93,True
+140,14,2026-11-25,OLY,Olympiacos Piraeus,104,HTA,Hapoel Ibi Tel Aviv,79,True
+141,15,2026-12-03,HTA,Hapoel Ibi Tel Aviv,74,MIL,Armani Olimpia Milan,83,True
+142,15,2026-12-03,IST,Anadolu Efes Istanbul,78,PAM,Valencia Basket,79,True
+143,15,2026-12-03,MUN,Fc Bayern Munich,77,PRS,Paris Basketball,87,True
+144,15,2026-12-03,ULK,Fenerbahce Tarfin Istanbul,95,RED,Crvena Zvezda Meridianbet Belgrade,85,True
+145,15,2026-12-03,MAD,Real Madrid,89,BAR,Fc Barcelona,77,True
+146,15,2026-12-04,BES,Besiktas Fuzul Istanbul,72,PAN,Panathinaikos Aktor Athens,84,True
+147,15,2026-12-04,ZAL,Zalgiris Kaunas,90,DUB,Dubai Basketball,109,True
+148,15,2026-12-03,BAS,Kosner Baskonia Vitoria-Gasteiz,89,TEL,Maccabi Rapyd Tel Aviv,64,True
+149,15,2026-12-03,VIR,Virtus Bologna,83,PAR,Partizan Mozzart Bet Belgrade,89,True
+150,15,2026-12-04,OLY,Olympiacos Piraeus,97,ASV,Ldlc Asvel Villeurbanne,81,True
