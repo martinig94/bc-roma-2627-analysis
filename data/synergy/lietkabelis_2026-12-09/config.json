@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Lietkabelis",
+    "abbr": "Lie",
+    "games": 8,
+    "games_all": 19
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 8,
+    "games_all": 17
+  },
+  "league": "EuroCup",
+  "competition": "EuroCup",
+  "league_games_each": 8,
+  "season": "2026-27",
+  "date": "5 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

@@ -1,0 +1,129 @@
+player,dimension,category,fgm,fga
+Baslyk,play_type,Spot Up,5,21
+Baslyk,play_type,Transition,2,3
+Baslyk,play_type,Offensive Rebounds (Put Backs),2,3
+Baslyk,play_type,P&R Roll Man,1,2
+Baslyk,play_type,Cut,1,2
+Baslyk,play_type,Other,1,4
+Baslyk,play_type,Off Screen,0,1
+Baslyk,shot_location,Top 3,0,1
+Baslyk,shot_location,Paint,5,9
+Baslyk,shot_location,Wing 3,4,15
+Baslyk,shot_location,Corner 3,3,10
+Baslyk,shot_location,Mid-range,0,1
+Fevrier,play_type,Spot Up,6,17
+Fevrier,play_type,Transition,6,9
+Fevrier,play_type,Cut,4,5
+Fevrier,play_type,Other,3,5
+Fevrier,play_type,Offensive Rebounds (Put Backs),2,3
+Fevrier,play_type,Off Screen,2,3
+Fevrier,play_type,P&R Roll Man,0,2
+Fevrier,play_type,P&R Ball Handler,0,1
+Fevrier,play_type,Isolation,1,1
+Fevrier,shot_location,Wing 3,3,9
+Fevrier,shot_location,Paint,10,14
+Fevrier,shot_location,Mid-range,7,11
+Fevrier,shot_location,Corner 3,3,9
+Fevrier,shot_location,Top 3,1,3
+Ilic,play_type,P&R Roll Man,2,5
+Ilic,play_type,Other,4,7
+Ilic,play_type,Cut,3,8
+Ilic,play_type,Offensive Rebounds (Put Backs),3,6
+Ilic,play_type,Transition,2,3
+Ilic,play_type,Spot Up,0,1
+Ilic,shot_location,Paint,13,27
+Ilic,shot_location,Mid-range,1,3
+Jaramaz,play_type,P&R Ball Handler,13,38
+Jaramaz,play_type,Spot Up,3,15
+Jaramaz,play_type,Transition,3,6
+Jaramaz,play_type,Isolation,2,5
+Jaramaz,play_type,Other,0,4
+Jaramaz,play_type,Off Screen,1,3
+Jaramaz,shot_location,Wing 3,4,16
+Jaramaz,shot_location,Mid-range,1,11
+Jaramaz,shot_location,Paint,14,30
+Jaramaz,shot_location,Corner 3,0,5
+Jaramaz,shot_location,Top 3,3,9
+Kennedy,play_type,Spot Up,7,18
+Kennedy,play_type,P&R Ball Handler,4,9
+Kennedy,play_type,Transition,6,12
+Kennedy,play_type,Isolation,2,8
+Kennedy,play_type,Off Screen,6,9
+Kennedy,play_type,Other,2,4
+Kennedy,play_type,Offensive Rebounds (Put Backs),2,4
+Kennedy,play_type,Cut,1,1
+Kennedy,shot_location,Mid-range,9,18
+Kennedy,shot_location,Top 3,2,9
+Kennedy,shot_location,Corner 3,3,9
+Kennedy,shot_location,Paint,9,15
+Kennedy,shot_location,Wing 3,7,14
+Maldunas,play_type,P&R Roll Man,7,12
+Maldunas,play_type,Other,0,2
+Maldunas,play_type,Cut,5,6
+Maldunas,play_type,Offensive Rebounds (Put Backs),3,5
+Maldunas,play_type,Transition,1,3
+Maldunas,play_type,Spot Up,0,1
+Maldunas,play_type,Isolation,0,1
+Maldunas,shot_location,Paint,15,25
+Maldunas,shot_location,Mid-range,1,5
+Nemeiksa,play_type,Offensive Rebounds (Put Backs),4,6
+Nemeiksa,play_type,Spot Up,1,5
+Nemeiksa,play_type,Transition,1,2
+Nemeiksa,shot_location,Wing 3,0,3
+Nemeiksa,shot_location,Paint,5,6
+Nemeiksa,shot_location,Corner 3,1,3
+Nemeiksa,shot_location,Mid-range,0,1
+Radzius,play_type,Spot Up,4,10
+Radzius,play_type,P&R Ball Handler,1,5
+Radzius,play_type,Other,0,1
+Radzius,play_type,Isolation,0,2
+Radzius,play_type,Transition,1,1
+Radzius,play_type,Offensive Rebounds (Put Backs),1,1
+Radzius,shot_location,Corner 3,1,2
+Radzius,shot_location,Paint,3,6
+Radzius,shot_location,Wing 3,2,6
+Radzius,shot_location,Mid-range,0,3
+Radzius,shot_location,Top 3,1,3
+Schumacher,play_type,P&R Ball Handler,16,43
+Schumacher,play_type,Spot Up,7,18
+Schumacher,play_type,Isolation,2,6
+Schumacher,play_type,Transition,3,6
+Schumacher,play_type,Other,4,9
+Schumacher,play_type,Cut,2,2
+Schumacher,play_type,Offensive Rebounds (Put Backs),0,1
+Schumacher,play_type,Off Screen,0,1
+Schumacher,shot_location,Top 3,5,7
+Schumacher,shot_location,Wing 3,7,23
+Schumacher,shot_location,Paint,15,30
+Schumacher,shot_location,Mid-range,6,23
+Schumacher,shot_location,Corner 3,1,3
+Simonis,play_type,Spot Up,1,4
+Simonis,play_type,Transition,0,1
+Simonis,shot_location,Wing 3,1,2
+Simonis,shot_location,Mid-range,0,1
+Simonis,shot_location,Corner 3,0,1
+Simonis,shot_location,Paint,0,1
+Sy,play_type,Transition,3,6
+Sy,play_type,Other,2,5
+Sy,play_type,P&R Roll Man,2,5
+Sy,play_type,Cut,4,4
+Sy,play_type,Spot Up,3,4
+Sy,play_type,Off Screen,1,3
+Sy,play_type,Offensive Rebounds (Put Backs),1,2
+Sy,shot_location,Wing 3,1,6
+Sy,shot_location,Corner 3,3,3
+Sy,shot_location,Mid-range,4,6
+Sy,shot_location,Paint,8,13
+Sy,shot_location,Top 3,0,1
+Valinskas,play_type,P&R Ball Handler,10,21
+Valinskas,play_type,Spot Up,8,15
+Valinskas,play_type,Transition,2,5
+Valinskas,play_type,Other,2,2
+Valinskas,play_type,Isolation,1,4
+Valinskas,play_type,Offensive Rebounds (Put Backs),0,1
+Valinskas,play_type,P&R Roll Man,0,1
+Valinskas,shot_location,Wing 3,4,10
+Valinskas,shot_location,Paint,4,10
+Valinskas,shot_location,Mid-range,12,23
+Valinskas,shot_location,Top 3,2,4
+Valinskas,shot_location,Corner 3,1,2

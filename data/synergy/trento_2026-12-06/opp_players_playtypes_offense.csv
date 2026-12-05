@@ -1,0 +1,96 @@
+player,play_type,poss,pts,ppp,full
+Barra,Transition,1,0,0.0,Antonio Barra
+Bayehe,Spot Up,16,20,1.25,Jordan Bayehe
+Bayehe,Cut,14,11,0.786,Jordan Bayehe
+Bayehe,P&R Roll Man,14,10,0.714,Jordan Bayehe
+Bayehe,Post-Up,10,7,0.7,Jordan Bayehe
+Bayehe,Transition,6,13,2.167,Jordan Bayehe
+Bayehe,Offensive Rebounds (Put Backs),3,6,2.0,Jordan Bayehe
+Bayehe,Miscellaneous Plays,2,0,0.0,Jordan Bayehe
+Bayehe,P&R Ball Handler,2,0,0.0,Jordan Bayehe
+Bayo,Cut,1,2,2.0,Mansour Bayo
+Bayo,Miscellaneous Plays,1,1,1.0,Mansour Bayo
+Bayo,Transition,1,0,0.0,Mansour Bayo
+Bertini,Spot Up,18,24,1.333,Alessandro Bertini
+Bertini,Transition,8,6,0.75,Alessandro Bertini
+Bertini,P&R Ball Handler,5,6,1.2,Alessandro Bertini
+Bertini,Miscellaneous Plays,4,1,0.25,Alessandro Bertini
+Bertini,Cut,2,0,0.0,Alessandro Bertini
+Bertini,Handoffs,1,0,0.0,Alessandro Bertini
+Bertini,Off Screen,1,0,0.0,Alessandro Bertini
+Bigelow,Spot Up,37,43,1.162,Isaiah Bigelow
+Bigelow,Cut,18,19,1.056,Isaiah Bigelow
+Bigelow,Transition,17,17,1.0,Isaiah Bigelow
+Bigelow,P&R Roll Man,10,8,0.8,Isaiah Bigelow
+Bigelow,Miscellaneous Plays,6,3,0.5,Isaiah Bigelow
+Bigelow,Offensive Rebounds (Put Backs),4,7,1.75,Isaiah Bigelow
+Bigelow,Handoffs,3,3,1.0,Isaiah Bigelow
+Bigelow,P&R Ball Handler,2,4,2.0,Isaiah Bigelow
+Bigelow,Isolation,1,2,2.0,Isaiah Bigelow
+Bigelow,Off Screen,1,0,0.0,Isaiah Bigelow
+Bigelow,Post-Up,1,2,2.0,Isaiah Bigelow
+Bouza,Spot Up,8,12,1.5,Jose Medina Bouza
+Bouza,P&R Roll Man,3,4,1.333,Jose Medina Bouza
+Bouza,Miscellaneous Plays,2,2,1.0,Jose Medina Bouza
+Bouza,Offensive Rebounds (Put Backs),2,1,0.5,Jose Medina Bouza
+Bouza,Post-Up,1,0,0.0,Jose Medina Bouza
+C.Brown,Spot Up,31,31,1.0,Charlie C.Brown
+C.Brown,P&R Ball Handler,30,21,0.7,Charlie C.Brown
+C.Brown,Transition,30,35,1.167,Charlie C.Brown
+C.Brown,Isolation,9,2,0.222,Charlie C.Brown
+C.Brown,Miscellaneous Plays,8,0,0.0,Charlie C.Brown
+C.Brown,Cut,7,6,0.857,Charlie C.Brown
+C.Brown,Handoffs,5,4,0.8,Charlie C.Brown
+C.Brown,Off Screen,5,2,0.4,Charlie C.Brown
+C.Brown,Offensive Rebounds (Put Backs),1,0,0.0,Charlie C.Brown
+C.Brown,P&R Roll Man,1,0,0.0,Charlie C.Brown
+Cattapan,Cut,3,2,0.667,Federico Cattapan
+Cattapan,Miscellaneous Plays,1,0,0.0,Federico Cattapan
+Cattapan,Off Screen,1,0,0.0,Federico Cattapan
+Cattapan,Offensive Rebounds (Put Backs),1,1,1.0,Federico Cattapan
+Cattapan,Spot Up,1,0,0.0,Federico Cattapan
+Cattapan,Transition,1,3,3.0,Federico Cattapan
+D.Brown,P&R Ball Handler,37,15,0.405,Darius D.Brown
+D.Brown,Transition,24,20,0.833,Darius D.Brown
+D.Brown,Isolation,14,16,1.143,Darius D.Brown
+D.Brown,Spot Up,14,8,0.571,Darius D.Brown
+D.Brown,Handoffs,8,1,0.125,Darius D.Brown
+D.Brown,Miscellaneous Plays,8,6,0.75,Darius D.Brown
+D.Brown,Offensive Rebounds (Put Backs),3,2,0.667,Darius D.Brown
+D.Brown,Off Screen,2,2,1.0,Darius D.Brown
+D.Brown,Cut,1,2,2.0,Darius D.Brown
+D.Brown,P&R Roll Man,1,3,3.0,Darius D.Brown
+Forray,Spot Up,9,7,0.778,Toto Forray
+Forray,P&R Ball Handler,5,0,0.0,Toto Forray
+Forray,Handoffs,3,2,0.667,Toto Forray
+Forray,Miscellaneous Plays,3,2,0.667,Toto Forray
+Forray,Offensive Rebounds (Put Backs),2,2,1.0,Toto Forray
+Forray,Post-Up,2,0,0.0,Toto Forray
+Forray,Transition,1,0,0.0,Toto Forray
+Mawugbe,Offensive Rebounds (Put Backs),10,14,1.4,Selom Mawugbe
+Mawugbe,P&R Roll Man,9,8,0.889,Selom Mawugbe
+Mawugbe,Cut,8,6,0.75,Selom Mawugbe
+Mawugbe,Miscellaneous Plays,7,0,0.0,Selom Mawugbe
+Mawugbe,Post-Up,6,5,0.833,Selom Mawugbe
+Mawugbe,Transition,6,11,1.833,Selom Mawugbe
+Mawugbe,P&R Ball Handler,1,0,0.0,Selom Mawugbe
+Niang,Spot Up,20,18,0.9,Papa Cheikh Niang
+Niang,Transition,16,16,1.0,Papa Cheikh Niang
+Niang,P&R Ball Handler,12,9,0.75,Papa Cheikh Niang
+Niang,Offensive Rebounds (Put Backs),5,6,1.2,Papa Cheikh Niang
+Niang,Cut,4,6,1.5,Papa Cheikh Niang
+Niang,Handoffs,4,5,1.25,Papa Cheikh Niang
+Niang,Miscellaneous Plays,4,2,0.5,Papa Cheikh Niang
+Niang,Off Screen,4,5,1.25,Papa Cheikh Niang
+Niang,Isolation,2,3,1.5,Papa Cheikh Niang
+Niang,P&R Roll Man,1,0,0.0,Papa Cheikh Niang
+Niang,Post-Up,1,0,0.0,Papa Cheikh Niang
+Olivari,P&R Ball Handler,58,52,0.897,Quincy Olivari
+Olivari,Spot Up,39,47,1.205,Quincy Olivari
+Olivari,Transition,35,56,1.6,Quincy Olivari
+Olivari,Isolation,15,12,0.8,Quincy Olivari
+Olivari,Handoffs,11,15,1.364,Quincy Olivari
+Olivari,Off Screen,11,5,0.455,Quincy Olivari
+Olivari,Miscellaneous Plays,10,0,0.0,Quincy Olivari
+Olivari,Offensive Rebounds (Put Backs),2,4,2.0,Quincy Olivari
+Olivari,Cut,1,2,2.0,Quincy Olivari

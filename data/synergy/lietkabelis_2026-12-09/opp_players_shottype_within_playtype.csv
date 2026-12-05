@@ -1,0 +1,76 @@
+player,play_type,shot_type,fga,fgm
+Baslyk,Spot Up,"Guarded, 3PT",10,2
+Baslyk,Spot Up,"Open, 3PT",9,3
+Baslyk,Spot Up,To basket,2,0
+Fevrier,Spot Up,"Guarded, 3PT",7,2
+Fevrier,Spot Up,"Open, 3PT",6,3
+Fevrier,Spot Up,"Guarded, mid-range",1,0
+Fevrier,Spot Up,"Dribble jumper, mid-range",1,1
+Fevrier,Spot Up,"Dribble jumper, 3PT",1,0
+Fevrier,Spot Up,To basket,1,0
+Fevrier,Transition,To basket,6,5
+Fevrier,Transition,"Dribble jumper, short (<17 ft)",1,1
+Fevrier,Transition,"Dribble jumper, 3PT",1,0
+Fevrier,Transition,"Open, 3PT",1,0
+Ilic,Cut,To basket,7,3
+Ilic,Cut,Other,1,0
+Jaramaz,P&R Ball Handler,To basket,16,9
+Jaramaz,P&R Ball Handler,"Dribble jumper, 3PT",15,4
+Jaramaz,P&R Ball Handler,"Dribble jumper, short (<17 ft)",6,0
+Jaramaz,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Jaramaz,Spot Up,To basket,5,1
+Jaramaz,Spot Up,"Guarded, 3PT",5,1
+Jaramaz,Spot Up,"Dribble jumper, 3PT",2,0
+Jaramaz,Spot Up,"Open, 3PT",2,0
+Jaramaz,Spot Up,"Dribble jumper, mid-range",1,1
+Kennedy,Isolation,"Dribble jumper, mid-range",3,1
+Kennedy,Isolation,"Dribble jumper, 3PT",2,0
+Kennedy,Isolation,To basket,2,1
+Kennedy,Isolation,"Dribble jumper, short (<17 ft)",1,0
+Kennedy,Off Screen,"Dribble jumper, short (<17 ft)",3,2
+Kennedy,Off Screen,"Dribble jumper, mid-range",2,1
+Kennedy,Off Screen,"Open, 3PT",2,1
+Kennedy,Off Screen,"Guarded, short (<17 ft)",1,1
+Kennedy,Off Screen,To basket,1,1
+Kennedy,P&R Ball Handler,"Dribble jumper, 3PT",5,1
+Kennedy,P&R Ball Handler,To basket,3,2
+Kennedy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,1
+Kennedy,Spot Up,"Open, 3PT",8,2
+Kennedy,Spot Up,"Guarded, 3PT",5,3
+Kennedy,Spot Up,"Dribble jumper, short (<17 ft)",3,0
+Kennedy,Spot Up,"Dribble jumper, 3PT",2,2
+Kennedy,Transition,To basket,7,5
+Kennedy,Transition,"Guarded, 3PT",2,0
+Kennedy,Transition,"Open, 3PT",2,0
+Kennedy,Transition,"Dribble jumper, short (<17 ft)",1,1
+Maldunas,P&R Roll Man,To basket,12,7
+Radzius,Spot Up,"Open, 3PT",5,3
+Radzius,Spot Up,"Guarded, 3PT",3,1
+Radzius,Spot Up,"Dribble jumper, 3PT",1,0
+Radzius,Spot Up,To basket,1,0
+Schumacher,Other,"Dribble jumper, 3PT",3,1
+Schumacher,Other,To basket,3,1
+Schumacher,Other,Other,1,1
+Schumacher,Other,"Dribble jumper, mid-range",1,0
+Schumacher,Other,"Guarded, 3PT",1,1
+Schumacher,P&R Ball Handler,"Dribble jumper, 3PT",17,7
+Schumacher,P&R Ball Handler,To basket,15,7
+Schumacher,P&R Ball Handler,"Dribble jumper, mid-range",6,1
+Schumacher,P&R Ball Handler,"Dribble jumper, short (<17 ft)",5,1
+Schumacher,Spot Up,To basket,6,3
+Schumacher,Spot Up,"Guarded, 3PT",5,3
+Schumacher,Spot Up,"Dribble jumper, 3PT",3,1
+Schumacher,Spot Up,"Dribble jumper, mid-range",2,0
+Schumacher,Spot Up,"Open, 3PT",1,0
+Schumacher,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Valinskas,P&R Ball Handler,"Dribble jumper, mid-range",7,3
+Valinskas,P&R Ball Handler,"Dribble jumper, short (<17 ft)",6,3
+Valinskas,P&R Ball Handler,"Dribble jumper, 3PT",4,2
+Valinskas,P&R Ball Handler,To basket,4,2
+Valinskas,Spot Up,"Guarded, 3PT",5,3
+Valinskas,Spot Up,"Dribble jumper, mid-range",3,2
+Valinskas,Spot Up,"Open, 3PT",3,2
+Valinskas,Spot Up,"Guarded, mid-range",1,1
+Valinskas,Spot Up,"Dribble jumper, 3PT",1,0
+Valinskas,Spot Up,To basket,1,0
+Valinskas,Spot Up,"Dribble jumper, short (<17 ft)",1,0

@@ -7,7 +7,7 @@ Energy indices per player — two separate scores, from box scores + play-by-pla
                  (fouls drawn count in both indices, on purpose)
 
 Each component is z-scored against all league players with >= 40 minutes (clipped at ±3), the z-scores of an index are
-averaged, and the average is shrunk towards 0 by minutes / (minutes + 120). The figure shows league percentiles.
+averaged, and the average is shrunk towards 0 by mpg / (mpg + 8), mpg = minutes per game. The figure shows league percentiles.
 
 LBA (legabasket play-by-play, data/pbp.csv + data/box_scores.csv):
     python notebooks/energy_indices.py "Openjobmetis Varese"            # one figure per team given; BC Roma always added
@@ -34,7 +34,7 @@ OUT = ROOT / "reports" / "exploratory"
 sys.path.insert(0, str(ROOT / "notebooks"))
 
 AUTHOR = "Giulia Martini"
-K_MIN = 120.0          # minutes at which a player's own rates get half the weight
+K_MPG = 8.0            # minutes per game at which a player's own rates get half the weight
 MIN_REF = 40           # minutes needed to be part of the league reference
 RIM = ["oreb_p40", "blk_p40", "dunks_p40", "pf_drawn_p40"]
 PACE = ["drive_finishes_p40", "fastbreak_inv_p40", "pf_drawn_p40", "stl_p40", "early_fga_share"]
@@ -93,7 +93,8 @@ def add_indices(t, ref):
     """z-score each component against `ref` (league players), average per index, shrink by minutes, rank."""
     comp = list(dict.fromkeys(RIM + PACE))
     z = ((t[comp] - ref[comp].mean()) / ref[comp].std(ddof=0)).clip(-3, 3)
-    shrink = t.minutes / (t.minutes + K_MIN)
+    mpg = t.minutes / t.games
+    shrink = mpg / (mpg + K_MPG)
     t = t.copy()
     t["rim_activity"] = z[RIM].mean(axis=1, skipna=True) * shrink
     t["high_pace"] = z[PACE].mean(axis=1, skipna=True) * shrink
@@ -142,7 +143,8 @@ def eurocup_table(team, synergy_dir, lba_ref):
     zb = pd.DataFrame({c: z(c, ec_ref) for c in ["oreb_p40", "blk_p40", "pf_drawn_p40", "stl_p40", "early_fga_share"]})
     zb["drive_finishes_p40"] = z("drive_finishes_p40", lba_ref)
     zb["fastbreak_shots_p40"] = z("fastbreak_shots_p40", lba_ref)      # LBA shots-only rate as the scale
-    shrink = opp.minutes / (opp.minutes + K_MIN)
+    mpg = opp.minutes / opp.games
+    shrink = mpg / (mpg + K_MPG)
     opp["rim_activity"] = zb[["oreb_p40", "blk_p40", "pf_drawn_p40"]].mean(axis=1) * shrink
     opp["high_pace"] = zb[["drive_finishes_p40", "fastbreak_shots_p40", "pf_drawn_p40", "stl_p40", "early_fga_share"]].mean(axis=1) * shrink
     return opp

@@ -1,0 +1,142 @@
+player,dimension,category,fgm,fga
+Brown,play_type,Spot Up,7,11
+Brown,play_type,Transition,5,8
+Brown,play_type,P&R Ball Handler,5,7
+Brown,play_type,Offensive Rebounds (Put Backs),2,2
+Brown,play_type,Isolation,0,1
+Brown,play_type,Other,1,2
+Brown,shot_location,Wing 3,9,12
+Brown,shot_location,Paint,5,8
+Brown,shot_location,Top 3,3,4
+Brown,shot_location,Corner 3,2,6
+Brown,shot_location,Mid-range,1,1
+Caruso,play_type,P&R Roll Man,16,21
+Caruso,play_type,Cut,6,6
+Caruso,play_type,Other,2,4
+Caruso,play_type,Transition,6,6
+Caruso,play_type,Offensive Rebounds (Put Backs),2,4
+Caruso,play_type,Spot Up,1,2
+Caruso,play_type,Off Screen,0,1
+Caruso,shot_location,Paint,31,41
+Caruso,shot_location,Mid-range,1,2
+Caruso,shot_location,Top 3,1,1
+Dowtin,play_type,P&R Ball Handler,24,47
+Dowtin,play_type,Isolation,6,15
+Dowtin,play_type,Transition,6,12
+Dowtin,play_type,Spot Up,4,10
+Dowtin,play_type,Cut,3,4
+Dowtin,play_type,Other,1,6
+Dowtin,play_type,Offensive Rebounds (Put Backs),2,2
+Dowtin,play_type,P&R Roll Man,2,2
+Dowtin,shot_location,Paint,20,31
+Dowtin,shot_location,Mid-range,15,31
+Dowtin,shot_location,Top 3,5,13
+Dowtin,shot_location,Wing 3,7,18
+Dowtin,shot_location,Corner 3,1,5
+Esposito,play_type,Transition,0,1
+Esposito,shot_location,Mid-range,0,1
+Faggian,play_type,Spot Up,4,16
+Faggian,play_type,Transition,4,11
+Faggian,play_type,P&R Ball Handler,2,7
+Faggian,play_type,Other,1,1
+Faggian,play_type,Offensive Rebounds (Put Backs),0,2
+Faggian,play_type,Cut,0,1
+Faggian,shot_location,Wing 3,1,9
+Faggian,shot_location,Paint,6,12
+Faggian,shot_location,Mid-range,0,6
+Faggian,shot_location,Corner 3,2,6
+Faggian,shot_location,Top 3,2,5
+Jakimovski,play_type,Spot Up,6,13
+Jakimovski,play_type,Transition,3,5
+Jakimovski,play_type,Other,0,2
+Jakimovski,play_type,P&R Ball Handler,1,1
+Jakimovski,play_type,Isolation,0,2
+Jakimovski,shot_location,Paint,5,8
+Jakimovski,shot_location,Wing 3,0,3
+Jakimovski,shot_location,Mid-range,0,4
+Jakimovski,shot_location,Top 3,2,3
+Jakimovski,shot_location,Corner 3,3,5
+Petrucelli,play_type,Spot Up,8,18
+Petrucelli,play_type,P&R Ball Handler,4,13
+Petrucelli,play_type,Cut,6,6
+Petrucelli,play_type,Other,1,5
+Petrucelli,play_type,Transition,0,2
+Petrucelli,play_type,Isolation,1,2
+Petrucelli,play_type,Off Screen,1,2
+Petrucelli,shot_location,Wing 3,4,12
+Petrucelli,shot_location,Corner 3,2,4
+Petrucelli,shot_location,Paint,14,24
+Petrucelli,shot_location,Top 3,1,2
+Petrucelli,shot_location,Mid-range,0,6
+Ramsey,play_type,Spot Up,11,31
+Ramsey,play_type,P&R Ball Handler,12,22
+Ramsey,play_type,Transition,10,11
+Ramsey,play_type,Other,1,9
+Ramsey,play_type,Isolation,4,6
+Ramsey,play_type,Off Screen,2,3
+Ramsey,play_type,Cut,1,2
+Ramsey,shot_location,Corner 3,7,16
+Ramsey,shot_location,Wing 3,6,15
+Ramsey,shot_location,Mid-range,4,16
+Ramsey,shot_location,Paint,19,27
+Ramsey,shot_location,Top 3,5,10
+Sankare,play_type,Spot Up,1,3
+Sankare,play_type,P&R Roll Man,0,2
+Sankare,play_type,Cut,0,1
+Sankare,play_type,Offensive Rebounds (Put Backs),0,1
+Sankare,play_type,Isolation,0,1
+Sankare,shot_location,Paint,0,6
+Sankare,shot_location,Corner 3,0,1
+Sankare,shot_location,Top 3,1,1
+Seljas,play_type,Spot Up,10,37
+Seljas,play_type,Transition,6,11
+Seljas,play_type,P&R Roll Man,2,6
+Seljas,play_type,Offensive Rebounds (Put Backs),3,5
+Seljas,play_type,Off Screen,2,6
+Seljas,play_type,Cut,1,3
+Seljas,play_type,Other,3,4
+Seljas,play_type,P&R Ball Handler,0,1
+Seljas,play_type,Isolation,1,1
+Seljas,shot_location,Paint,11,23
+Seljas,shot_location,Corner 3,4,13
+Seljas,shot_location,Wing 3,6,27
+Seljas,shot_location,Mid-range,2,2
+Seljas,shot_location,Top 3,5,9
+Spissu,play_type,P&R Ball Handler,10,24
+Spissu,play_type,Spot Up,10,19
+Spissu,play_type,Other,1,3
+Spissu,play_type,Transition,2,2
+Spissu,play_type,Cut,3,4
+Spissu,play_type,Offensive Rebounds (Put Backs),0,1
+Spissu,shot_location,Mid-range,4,9
+Spissu,shot_location,Wing 3,7,17
+Spissu,shot_location,Top 3,2,11
+Spissu,shot_location,Paint,9,11
+Spissu,shot_location,Corner 3,4,5
+Tarczewski,play_type,Offensive Rebounds (Put Backs),2,5
+Tarczewski,play_type,Other,2,2
+Tarczewski,play_type,P&R Roll Man,1,4
+Tarczewski,play_type,Cut,1,2
+Tarczewski,play_type,Transition,1,1
+Tarczewski,shot_location,Paint,7,13
+Tarczewski,shot_location,Mid-range,0,1
+Tote,play_type,Cut,3,3
+Tote,play_type,Other,1,3
+Tote,play_type,Transition,1,2
+Tote,play_type,P&R Roll Man,1,1
+Tote,play_type,Spot Up,0,1
+Tote,play_type,Offensive Rebounds (Put Backs),0,1
+Tote,shot_location,Paint,5,9
+Tote,shot_location,Mid-range,1,1
+Tote,shot_location,Wing 3,0,1
+White,play_type,Spot Up,10,19
+White,play_type,Cut,15,18
+White,play_type,P&R Roll Man,7,13
+White,play_type,Transition,4,4
+White,play_type,Offensive Rebounds (Put Backs),2,6
+White,play_type,Other,2,3
+White,shot_location,Paint,30,42
+White,shot_location,Top 3,1,6
+White,shot_location,Wing 3,4,9
+White,shot_location,Corner 3,4,5
+White,shot_location,Mid-range,1,1
