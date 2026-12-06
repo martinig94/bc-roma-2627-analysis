@@ -1984,3 +1984,58 @@ game_id,match_datetime,round,team_id,team,opponent_id,opponent,home,row_type,pla
 25431,2026-11-22T19:00:00.000+01:00,9,1753,Umana Reyer Venezia,1766,Openjobmetis Varese,0,player,5481,TES-AME-94,100,Amedeo,TESSITORI,0,15,900,6,1,2,0,1,4,6,1,2,3,1,1,0,2,0,1,5,0,0,0,13,1,-2
 25431,2026-11-22T19:00:00.000+01:00,9,1753,Umana Reyer Venezia,1766,Openjobmetis Varese,0,team,,,,,,,,,0,,,,,,,3,4,7,,0,1,,,0,0,0,0,,6,,
 25431,2026-11-22T19:00:00.000+01:00,9,1753,Umana Reyer Venezia,1766,Openjobmetis Varese,0,total,,,,,,,200,12000,71,19,44,6,26,15,18,13,26,39,18,7,13,5,2,25,22,1,1,4,74,0.80097402,
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,6499,MAR-OCT-04,1,Octavio,MARETTO,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,1670,DEN-GIO-96,5,Giovanni,DE NICOLAO,0,20,1200,11,2,2,2,5,1,2,1,2,3,3,2,1,0,0,1,1,0,0,0,14,1.2222222,10
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,954,CAN-LEO-97,7,Leonardo,CANDI,0,23,1380,6,1,1,0,5,4,4,0,5,5,4,0,0,0,0,2,3,0,0,0,11,0.75,14
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,6648,BOW-KY-97,0,Ky,BOWMAN,0,19,1140,6,1,3,1,2,1,1,0,1,1,1,1,2,0,0,2,2,0,0,0,4,0.8,10
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,9359,RIC-SIR-98,10,Sir'Jabari,RICE,1,25,1500,23,7,9,1,4,6,6,0,4,4,1,0,3,0,0,1,4,0,0,0,23,1.2105263,10
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,9360,BOA-ENO-03,13,Enoch,BOAKYE,0,17,1020,10,5,6,0,0,0,0,0,6,6,0,0,0,0,0,2,2,0,0,1,15,1.6666667,10
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,2852,JAN-GIG-95,14,Giga,JANELIDZE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,4214,PAR-JOR-94,22,Jordan,PARKS,1,26,1560,7,1,4,1,3,2,2,0,2,2,1,2,0,1,0,1,1,0,0,0,8,0.875,17
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,9363,WAT-GLY-97,30,Glynn,WATSON,1,20,1200,9,1,4,1,2,4,6,0,6,6,2,0,1,0,1,3,3,0,0,0,9,0.9,7
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,7079,WIL-KYL-92,33,Kyle,WILTJER,1,14,840,3,0,2,1,1,0,0,0,1,1,0,1,2,0,0,1,0,0,0,0,0,0.6,4
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,6994,GRA-SAH-02,44,Sasha,GRANT,0,13,780,3,0,1,1,3,0,0,1,1,2,1,0,0,0,1,1,0,0,0,0,1,0.75,4
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,player,5481,TES-AME-94,100,Amedeo,TESSITORI,1,23,1380,14,7,7,0,0,0,0,3,3,6,4,0,1,0,0,2,3,0,0,1,24,1.75,9
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,team,,,,,,,,,0,,,,,,,2,3,5,,0,1,,,0,0,0,0,,4,,
+25435,2026-12-05T19:30:00.000+01:00,10,1753,Umana Reyer Venezia,1752,Bertram Derthona Tortona,1,total,,,,,,,200,12000,92,25,39,8,25,18,21,7,34,41,17,6,11,1,2,16,19,0,0,2,113,1.05244152,
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,7429,VIT-CHR-97,1,Christian,VITAL,0,25,1500,7,0,2,2,6,1,4,1,4,5,1,0,3,0,1,3,2,0,0,0,-1,0.5384615,-16
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,7048,HUB-PRE-99,3,Prentiss,HUBB,1,26,1560,10,2,4,2,8,0,0,1,0,1,7,0,1,0,0,2,0,0,0,0,7,0.7692308,-7
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,7431,GOR-JUS-98,4,Justin,GORHAM,1,20,1200,7,3,6,0,1,1,2,1,0,1,0,0,0,0,0,1,3,0,0,0,5,0.875,-11
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,4268,PEC-AND-97,6,Andrea,PECCHIA,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,75,ALI-AMA-95,7,Amar,ALIBEGOVIC,0,20,1200,9,2,4,1,4,2,4,1,5,6,1,0,0,0,0,4,4,0,0,0,9,0.9,-8
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,7537,DIM-EDO-08,9,Edoardo,DI MEO,0,1,60,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,656,BOR-GIO,12,Giordano,BORTOLANI,0,20,1200,4,2,4,0,5,0,0,0,3,3,0,1,0,0,0,1,2,0,0,0,2,0.4444444,-10
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,9038,OLE-DOM-96,17,Dominik,OLEJNICZAK,1,17,1020,4,1,3,0,0,2,2,2,2,4,3,1,1,0,0,2,1,0,0,0,8,0.8,-5
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,9351,MAD-DAN-02,21,Dante,MADDOX,1,18,1080,9,2,3,1,4,2,2,0,1,1,3,2,1,0,0,3,1,0,0,0,8,1,-9
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,2313,GAZ-GIU-91,24,Giulio,GAZZOTTI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,9006,JAL-KAR-97,35,Karim,JALLOW,1,30,1800,9,2,6,1,2,2,2,1,3,4,0,1,1,0,0,2,1,0,0,0,7,0.9,-15
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,player,1875,EBO-PAU-00,100,Paul,EBOUA,0,23,1380,14,2,5,3,4,1,2,1,6,7,0,1,1,2,0,1,2,0,0,0,19,1.2727273,-14
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,team,,,,,,,,,0,,,,,,,3,0,3,,0,0,,,0,0,0,0,,3,,
+25435,2026-12-05T19:30:00.000+01:00,10,1752,Bertram Derthona Tortona,1753,Umana Reyer Venezia,0,total,,,,,,,200,12000,73,16,37,10,34,11,18,11,24,35,16,6,8,2,1,19,16,0,0,0,68,0.8333182222222222,
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,5299,SPI-MAR-95,0,Marco,SPISSU,0,27,1620,27,2,4,5,7,8,8,1,1,2,3,2,5,0,0,3,5,0,0,0,27,1.35,11
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,9355,ZAC-SEL-97,1,Zac,SELJAAS,1,28,1680,10,2,4,1,5,3,5,4,4,8,3,1,0,0,1,4,5,0,0,0,14,0.8695652,0
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,9356,DOW-JEF-97,3,Jeff,DOWTIN,1,28,1680,13,6,10,0,5,1,2,1,3,4,6,1,0,0,0,3,1,0,0,0,12,0.8125,-8
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,1965,FAG-LEO-04,10,Leonardo,FAGGIAN,1,13,780,1,0,1,0,1,1,2,1,1,2,1,1,2,0,0,3,2,0,0,0,-1,0.2,3
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,7097,SAN-ASS-07,12,Assane,SANKARE,0,7,420,4,2,3,0,0,0,0,1,1,2,0,0,1,0,0,1,0,0,0,0,3,1,-4
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,9357,WHI-JAC-97,14,Jack,WHITE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,9026,JAK-AND-01,23,Andrej,JAKIMOVSKI,0,16,960,3,1,3,0,2,1,1,1,6,7,1,0,2,0,0,3,2,0,0,0,4,0.4,-6
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,5433,TAR-KAL-93,25,Kaleb,TARCZEWSKI,0,12,720,4,2,4,0,0,0,0,3,0,3,0,0,1,2,0,2,0,0,0,0,4,0.8,-4
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,6186,CAR-GUG-99,30,Guglielmo,CARUSO,0,18,1080,7,3,5,0,0,1,2,2,2,4,1,1,1,0,0,4,2,0,0,0,7,1,9
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,5594,TOT-LEO-97,35,Leonardo,TOTÈ,1,14,840,8,1,3,0,0,6,8,1,1,2,1,1,0,0,0,3,5,0,0,0,10,1.1428571,6
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,player,9032,RAM-JAH-01,37,Jahmi'us,RAMSEY,1,37,2220,16,2,6,2,6,6,6,1,5,6,2,0,3,1,1,0,3,0,0,0,16,0.8888889,8
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,team,,,,,,,,,0,,,,,,,0,3,3,,0,0,,,1,0,0,0,,2,,
+25436,2026-12-06T12:00:00.000+01:00,10,1772,Napoli Basketball,1769,Tezenis Verona,1,total,,,,,,,200,12000,93,21,43,8,26,27,34,16,27,43,18,7,15,3,2,27,25,0,0,0,98,0.84638112,
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9350,OLI-MAT-07,0,Matteo,OLIVERI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,7411,POS-FED-99,3,Federico,POSER,0,18,1080,6,2,3,0,1,2,4,2,1,3,0,0,2,0,2,0,2,0,0,0,3,0.75,-4
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,6616,MAS-CJ,5,C.J.,MASSINBURG,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9349,TOB-MIK-94,10,Mike,TOBEY,1,19,1140,10,2,2,1,2,3,4,3,2,5,0,1,1,1,0,5,3,0,0,0,12,1.4285714,2
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,6486,LOR-AND-03,11,Andrea,LORO,1,23,1380,12,0,1,4,7,0,0,0,2,2,0,0,3,0,0,4,0,0,0,0,3,1.0909091,-7
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9341,AND-AND-93,12,Andrew,ANDREWS,1,27,1620,10,0,2,2,7,4,5,0,2,2,4,1,3,0,0,5,5,0,0,0,6,0.6896552,5
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,106,AMB-LOR,14,Lorenzo,AMBROSIN,1,27,1620,14,4,5,2,5,0,0,3,1,4,2,5,1,0,0,2,2,0,0,0,20,1.2727273,16
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,7412,ZAM-FED-99,18,Federico,ZAMPINI,0,27,1620,17,1,3,2,6,9,11,1,6,7,7,5,1,0,0,1,8,0,0,0,34,1.0967742,-19
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9408,PAN-FIL-XX,21,Filippo,PANTANO,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9340,MEL-RJ-02,22,RJ,MELENDEZ,0,25,1500,9,1,3,1,4,4,4,0,1,1,1,2,4,0,0,1,3,0,0,0,6,0.6923077,-15
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9444,BAR-MIL-01,50,Milan,BARBITCH,0,12,720,2,0,1,0,0,2,2,0,0,0,1,0,0,0,0,2,1,0,0,0,1,1,0
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,player,9338,SAM-JER-98,100,Jermaine,SAMUELS,1,22,1320,10,3,7,1,3,1,4,1,4,5,0,1,2,1,1,5,2,0,0,0,2,0.7142857,7
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,team,,,,,,,,,0,,,,,,,0,4,4,,0,0,,,0,0,0,0,,4,,
+25436,2026-12-06T12:00:00.000+01:00,10,1769,Tezenis Verona,1772,Napoli Basketball,0,total,,,,,,,200,12000,90,13,27,13,35,25,34,10,23,33,15,15,17,2,3,25,26,0,0,0,91,0.9705811777777777,
