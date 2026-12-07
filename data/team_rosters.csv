@@ -83,16 +83,14 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1763,Dolomiti Energia Trentino,9328,Quincy,Olivari,8,Guardia,2001-05-27,Atlanta,USA,190,91,2026-07-01,2027-06-30,M541NkCeXQSFq755sjdB8UQ4
 2026,1763,Dolomiti Energia Trentino,7674,Cosimo,Flauto,9,-,2009-01-01,Firenze,ITA,,,2026-07-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,2148,Toto,Forray,10,Playmaker,1986-03-20,Buenos Aires,ITA,187,90,2026-07-01,2027-06-30,xirWmWKiMXPkDgV59BswW4Zx
-2026,1763,Dolomiti Energia Trentino,9621,Andres,Forray,10,-,,,,,,2026-12-06,2026-12-08,
 2026,1763,Dolomiti Energia Trentino,7119,Federico,Cattapan,11,-,2008-05-27,Camposampiero,ITA,,,2026-07-01,2027-06-30,Vp5giUZr11dJofeKvdBWaLHk
 2026,1763,Dolomiti Energia Trentino,7118,Vittorio,Triggiani,12,-,2008-08-03,Roma,ITA,,,2026-11-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7599,Antonio,Barra,12,-,2008-06-04,Torino,ITA,,,2026-07-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7600,Giulio,Vergnaghi,12,-,2008-04-08,Cuneo,ITA,,,2026-07-01,2027-06-30,
+2026,1763,Dolomiti Energia Trentino,9174,Markuss,Jahovics,12,-,2010-02-17,Riga,,,,2026-12-06,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,9442,Talel,Fezzani,12,-,2009-08-26,Rovereto,ITA,,,2026-07-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,9465,Andrea,Maggiorini,12,-,,,,,,2026-11-21,2027-06-30,
-2026,1763,Dolomiti Energia Trentino,9622,Markuss,Jahovics,12,-,,,,,,2026-12-06,2026-12-08,
 2026,1763,Dolomiti Energia Trentino,7449,Selom,Mawugbe,21,Centro,1998-07-20,Los Angeles,USA,207,105,2026-07-01,2027-06-30,45fNixmyUEpLVD31pKpUZVt1
-2026,1763,Dolomiti Energia Trentino,9623,Kojo,Mawugbe,21,-,,,,,,2026-12-06,2026-12-08,
 2026,1763,Dolomiti Energia Trentino,9327,Isaiah,Bigelow,24,Ala,2000-01-05,Greensboro,USA,201,95,2026-07-01,2027-06-30,YTGi3N6SkKHUz96bGzHbQ4q3
 2026,1763,Dolomiti Energia Trentino,378,Jordan,Bayehe,26,Centro,1999-10-16,Yaoundè,ITA,204,100,2026-07-01,2027-06-30,DYCLbGWxcn1tYAGcwAnkwiDR
 2026,1763,Dolomiti Energia Trentino,9431,Mansour,Bayo,29,-,2009-02-08,,GMB,,,2026-07-01,2027-06-30,
@@ -148,6 +146,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1764,Nutribullet Treviso Basket,7566,Alessandro,Manfredotti,8,Guardia,2008-12-18,Reggio Emilia,ITA,192,92,2026-07-01,2027-06-30,iVmL8fXJ5TMyc6DfCLA6NEuT
 2026,1764,Nutribullet Treviso Basket,7606,Alessandro,Vettori,10,Guardia,2008-03-16,Treviso,ITA,188,90,2026-07-01,2027-06-30,UDwVtB2MXmQLcSMhGavpBMj3
 2026,1764,Nutribullet Treviso Basket,3714,Federico,Miaschi,11,Playmaker,2000-04-26,Genova,ITA,200,90,2026-07-01,2027-06-30,Anb83njddQ88MZWvWdZ4YkJr
+2026,1764,Nutribullet Treviso Basket,9624,Nicolò,Pecere,12,-,,,,,,2026-12-07,2026-12-09,
 2026,1764,Nutribullet Treviso Basket,9042,Ike,Anigbogu,13,Centro,1998-10-16,San Diego,NGA,206,,2026-07-01,2027-06-30,eNePF3FEwau1vBLPUFtEfEBM
 2026,1764,Nutribullet Treviso Basket,9332,Gregorio,Allinei,19,Guardia/Ala,2004-04-21,Firenze,ITA,194,90,2026-07-01,2027-06-30,vcEjLiSLXW6H3CKuNg66TVYJ
 2026,1764,Nutribullet Treviso Basket,7607,Antonio,Iaquinta,24,-,2008-06-27,Merano,ITA,,,2026-07-01,2027-06-30,
@@ -166,7 +165,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1766,Openjobmetis Varese,7428,Nate,Renfro,15,Centro,1996-12-11,Tucson,USA,203,93,2026-07-01,2027-06-30,eJuFYGHN3zB332C9CxptzLo2
 2026,1766,Openjobmetis Varese,7014,Ismael,Kamagate,17,Centro,2001-01-17,Parigi,FRA,211,100,2026-07-01,2027-06-30,LEit4KTfrYneexx3nS1AgwtF
 2026,1766,Openjobmetis Varese,7626,Robert,Kangur,19,Guardia,2009-04-16,,EST,,,2026-07-01,2027-06-30,SyL6ab1vjsZRSZSMNFPQXukC
-2026,1766,Openjobmetis Varese,9620,Samuele,Somaini,20,-,,,,,,2026-12-06,2026-12-08,
+2026,1766,Openjobmetis Varese,9097,Samuele,Somaini,20,-,2010-08-10,Varese,,,,2026-12-06,2027-06-30,
 2026,1766,Openjobmetis Varese,9335,Isaiah,Roby,22,Ala,1998-02-03,Dixon,USA,203,104,2026-07-01,2027-06-30,p9jAuQ2uJXojNuXug92Ryvig
 2026,1766,Openjobmetis Varese,3155,Maximilian,Ladurner,34,Centro,2001-12-06,Merano,ITA,207,104,2026-07-01,2027-06-30,qGSQ7PxXzzzwKUxv6A4RXpbC
 2026,1766,Openjobmetis Varese,2790,Iris,Ikangi,35,Ala,1994-02-21,Voghera,ITA,200,88,2026-07-01,2027-06-30,QJduXmQxJ8Y3B7ysxBqYZ3xk
