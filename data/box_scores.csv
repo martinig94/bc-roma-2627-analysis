@@ -2177,3 +2177,31 @@ game_id,match_datetime,round,team_id,team,opponent_id,opponent,home,row_type,pla
 25439,2026-12-06T19:00:00.000+01:00,10,1767,Pallacanestro Trieste,1771,APU Old Wild West Udine,0,player,7478,PAI-DAV-XX,15,Davide,PAIANO,0,2,120,0,0,0,0,0,0,2,1,0,1,0,0,0,0,0,1,1,0,0,0,-1,0,-1
 25439,2026-12-06T19:00:00.000+01:00,10,1767,Pallacanestro Trieste,1771,APU Old Wild West Udine,0,team,,,,,,,,,0,,,,,,,4,4,8,,0,1,,,0,0,0,0,,7,,
 25439,2026-12-06T19:00:00.000+01:00,10,1767,Pallacanestro Trieste,1771,APU Old Wild West Udine,0,total,,,,,,,200,12000,70,18,39,8,38,10,13,14,25,39,22,10,9,1,9,12,19,0,0,5,77,0.8027568875000001,
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,969,CAP-ALE-95,0,Alessandro,CAPPELLETTI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,9041,CHA-BRE-96,3,Brekkott,CHAPMAN,1,34,2040,9,2,5,1,4,2,4,1,5,6,0,0,2,1,1,2,5,1,0,0,8,0.6923077,-36
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,4879,RUS-DEW-94,4,DeWayne,RUSSELL,1,37,2220,23,5,14,1,5,10,10,1,2,3,13,0,4,0,0,1,9,0,0,0,30,0.8214286,-20
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,7566,MAN-ALE-08,8,Alessandro,MANFREDOTTI,0,7,420,2,0,0,0,1,2,2,0,0,0,0,1,1,0,0,1,1,0,0,0,1,0.6666667,9
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,7606,VET-ALE-08,10,Alessandro,VETTORI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,3714,MIA-FED-16,11,Federico,MIASCHI,1,29,1740,11,1,2,2,5,3,4,0,2,2,0,2,4,0,0,4,3,0,0,0,5,0.8461538,-16
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,9576,PEC-NIC-09,12,Nicolò,PECERE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,9332,ALL-GRE-04,19,Gregorio,ALLINEI,0,13,780,5,1,1,1,2,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,4,1.25,5
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,7607,IAQ-ANT-08,24,Antonio,IAQUINTA,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,1189,CHI-MAT-93,26,Matteo,CHILLO,0,18,1080,5,2,3,0,2,1,1,1,3,4,1,0,3,0,1,3,3,0,0,0,3,0.5882353,5
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,6867,SEN-JER-95,30,Jeremy,SENGLIN,1,30,1800,4,2,4,0,2,0,0,0,3,3,1,0,1,0,0,1,1,0,0,0,3,0.5714286,-33
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,player,9333,CHE-VAL-97,97,Valentine,CHERY,1,32,1920,21,10,12,0,0,1,4,4,7,11,0,1,2,0,1,4,5,0,0,3,26,1.3125,-14
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,team,,,,,,,,,0,,,,,,,3,4,7,,0,0,,,0,0,0,0,,7,,
+25434,2026-12-07T20:00:00.000+01:00,10,1764,Nutribullet Treviso Basket,1750,Virtus Costa Bologna,1,total,,,,,,,200,12000,80,23,41,5,21,19,25,10,27,37,15,4,18,1,3,16,27,1,0,3,87,0.8435900875,
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9366,BEL-RAS-03,0,Rasheed,BELLO,1,17,1020,9,3,6,1,4,0,0,2,2,4,6,2,2,0,0,3,3,0,0,0,13,0.75,39
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9367,FRA-TRE-98,1,Trent,FRAZIER,0,23,1380,15,1,3,4,8,1,1,1,2,3,2,1,0,0,0,1,2,0,0,0,16,1.3043478,-22
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9369,KOK-KEV-01,3,Kevin,KOKILA,0,13,780,2,1,1,0,0,0,0,0,1,1,2,0,1,0,0,5,1,0,0,0,0,1,0
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9370,MOO-WEN-01,8,Wendell,MOORE,0,18,1080,14,3,3,2,6,2,2,0,1,1,0,0,0,0,0,1,1,0,0,0,11,1.4,0
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9371,EVA-KES-00,9,Kessler,EDWARDS,1,19,1140,7,2,2,1,3,0,1,0,5,5,4,0,0,0,0,3,1,0,0,0,11,1.2727273,20
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,274,BAL-TOM-88,11,Tommaso,BALDASSO,1,20,1200,19,2,2,5,10,0,0,0,3,3,1,1,2,0,0,2,0,0,0,0,15,1.3571429,23
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,9004,ALS-DER-97,21,Derrick,ALSTON,0,17,1020,7,0,4,2,6,1,2,2,0,2,2,0,2,0,1,3,1,0,0,0,-3,0.5384615,-8
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,7126,LON-ACH-07,22,Achille,LONATI,0,1,60,1,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,2608,HAC-DAN-87,23,Daniel,HACKETT,0,16,960,8,1,3,2,4,0,0,3,2,5,2,1,1,0,0,3,3,1,0,0,11,1,9
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,7132,FER-FRA-05,24,Francesco,FERRARI,0,11,660,3,0,1,1,3,0,0,1,2,3,1,0,0,0,0,1,0,0,0,0,3,0.75,-5
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,1774,DIO-MOU-18,35,Mouhamet Rassoul,DIOUF,1,26,1560,2,1,5,0,0,0,0,3,5,8,1,0,3,3,0,3,0,0,0,0,4,0.25,20
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,player,1,ABA-AWU,50,Abass Awudu,ABASS,1,19,1140,13,5,5,1,4,0,1,2,1,3,1,3,1,0,0,3,2,0,0,2,14,1.2380952,24
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,team,,,,,,,,,0,,,,,,,5,3,8,,0,0,,,0,0,0,0,,8,,
+25434,2026-12-07T20:00:00.000+01:00,10,1750,Virtus Costa Bologna,1764,Nutribullet Treviso Basket,0,total,,,,,,,200,12000,100,19,35,19,48,5,9,19,27,46,22,8,12,3,1,28,15,1,0,2,104,0.9883978916666667,
