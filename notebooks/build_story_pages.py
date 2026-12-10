@@ -14,8 +14,9 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SOURCE = (ROOT / "weekly/games/2026-12-06/story.html").read_text(encoding="utf-8")
 ORDINALS = ["one", "two", "three", "four", "five", "six", "seven"]
-PNR_SUB = ("How his pick-and-rolls end, {games} games: share of the endings, number, points per play. Only those that "
-           "end with his shot or the screener's are in the feed: no kick-outs, no turnovers.")
+PNR_SUB = ("How his pick-and-rolls end, {games} games: share of the endings, shots made of taken, points per play. "
+           "Only those that end with his shot or the screener's are in the feed: no kick-outs, no turnovers. "
+           "A shooting foul is a play, not a shot.")
 PREVIEW = """<script>
 // Preview from weekly/games/<date>/: photos are read from the data folders (the one-file copy embeds them).
 const PHOTO_FOLDERS = ["../../../data/photos/", "../../../data/eurocup/photos/"];

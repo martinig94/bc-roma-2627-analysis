@@ -226,6 +226,10 @@ def shooting_hands(plays: pd.DataFrame, team: str, names: dict[str, str]) -> dic
     }
 
 
+# Totals of a group of plays: plays, points, field goals made and attempted (a shooting foul is a play, not a shot).
+PLAY_STATS = {"n": ("points", "size"), "pts": ("points", "sum"), "fgm": ("made", "sum"), "fga": ("is_fga", "sum")}
+
+
 def side_splits(plays: pd.DataFrame, team: str, names: dict[str, str]) -> dict[str, dict[str, list[dict]]]:
     """Return, per player, how his pick-and-roll and isolation plays split between left and right.
 
@@ -234,8 +238,9 @@ def side_splits(plays: pd.DataFrame, team: str, names: dict[str, str]) -> dict[s
     Turnovers have no direction in the feed and are left out. The feed has no position of the screen.
 
     Returns:
-        Player -> {"pnr": rows, "iso": rows}: one row per entry of ``SIDES`` with plays and points
-        (``n``, ``pts``) and, among them, the three-point shots and fouled threes (``n3``, ``pts3``).
+        Player -> {"pnr": rows, "iso": rows}: one row per entry of ``SIDES`` with plays, points and
+        field goals made and attempted (``n``, ``pts``, ``fgm``, ``fga``) and, among them, those of
+        the three-point shots and fouled threes (``n3``, ``pts3``, ``fgm3``, ``fga3``).
         A play type is present with ``MIN_PLAYS`` plays or more; isolation only when the player
         scores at least the average points per isolation of all the teams in the feed.
     """
@@ -251,10 +256,10 @@ def side_splits(plays: pd.DataFrame, team: str, names: dict[str, str]) -> dict[s
             if len(group) < MIN_PLAYS or (key == "iso" and group.points.mean() < isolation_average):
                 continue
             threes = group[group.action_name.str.startswith("3")]
-            totals = [frame.groupby("side").points.agg(["size", "sum"]).reindex(SIDES, fill_value=0) for frame in (group, threes)]
+            totals = [frame.groupby("side").agg(**PLAY_STATS).reindex(SIDES, fill_value=0) for frame in (group, threes)]
             result.setdefault(names[player], {})[key] = [
-                {"label": side, **{f"{stat}{suffix}": int(table.at[side, column])
-                                   for table, suffix in zip(totals, ("", "3")) for stat, column in (("n", "size"), ("pts", "sum"))}}
+                {"label": side, **{f"{stat}{suffix}": int(table.at[side, stat])
+                                   for table, suffix in zip(totals, ("", "3")) for stat in PLAY_STATS}}
                 for side in SIDES
             ]
     return result
@@ -266,6 +271,10 @@ def pick_and_roll(events: pd.DataFrame, plays: pd.DataFrame, team: str, names: d
     Hudl tags a ball screen when the possession ends with a shot or a shooting foul of the ball
     handler, the roll man or the screener who pops out, so turnovers and passes to other shooters
     are not counted.
+
+    Returns:
+        One row per handler with ``MIN_SCREENS`` screens or more: his screens (``n``), most frequent
+        screener, and per entry of ``SOLUTIONS`` the plays, points and field goals made and attempted.
     """
     screens = events[(events.action_name == SCREEN_EVENT) & (events.team_name == team)]
     screens = screens.sort_values(["half", "second_clear"]).drop_duplicates(POSSESSION, keep="last")
@@ -285,14 +294,13 @@ def pick_and_roll(events: pd.DataFrame, plays: pd.DataFrame, team: str, names: d
     rows = []
     for handler in handlers[handlers >= MIN_SCREENS].index:
         own = merged[merged.handler == handler]
-        count, points = own.solution.value_counts(), own.groupby("solution").points.sum()
+        totals = own.groupby("solution").agg(**PLAY_STATS).reindex(SOLUTIONS, fill_value=0)
         partner = own.screener.value_counts()
         rows.append({
             "name": names[handler], "n": len(own),
             "screener": names[partner.index[0]], "screenerN": int(partner.iloc[0]),
             "solutions": [
-                {"label": label, "n": int(count.get(label, 0)), "pts": int(points.get(label, 0))}
-                for label in SOLUTIONS
+                {"label": label, **{stat: int(totals.at[label, stat]) for stat in PLAY_STATS}} for label in SOLUTIONS
             ],
         })
     return rows
