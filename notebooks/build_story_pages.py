@@ -197,7 +197,7 @@ def page(t: dict) -> str:
                '<div class="results" data-chart="turnovers"></div>'),
         figure("assists", "Favourite connections",
                "Most frequent passer and scorer pairs, number of assists. Under each pair: how the pass and the basket are connected "
-               f"(the three most frequent ways), and the kind of shot when one prevails. {all_games} games.", '<div data-chart="assists"></div>'),
+               f"(the three most frequent ways), and the kind of shot when one prevails. {all_games} games.", '<div class="pairs" data-chart="assists"></div>', wide=True),
     ])]
     body.append(part(3, "Six players to know", "They take most of the shots. For each one: where he shoots from, the play he uses most and "
                      "the one that pays most, what he does best, and where his numbers drop."))

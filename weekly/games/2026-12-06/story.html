@@ -290,6 +290,11 @@ footer { max-width: 780px; margin: 0 auto; padding: 0 24px 60px; font: 400 12.5p
 .pair li { font: 400 12px/1.4 var(--sans); color: var(--muted); }
 .pair li b { font: 700 12px var(--sans); color: var(--text); text-align: left; }
 .pair li.shot { flex-basis: 100%; }
+.pair li .long { display: inline; }
+.pair li .short { display: none; }
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.pairs .pair { align-content: start; margin-bottom: 4px; }
+.pairs .pair:nth-last-child(-n+2) ul { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
 .nextsix { max-width: 1200px; margin: 0 auto; padding: 0 24px 6vh; }
 .nextsix > summary { cursor: pointer; list-style: none; width: fit-content; margin: 0 auto; font: 700 15px var(--sans); color: var(--text); background: var(--panel); border: 1px solid var(--line); border-bottom: 4px solid var(--accent); border-radius: 8px; padding: 12px 22px; }
 .nextsix > summary::-webkit-details-marker { display: none; }
@@ -318,6 +323,11 @@ footer { max-width: 780px; margin: 0 auto; padding: 0 24px 60px; font: 400 12.5p
   .results { height: 190px; gap: 4px; } .results .col { font-size: 9.5px; } .results .score { font-size: 10px; }
   .bars { grid-template-columns: 70px 1fr; gap: 5px 8px; font-size: 12px; } .bars .bar { height: 20px; font-size: 11px; }
   .pair { grid-template-columns: 1fr 22px 1fr 26px; font-size: 13px; margin-bottom: 6px; } .pair .face { width: 28px; height: 28px; } .pair b { font-size: 17px; }
+  .pairs { grid-template-columns: 1fr; } .pairs .pair { margin-bottom: 2px; }
+  .pairs .pair ul, .pairs .pair:nth-last-child(2) ul { margin: -3px 0 3px; padding: 0 0 4px; gap: 0 10px; border-bottom: 1px solid var(--line); }
+  .pairs .pair:last-child ul { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .pair li, .pair li b { font-size: 11px; } .pair li.shot { flex-basis: auto; padding-left: 10px; border-left: 1px solid var(--line); }
+  .pair li .long { display: none; } .pair li .short { display: inline; }
   .courtbox { width: min(100%, calc(36svh * 1.357)); }
   .spot { width: 74px; font-size: 11px; } .spot img { width: 38px; height: 38px; border-width: 2px; } .spot small { font-size: 10px; } .spot .r { display: none; }
   .scatter { width: min(100%, 35svh); margin-bottom: 22px; } .scatter .pt img { width: 24px; height: 24px; } .scatter .pt { font-size: 8.5px; }
@@ -563,10 +573,10 @@ addEventListener("error", (event) => {
       <p class="sub">Serie A, 9 games. Gold line = 13 a game, the league average.</p>
       <div class="results" data-chart="turnovers"></div>
     </div></figure>
-    <figure data-id="assists"><div class="chart">
+    <figure data-id="assists"><div class="chart wide">
       <h3>Favourite connections</h3>
       <p class="sub">Most frequent passer and scorer pairs, number of assists. Under each pair: how the pass and the basket are connected (the three most frequent ways), and the kind of shot when one prevails. 17 games.</p>
-      <div data-chart="assists"></div>
+      <div class="pairs" data-chart="assists"></div>
     </div></figure>
   </div>
 </div>
@@ -915,17 +925,22 @@ function drawTurnovers() {
 
 // How passer and scorer are connected: the passer is the assist field of the feed, the play is the scorer's.
 const ASSIST_PLAYS = {
-  "Catch and shoot": "pass for a shot on the catch", "Catch and drive": "pass, then a drive",
-  "P&R ball handler": "pick-and-roll: the scorer shoots off the dribble",
-  "P&R roll man": "pick-and-roll: pass to the roll man", "Pick and pop": "pick-and-roll: pass to the screener who pops out",
-  "Handoff": "handoff", "Cut": "pass to a cut", "Off screen": "pass to a shooter coming off a screen",
-  "Transition": "fast break", "Post-up": "pass into the post", "Isolation": "pass, then one-on-one", "Put-back": "put-back",
+  "Catch and shoot": ["pass for a shot on the catch", "on the catch"], "Catch and drive": ["pass, then a drive", "drive"],
+  "P&R ball handler": ["pick-and-roll: the scorer shoots off the dribble", "off the dribble"],
+  "P&R roll man": ["pick-and-roll: pass to the roll man", "roll man"],
+  "Pick and pop": ["pick-and-roll: pass to the screener who pops out", "pick and pop"],
+  "Handoff": ["handoff", "handoff"], "Cut": ["pass to a cut", "cut"],
+  "Off screen": ["pass to a shooter coming off a screen", "off a screen"], "Transition": ["fast break", "fast break"],
+  "Post-up": ["pass into the post", "post"], "Isolation": ["pass, then one-on-one", "one-on-one"], "Put-back": ["put-back", "put-back"],
 };
+
+/** Return a text in its full form and, for the phone layout, its short one. */
+const twoForms = (long, short) => `<span class="long">${long}</span><span class="short">${short}</span>`;
 
 function drawAssists() {
   $("assists").innerHTML = DATA.assists.map((a, i) => {
-    const plays = a.plays.map(([kind, n]) => `<li><b>${n}</b> ${ASSIST_PLAYS[kind]}</li>`).join("");
-    const shot = a.shotN * 2 >= a.n ? `<li class="shot"><b>${a.shotN}</b> of the ${a.n} are ${a.shot}</li>` : "";
+    const plays = a.plays.map(([kind, n]) => `<li><b>${n}</b> ${twoForms(...ASSIST_PLAYS[kind])}</li>`).join("");
+    const shot = a.shotN * 2 >= a.n ? `<li class="shot"><b>${a.shotN}</b> ${twoForms(`of the ${a.n} are ${a.shot}`, a.shot)}</li>` : "";
     return `<div class="pair pop" style="transition-delay:${i * 90}ms"><span>${photo(a.passer)}${a.passer}</span><i class="arrow"></i>` +
       `<span>${photo(a.scorer)}${a.scorer}</span><b>${a.n}</b><ul>${plays}${shot}</ul></div>`;
   }).join("");
