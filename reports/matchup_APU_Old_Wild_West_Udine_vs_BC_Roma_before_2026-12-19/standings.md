@@ -1,6 +1,6 @@
 ## LBA so far: results and standings
 
-All 84 LBA games played before this match (rounds 1 to 11); home team first.
+All 88 LBA games played before this match (rounds 1 to 11); home team first.
 
 - **Round 1**: **Treviso 109-94 BC Roma** · Venezia 85-73 Cantù · Reggio Emilia 78-83 Trento · Milano 83-79 Trieste · Tortona 101-93 Verona · **Udine 87-63 Scafati** · Maxima Roma 75-94 Napoli · Varese 69-90 Virtus Bologna
 - **Round 2**: Trento 90-93 Treviso · Napoli 99-93 Reggio Emilia · **BC Roma 108-70 Tortona** · Scafati 77-85 Varese · Trieste 82-87 Venezia · Virtus Bologna 98-89 Maxima Roma · **Cantù 84-85 Udine** · Verona 75-72 Milano
@@ -12,7 +12,7 @@ All 84 LBA games played before this match (rounds 1 to 11); home team first.
 - **Round 8**: Reggio Emilia 84-99 Varese · **BC Roma 88-89 Verona** · Treviso 91-81 Scafati · Napoli 90-89 Trieste · Cantù 92-106 Tortona · Venezia 88-81 Maxima Roma · **Udine 70-83 Milano** · Trento 75-88 Virtus Bologna
 - **Round 9**: Trento 100-86 Napoli · Trieste 89-94 Reggio Emilia · Tortona 83-80 Milano · Scafati 83-67 Cantù · **Virtus Bologna 117-110 BC Roma** · Maxima Roma 108-91 Treviso · **Verona 97-89 Udine** · Varese 96-71 Venezia
 - **Round 10**: Venezia 92-73 Tortona · Napoli 93-90 Verona · Cantù 86-91 Varese · Reggio Emilia 89-90 Maxima Roma · Milano 95-77 Scafati · **BC Roma 106-102 Trento** · **Udine 81-70 Trieste** · Treviso 80-100 Virtus Bologna
-- **Round 11**: Trento 89-86 Tortona · **BC Roma 69-79 Napoli** · Verona 81-76 Cantù · Scafati 97-94 Venezia
+- **Round 11**: Trento 89-86 Tortona · **BC Roma 69-79 Napoli** · Verona 81-76 Cantù · Scafati 97-94 Venezia · Milano 79-64 Reggio Emilia · Varese 114-82 Maxima Roma · Trieste 104-113 Treviso · **Virtus Bologna 90-78 Udine**
 
 ![standings](00_standings.png)
 
@@ -20,20 +20,20 @@ All 84 LBA games played before this match (rounds 1 to 11); home team first.
 
 | # | Team | Pts | W-L | Points for-against | Diff | Results |
 |---:|---|---:|:---:|:---:|---:|:---:|
-| 1 | Virtus Bologna | 18 | 9-1 | 980-867 | +113 | WWWWWLWWWW |
+| 1 | Virtus Bologna | 20 | 10-1 | 1070-945 | +125 | WWWWWLWWWWW |
 | 2 | Napoli | 18 | 9-2 | 1004-954 | +50 | WWWLWWWWLWW |
-| 3 | Milano | 14 | 7-3 | 894-809 | +85 | WLWWLWWWLW |
-| 4 | Varese | 14 | 7-3 | 900-854 | +46 | LWWLWWLWWW |
-| 5 | Maxima Roma | 14 | 7-3 | 896-854 | +42 | LLWWWWWLWW |
-| 6 | Treviso | 12 | 6-4 | 897-909 | -12 | WWLWWWLWLL |
-| 7 | Verona | 12 | 6-5 | 976-984 | -8 | LWWWLLLWWLW |
-| 8 | Venezia | 12 | 6-5 | 960-967 | -7 | WWLWLLWWLWL |
+| 3 | Milano | 16 | 8-3 | 973-873 | +100 | WLWWLWWWLWW |
+| 4 | Varese | 16 | 8-3 | 1014-936 | +78 | LWWLWWLWWWW |
+| 5 | Maxima Roma | 14 | 7-4 | 978-968 | +10 | LLWWWWWLWWL |
+| 6 | Treviso | 14 | 7-4 | 1010-1013 | -3 | WWLWWWLWLLW |
+| 7 | Venezia | 12 | 6-5 | 960-967 | -7 | WWLWLLWWLWL |
+| 8 | Verona | 12 | 6-5 | 976-984 | -8 | LWWWLLLWWLW |
 | 9 | Trento | 10 | 5-6 | 929-951 | -22 | WLWWLLLLWLW |
-| 10 | **Udine** | 10 | 5-5 | 809-812 | -3 | WWLLLWWLLW |
-| 11 | Trieste | 8 | 4-6 | 909-884 | +25 | LLLWWWWLLL |
+| 10 | **Udine** | 10 | 5-6 | 887-902 | -15 | WWLLLWWLLWL |
+| 11 | Trieste | 8 | 4-7 | 1013-997 | +16 | LLLWWWWLLLL |
 | 12 | Tortona | 8 | 4-7 | 934-990 | -56 | WLLLLLWWWLL |
 | 13 | **BC Roma** | 6 | 3-8 | 1074-1082 | -8 | LWLLLWLLLWL |
-| 14 | Reggio Emilia | 6 | 3-7 | 839-864 | -25 | LLWLWLLLWL |
+| 14 | Reggio Emilia | 6 | 3-8 | 903-943 | -40 | LLWLWLLLWLL |
 | 15 | Scafati | 6 | 3-8 | 909-991 | -82 | LLLLWLLLWLW |
 | 16 | Cantù | 0 | 0-11 | 859-997 | -138 | LLLLLLLLLLL |
 

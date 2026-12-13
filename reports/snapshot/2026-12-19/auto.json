@@ -12,7 +12,7 @@
   "venue": "PalaCarnera Credifriuli",
   "played": false,
   "version": 8,
-  "n_before": 104,
+  "n_before": 108,
   "opponent_analysis": "matchup_APU_Old_Wild_West_Udine_vs_BC_Roma_before_2026-12-19",
   "record": "3-8",
   "position": 13,
@@ -710,7 +710,7 @@
     "teams": null
   },
   "md": {
-    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 18 | 9-1 | +113 | WWWWWLWWWW |\n| 2 | Napoli | 18 | 9-2 | +50 | WWWLWWWWLWW |\n| 3 | Milano | 14 | 7-3 | +85 | WLWWLWWWLW |\n| 4 | Varese | 14 | 7-3 | +46 | LWWLWWLWWW |\n| 5 | Maxima Roma | 14 | 7-3 | +42 | LLWWWWWLWW |\n| 6 | Treviso | 12 | 6-4 | -12 | WWLWWWLWLL |\n| 7 | Verona | 12 | 6-5 | -8 | LWWWLLLWWLW |\n| 8 | Venezia | 12 | 6-5 | -7 | WWLWLLWWLWL |\n| 9 | Trento | 10 | 5-6 | -22 | WLWWLLLLWLW |\n| 10 | **Udine** | 10 | 5-5 | -3 | WWLLLWWLLW |\n| 11 | Trieste | 8 | 4-6 | +25 | LLLWWWWLLL |\n| 12 | Tortona | 8 | 4-7 | -56 | WLLLLLWWWLL |\n| 13 | **BC Roma** | 6 | 3-8 | -8 | LWLLLWLLLWL |\n| 14 | Reggio Emilia | 6 | 3-7 | -25 | LLWLWLLLWL |\n| 15 | Scafati | 6 | 3-8 | -82 | LLLLWLLLWLW |\n| 16 | Cantù | 0 | 0-11 | -138 | LLLLLLLLLLL |",
+    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 20 | 10-1 | +125 | WWWWWLWWWWW |\n| 2 | Napoli | 18 | 9-2 | +50 | WWWLWWWWLWW |\n| 3 | Milano | 16 | 8-3 | +100 | WLWWLWWWLWW |\n| 4 | Varese | 16 | 8-3 | +78 | LWWLWWLWWWW |\n| 5 | Maxima Roma | 14 | 7-4 | +10 | LLWWWWWLWWL |\n| 6 | Treviso | 14 | 7-4 | -3 | WWLWWWLWLLW |\n| 7 | Venezia | 12 | 6-5 | -7 | WWLWLLWWLWL |\n| 8 | Verona | 12 | 6-5 | -8 | LWWWLLLWWLW |\n| 9 | Trento | 10 | 5-6 | -22 | WLWWLLLLWLW |\n| 10 | **Udine** | 10 | 5-6 | -15 | WWLLLWWLLWL |\n| 11 | Trieste | 8 | 4-7 | +16 | LLLWWWWLLLL |\n| 12 | Tortona | 8 | 4-7 | -56 | WLLLLLWWWLL |\n| 13 | **BC Roma** | 6 | 3-8 | -8 | LWLLLWLLLWL |\n| 14 | Reggio Emilia | 6 | 3-8 | -40 | LLWLWLLLWLL |\n| 15 | Scafati | 6 | 3-8 | -82 | LLLLWLLLWLW |\n| 16 | Cantù | 0 | 0-11 | -138 | LLLLLLLLLLL |",
     "last_results": "- 11-17 · EuroCup: **L** 70-92 vs Bahcesehir College Istanbul\n- 11-22 · round 9: **L** 110-117 at Virtus Bologna\n- 12-06 · round 10: **W** 106-102 vs Trento\n- 12-09 · EuroCup: **L** 86-95 at Lietkabelis Panevezys\n- 12-12 · round 11: **L** 69-79 vs Napoli"
   }
 }

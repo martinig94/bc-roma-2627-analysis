@@ -1,7 +1,7 @@
 {
   "kind": "opponent",
   "version": 10,
-  "n_before": 104,
+  "n_before": 108,
   "round": 12,
   "team": "BC Roma",
   "opponent": "Udine",
@@ -22,26 +22,26 @@
       "name": "Calzavara",
       "pos": "Playmaker",
       "height": "195",
-      "gp": 10,
+      "gp": 11,
       "number": "31",
       "age": 25,
       "country": "ITA",
       "weight": "86",
       "birth_date": "2001-12-16",
-      "min": 24.0,
-      "pts": 10.9,
-      "reb": 2.2,
-      "oreb": 0.6,
-      "ast": 4.3,
-      "pir": 12.4,
-      "fd": 5.6,
+      "min": 24.1,
+      "pts": 11.0,
+      "reb": 2.0,
+      "oreb": 0.5,
+      "ast": 4.4,
+      "pir": 12.0,
+      "fd": 5.5,
       "pf": 3.5,
-      "fg2": "47 (4.5)",
-      "fg3": "33 (3.0)",
-      "ft": "76 (4.9)",
-      "ppg_lba": 10.9,
+      "fg2": "49 (4.6)",
+      "fg3": "30 (3.0)",
+      "ft": "77 (4.8)",
+      "ppg_lba": 11.0,
       "ppg_ec": null,
-      "sec_total": 14400
+      "sec_total": 15900
     },
     {
       "player_id": 9358,
@@ -76,26 +76,26 @@
       "name": "Valentine",
       "pos": "Guardia",
       "height": "198",
-      "gp": 10,
+      "gp": 11,
       "number": "45",
       "age": 33,
       "country": "USA",
       "weight": "97",
       "birth_date": "1993-11-16",
-      "min": 29.7,
-      "pts": 11.5,
-      "reb": 5.7,
-      "oreb": 0.8,
-      "ast": 1.9,
+      "min": 29.4,
+      "pts": 11.1,
+      "reb": 5.4,
+      "oreb": 0.7,
+      "ast": 1.8,
       "pir": 8.8,
-      "fd": 1.2,
-      "pf": 2.1,
-      "fg2": "45 (3.1)",
-      "fg3": "30 (8.7)",
-      "ft": "90 (1.0)",
-      "ppg_lba": 11.5,
+      "fd": 1.3,
+      "pf": 2.0,
+      "fg2": "45 (3.0)",
+      "fg3": "30 (8.2)",
+      "ft": "92 (1.1)",
+      "ppg_lba": 11.1,
       "ppg_ec": null,
-      "sec_total": 17820
+      "sec_total": 19380
     },
     {
       "player_id": 821,
@@ -103,26 +103,26 @@
       "name": "Bucarelli",
       "pos": "Guardia",
       "height": "198",
-      "gp": 10,
+      "gp": 11,
       "number": "21",
       "age": 28,
       "country": "ITA",
       "weight": "93",
       "birth_date": "1998-03-06",
-      "min": 15.1,
-      "pts": 6.3,
+      "min": 15.7,
+      "pts": 6.2,
       "reb": 2.4,
-      "oreb": 0.7,
-      "ast": 2.9,
-      "pir": 6.9,
-      "fd": 1.7,
-      "pf": 2.4,
-      "fg2": "42 (2.4)",
-      "fg3": "39 (2.8)",
-      "ft": "62 (1.6)",
-      "ppg_lba": 6.3,
+      "oreb": 0.6,
+      "ast": 3.0,
+      "pir": 5.7,
+      "fd": 1.9,
+      "pf": 2.5,
+      "fg2": "38 (2.9)",
+      "fg3": "34 (2.9)",
+      "ft": "65 (1.5)",
+      "ppg_lba": 6.2,
       "ppg_ec": null,
-      "sec_total": 9060
+      "sec_total": 10380
     },
     {
       "player_id": 9302,
@@ -130,26 +130,26 @@
       "name": "Battle",
       "pos": "Ala",
       "height": "196",
-      "gp": 10,
+      "gp": 11,
       "number": "24",
       "age": 25,
       "country": "USA",
       "weight": "85",
       "birth_date": "2001-02-19",
-      "min": 28.4,
-      "pts": 18.0,
-      "reb": 3.1,
+      "min": 28.3,
+      "pts": 18.8,
+      "reb": 2.9,
       "oreb": 1.2,
-      "ast": 1.1,
-      "pir": 12.6,
+      "ast": 1.0,
+      "pir": 13.2,
       "fd": 3.7,
-      "pf": 3.2,
-      "fg2": "57 (6.5)",
-      "fg3": "30 (7.7)",
-      "ft": "90 (4.1)",
-      "ppg_lba": 18.0,
+      "pf": 3.1,
+      "fg2": "57 (6.7)",
+      "fg3": "32 (7.7)",
+      "ft": "89 (4.3)",
+      "ppg_lba": 18.8,
       "ppg_ec": null,
-      "sec_total": 17040
+      "sec_total": 18660
     },
     {
       "player_id": 6189,
@@ -157,26 +157,26 @@
       "name": "Mobio",
       "pos": "Ala",
       "height": "199",
-      "gp": 10,
+      "gp": 11,
       "number": "3",
       "age": 28,
       "country": "ITA",
       "weight": "94",
       "birth_date": "1998-05-26",
-      "min": 22.7,
-      "pts": 5.3,
-      "reb": 4.6,
-      "oreb": 1.9,
-      "ast": 0.6,
+      "min": 22.3,
+      "pts": 5.5,
+      "reb": 4.3,
+      "oreb": 1.7,
+      "ast": 0.7,
       "pir": 5.5,
       "fd": 0.4,
-      "pf": 2.2,
-      "fg2": "53 (3.2)",
-      "fg3": "25 (2.4)",
+      "pf": 2.3,
+      "fg2": "56 (3.1)",
+      "fg3": "28 (2.3)",
       "ft": "50 (0.2)",
-      "ppg_lba": 5.3,
+      "ppg_lba": 5.5,
       "ppg_ec": null,
-      "sec_total": 13620
+      "sec_total": 14700
     },
     {
       "player_id": 425,
@@ -211,26 +211,26 @@
       "name": "Cavallero",
       "pos": "Ala",
       "height": "203",
-      "gp": 10,
+      "gp": 11,
       "number": "34",
       "age": 23,
       "country": "ITA",
       "weight": "95",
       "birth_date": "2003-05-12",
-      "min": 7.8,
-      "pts": 3.0,
-      "reb": 1.2,
-      "oreb": 0.2,
-      "ast": 0.2,
-      "pir": 2.3,
-      "fd": 0.6,
-      "pf": 1.2,
-      "fg2": "67 (0.9)",
-      "fg3": "31 (1.3)",
-      "ft": "100 (0.6)",
-      "ppg_lba": 3.0,
+      "min": 8.9,
+      "pts": 3.3,
+      "reb": 1.4,
+      "oreb": 0.3,
+      "ast": 0.3,
+      "pir": 3.1,
+      "fd": 0.8,
+      "pf": 1.1,
+      "fg2": "67 (1.1)",
+      "fg3": "31 (1.2)",
+      "ft": "80 (0.9)",
+      "ppg_lba": 3.3,
       "ppg_ec": null,
-      "sec_total": 4680
+      "sec_total": 5880
     },
     {
       "player_id": 9617,
@@ -238,26 +238,26 @@
       "name": "Minchev",
       "pos": "Ala",
       "height": "205",
-      "gp": 1,
+      "gp": 2,
       "number": "88",
       "age": 28,
       "country": "BGR",
       "weight": "87",
       "birth_date": "1998-10-17",
-      "min": 22.0,
-      "pts": 10.0,
-      "reb": 6.0,
+      "min": 21.0,
+      "pts": 8.0,
+      "reb": 5.5,
       "oreb": 1.0,
-      "ast": 2.0,
-      "pir": 17.0,
-      "fd": 1.0,
-      "pf": 2.0,
-      "fg2": "80 (5.0)",
-      "fg3": "0 (1.0)",
+      "ast": 1.0,
+      "pir": 12.5,
+      "fd": 1.5,
+      "pf": 2.5,
+      "fg2": "75 (4.0)",
+      "fg3": "0 (0.5)",
       "ft": "100 (2.0)",
-      "ppg_lba": 10.0,
+      "ppg_lba": 8.0,
       "ppg_ec": null,
-      "sec_total": 1320
+      "sec_total": 2520
     },
     {
       "player_id": 7539,
@@ -265,26 +265,26 @@
       "name": "Grassi",
       "pos": "Ala",
       "height": "200",
-      "gp": 0,
+      "gp": 1,
       "number": "30",
       "age": 19,
       "country": "ITA",
       "weight": "89",
       "birth_date": "2007-10-05",
-      "min": "–",
-      "pts": "–",
-      "reb": "–",
-      "oreb": "–",
-      "ast": "–",
-      "pir": "–",
-      "fd": "–",
-      "pf": "–",
-      "fg2": "–",
-      "fg3": "–",
-      "ft": "–",
-      "ppg_lba": null,
+      "min": 2.0,
+      "pts": 0.0,
+      "reb": 1.0,
+      "oreb": 0.0,
+      "ast": 1.0,
+      "pir": 2.0,
+      "fd": 0.0,
+      "pf": 0.0,
+      "fg2": "– (0.0)",
+      "fg3": "– (0.0)",
+      "ft": "– (0.0)",
+      "ppg_lba": 0.0,
       "ppg_ec": null,
-      "sec_total": 0
+      "sec_total": 120
     },
     {
       "player_id": 6653,
@@ -292,26 +292,26 @@
       "name": "Spencer",
       "pos": "Centro",
       "height": "205",
-      "gp": 10,
+      "gp": 11,
       "number": "6",
       "age": 32,
       "country": "USA",
       "weight": "107",
       "birth_date": "1994-07-11",
-      "min": 21.7,
-      "pts": 5.6,
+      "min": 21.5,
+      "pts": 5.5,
       "reb": 6.5,
-      "oreb": 3.0,
+      "oreb": 2.9,
       "ast": 0.5,
       "pir": 9.7,
-      "fd": 1.2,
-      "pf": 2.4,
-      "fg2": "68 (3.8)",
+      "fd": 1.4,
+      "pf": 2.5,
+      "fg2": "70 (3.6)",
       "fg3": "0 (0.1)",
-      "ft": "33 (1.2)",
-      "ppg_lba": 5.6,
+      "ft": "33 (1.1)",
+      "ppg_lba": 5.5,
       "ppg_ec": null,
-      "sec_total": 13020
+      "sec_total": 14220
     },
     {
       "player_id": 9021,
@@ -319,26 +319,26 @@
       "name": "Mcglynn",
       "pos": "Centro",
       "height": "206",
-      "gp": 10,
+      "gp": 11,
       "number": "26",
       "age": 30,
       "country": "USA",
       "weight": "106",
       "birth_date": "1996-10-06",
       "min": 17.6,
-      "pts": 6.9,
-      "reb": 5.2,
+      "pts": 6.6,
+      "reb": 5.4,
       "oreb": 1.8,
       "ast": 0.9,
-      "pir": 8.3,
+      "pir": 8.0,
       "fd": 1.5,
-      "pf": 2.6,
-      "fg2": "52 (5.2)",
-      "fg3": "25 (0.4)",
-      "ft": "86 (1.4)",
-      "ppg_lba": 6.9,
+      "pf": 2.7,
+      "fg2": "50 (5.3)",
+      "fg3": "20 (0.5)",
+      "ft": "86 (1.3)",
+      "ppg_lba": 6.6,
       "ppg_ec": null,
-      "sec_total": 10560
+      "sec_total": 11640
     },
     {
       "player_id": 9069,
@@ -346,26 +346,26 @@
       "name": "Stjepanovic",
       "pos": "-",
       "height": "",
-      "gp": 2,
+      "gp": 3,
       "number": "1",
       "age": 18,
       "country": "",
       "weight": "",
       "birth_date": "2008-06-10",
-      "min": 11.5,
-      "pts": 1.0,
+      "min": 8.3,
+      "pts": 0.7,
       "reb": 0.0,
       "oreb": 0.0,
-      "ast": 1.0,
-      "pir": -4.0,
+      "ast": 0.7,
+      "pir": -3.3,
       "fd": 0.0,
-      "pf": 2.0,
-      "fg2": "33 (1.5)",
-      "fg3": "0 (1.5)",
+      "pf": 1.7,
+      "fg2": "25 (1.3)",
+      "fg3": "0 (1.0)",
       "ft": "– (0.0)",
-      "ppg_lba": 1.0,
+      "ppg_lba": 0.7,
       "ppg_ec": null,
-      "sec_total": 1380
+      "sec_total": 1500
     },
     {
       "player_id": 9057,
@@ -454,42 +454,42 @@
       {
         "stat": "Games",
         "team": 11,
-        "opp": 10
+        "opp": 11
       },
       {
         "stat": "Record",
         "team": "3-8",
-        "opp": "5-5"
+        "opp": "5-6"
       },
       {
         "stat": "Points per game",
         "team": 97.6,
-        "opp": 80.9
+        "opp": 80.6
       },
       {
         "stat": "Points allowed per game",
         "team": 98.4,
-        "opp": 81.2
+        "opp": 82.0
       },
       {
         "stat": "Offensive rating",
         "team": 120.9,
-        "opp": 107.5
+        "opp": 105.8
       },
       {
         "stat": "Defensive rating",
         "team": 122.0,
-        "opp": 108.8
+        "opp": 108.5
       },
       {
         "stat": "Net rating",
         "team": -1.1,
-        "opp": -1.3
+        "opp": -2.7
       },
       {
         "stat": "Pace (possessions per 40')",
         "team": 79.8,
-        "opp": 73.9
+        "opp": 74.8
       },
       {
         "stat": "eFG%",
@@ -499,17 +499,17 @@
       {
         "stat": "TOV% (per 100 poss.)",
         "team": 15.6,
-        "opp": 18.2
+        "opp": 19.2
       },
       {
         "stat": "FT rate (FTA/FGA)",
         "team": 27.8,
-        "opp": 26.3
+        "opp": 26.7
       },
       {
         "stat": "3PA per game",
         "team": 33.2,
-        "opp": 31.6
+        "opp": 30.5
       },
       {
         "stat": "3P%",
@@ -519,47 +519,47 @@
       {
         "stat": "2P%",
         "team": 59.4,
-        "opp": 54.2
+        "opp": 54.0
       },
       {
         "stat": "FT%",
         "team": 80.6,
-        "opp": 78.0
+        "opp": 78.6
       },
       {
         "stat": "Assists per game",
         "team": 20.2,
-        "opp": 17.6
+        "opp": 17.4
       },
       {
         "stat": "Offensive rebounds per game",
         "team": 11.5,
-        "opp": 13.4
+        "opp": 13.0
       },
       {
         "stat": "Defensive rebounds per game",
         "team": 25.1,
-        "opp": 26.6
+        "opp": 26.4
       },
       {
         "stat": "OREB%",
         "team": 31.6,
-        "opp": 34.2
+        "opp": 33.5
       },
       {
         "stat": "DREB%",
         "team": 66.8,
-        "opp": 71.3
+        "opp": 70.9
       },
       {
         "stat": "Opp. eFG%",
         "team": 56.8,
-        "opp": 51.1
+        "opp": 51.4
       },
       {
         "stat": "Opp. TOV% (forced)",
         "team": 16.0,
-        "opp": 15.9
+        "opp": 17.0
       }
     ],
     "team": {
@@ -568,9 +568,9 @@
       "form": "LLLWL"
     },
     "opp": {
-      "record": "5-5",
+      "record": "5-6",
       "position": 10,
-      "form": "WWLLW"
+      "form": "WLLWL"
     }
   },
   "assist_top": [
@@ -597,47 +597,69 @@
     {
       "passer": "Calzavara",
       "scorer": "Battle",
-      "n": 7
+      "n": 8
     },
     {
-      "passer": "Sisko",
-      "scorer": "Valentine",
+      "passer": "Calzavara",
+      "scorer": "Mcglynn",
       "n": 7
     }
   ],
   "turnovers": [
     {
       "name": "Battle",
-      "gp": 10,
-      "min": 284.0,
-      "tov": 25,
-      "tov_min": 0.088,
+      "gp": 11,
+      "min": 311.0,
+      "tov": 27,
+      "tov_min": 0.087,
       "tov_pg": 2.5,
       "worst_n": 5,
       "worst_game": "at Tezenis Verona (22/11)",
-      "top": true
+      "top": false
     },
     {
       "name": "Valentine",
-      "gp": 10,
-      "min": 297.0,
-      "tov": 23,
-      "tov_min": 0.077,
-      "tov_pg": 2.3,
+      "gp": 11,
+      "min": 323.0,
+      "tov": 24,
+      "tov_min": 0.074,
+      "tov_pg": 2.2,
       "worst_n": 5,
       "worst_game": "at Acqua S.Bernardo Cantù (05/10)",
       "top": false
     },
     {
       "name": "Calzavara",
-      "gp": 10,
-      "min": 240.0,
-      "tov": 17,
-      "tov_min": 0.071,
-      "tov_pg": 1.7,
-      "worst_n": 5,
-      "worst_game": "at Openjobmetis Varese (08/11)",
+      "gp": 11,
+      "min": 265.0,
+      "tov": 23,
+      "tov_min": 0.087,
+      "tov_pg": 2.1,
+      "worst_n": 6,
+      "worst_game": "at Virtus Costa Bologna (13/12)",
       "top": true
+    },
+    {
+      "name": "Bucarelli",
+      "gp": 11,
+      "min": 173.0,
+      "tov": 15,
+      "tov_min": 0.087,
+      "tov_pg": 1.4,
+      "worst_n": 8,
+      "worst_game": "at Virtus Costa Bologna (13/12)",
+      "top": true
+    },
+    {
+      "name": "Spencer",
+      "gp": 11,
+      "min": 237.0,
+      "tov": 14,
+      "tov_min": 0.059,
+      "tov_pg": 1.3,
+      "worst_n": 2,
+      "worst_game": "vs Bertram Derthona Tortona (01/11)",
+      "top": false
     },
     {
       "name": "Sisko",
@@ -651,45 +673,23 @@
       "top": false
     },
     {
-      "name": "Spencer",
-      "gp": 10,
-      "min": 217.0,
-      "tov": 13,
-      "tov_min": 0.06,
-      "tov_pg": 1.3,
-      "worst_n": 2,
-      "worst_game": "vs Bertram Derthona Tortona (01/11)",
-      "top": false
-    },
-    {
-      "name": "Mcglynn",
-      "gp": 10,
-      "min": 176.0,
-      "tov": 11,
-      "tov_min": 0.062,
-      "tov_pg": 1.1,
-      "worst_n": 2,
-      "worst_game": "vs Pallacanestro Trieste (06/12)",
-      "top": false
-    },
-    {
       "name": "Mobio",
-      "gp": 10,
-      "min": 227.0,
-      "tov": 9,
-      "tov_min": 0.04,
-      "tov_pg": 0.9,
+      "gp": 11,
+      "min": 245.0,
+      "tov": 12,
+      "tov_min": 0.049,
+      "tov_pg": 1.1,
       "worst_n": 4,
       "worst_game": "vs Pallacanestro Trieste (06/12)",
       "top": false
     },
     {
-      "name": "Bucarelli",
-      "gp": 10,
-      "min": 151.0,
-      "tov": 7,
-      "tov_min": 0.046,
-      "tov_pg": 0.7,
+      "name": "Mcglynn",
+      "gp": 11,
+      "min": 194.0,
+      "tov": 12,
+      "tov_min": 0.062,
+      "tov_pg": 1.1,
       "worst_n": 2,
       "worst_game": "vs Pallacanestro Trieste (06/12)",
       "top": false
@@ -707,37 +707,48 @@
     },
     {
       "name": "Cavallero",
-      "gp": 10,
-      "min": 78.0,
+      "gp": 11,
+      "min": 98.0,
       "tov": 6,
-      "tov_min": 0.077,
-      "tov_pg": 0.6,
+      "tov_min": 0.061,
+      "tov_pg": 0.5,
       "worst_n": 2,
       "worst_game": "at Openjobmetis Varese (08/11)",
       "top": false
     },
     {
-      "name": "Stjepanovic",
+      "name": "Minchev",
       "gp": 2,
-      "min": 23.0,
+      "min": 42.0,
       "tov": 2,
-      "tov_min": 0.087,
+      "tov_min": 0.048,
       "tov_pg": 1.0,
+      "worst_n": 2,
+      "worst_game": "at Virtus Costa Bologna (13/12)",
+      "top": false
+    },
+    {
+      "name": "Stjepanovic",
+      "gp": 3,
+      "min": 25.0,
+      "tov": 2,
+      "tov_min": 0.08,
+      "tov_pg": 0.7,
       "worst_n": 2,
       "worst_game": "vs Armani Olimpia Milano (15/11)",
       "top": false
     },
     {
-      "name": "Minchev",
+      "name": "Grassi",
       "gp": 1,
-      "min": 22.0,
+      "min": 2.0,
       "tov": 0,
       "tov_min": 0.0,
       "tov_pg": 0.0,
       "worst_n": 0,
-      "worst_game": "vs Pallacanestro Trieste (06/12)",
+      "worst_game": "at Virtus Costa Bologna (13/12)",
       "top": false
     }
   ],
-  "standings_md": "## LBA so far: results and standings\n\nAll 84 LBA games played before this match (rounds 1 to 11); home team first.\n\n- **Round 1**: **Treviso 109-94 BC Roma** · Venezia 85-73 Cantù · Reggio Emilia 78-83 Trento · Milano 83-79 Trieste · Tortona 101-93 Verona · **Udine 87-63 Scafati** · Maxima Roma 75-94 Napoli · Varese 69-90 Virtus Bologna\n- **Round 2**: Trento 90-93 Treviso · Napoli 99-93 Reggio Emilia · **BC Roma 108-70 Tortona** · Scafati 77-85 Varese · Trieste 82-87 Venezia · Virtus Bologna 98-89 Maxima Roma · **Cantù 84-85 Udine** · Verona 75-72 Milano\n- **Round 3**: **Udine 66-74 Trento** · Varese 85-84 Trieste · Milano 106-77 Treviso · Reggio Emilia 93-86 Tortona · Cantù 80-99 Napoli · Scafati 82-89 Verona · **Maxima Roma 96-95 BC Roma** · Venezia 86-93 Virtus Bologna\n- **Round 4**: **BC Roma 98-104 Venezia** · Napoli 82-98 Milano · Trento 87-85 Varese · **Treviso 102-86 Udine** · Verona 94-81 Reggio Emilia · Trieste 92-72 Cantù · Virtus Bologna 108-83 Scafati · Tortona 75-89 Maxima Roma\n- **Round 5**: **Varese 110-103 BC Roma** · Scafati 87-81 Trento · Tortona 90-92 Napoli · Milano 94-98 Virtus Bologna · **Maxima Roma 81-75 Udine** · Venezia 89-97 Treviso · Trieste 108-99 Verona · Reggio Emilia 81-60 Cantù\n- **Round 6**: **BC Roma 103-90 Scafati** · Verona 88-99 Varese · Treviso 81-68 Reggio Emilia · Napoli 99-81 Venezia · Trento 62-88 Maxima Roma · **Udine 86-77 Tortona** · Virtus Bologna 93-100 Trieste · Cantù 82-95 Milano\n- **Round 7**: Reggio Emilia 78-83 Venezia · **Trieste 116-100 BC Roma** · Maxima Roma 99-87 Cantù · Milano 88-86 Trento · Tortona 87-76 Treviso · Scafati 89-91 Napoli · **Varese 81-84 Udine** · Virtus Bologna 95-81 Verona\n- **Round 8**: Reggio Emilia 84-99 Varese · **BC Roma 88-89 Verona** · Treviso 91-81 Scafati · Napoli 90-89 Trieste · Cantù 92-106 Tortona · Venezia 88-81 Maxima Roma · **Udine 70-83 Milano** · Trento 75-88 Virtus Bologna\n- **Round 9**: Trento 100-86 Napoli · Trieste 89-94 Reggio Emilia · Tortona 83-80 Milano · Scafati 83-67 Cantù · **Virtus Bologna 117-110 BC Roma** · Maxima Roma 108-91 Treviso · **Verona 97-89 Udine** · Varese 96-71 Venezia\n- **Round 10**: Venezia 92-73 Tortona · Napoli 93-90 Verona · Cantù 86-91 Varese · Reggio Emilia 89-90 Maxima Roma · Milano 95-77 Scafati · **BC Roma 106-102 Trento** · **Udine 81-70 Trieste** · Treviso 80-100 Virtus Bologna\n- **Round 11**: Trento 89-86 Tortona · **BC Roma 69-79 Napoli** · Verona 81-76 Cantù · Scafati 97-94 Venezia\n\n![standings](00_standings.png)\n\n**Standings after round 11**\n\n| # | Team | Pts | W-L | Points for-against | Diff | Results |\n|---:|---|---:|:---:|:---:|---:|:---:|\n| 1 | Virtus Bologna | 18 | 9-1 | 980-867 | +113 | WWWWWLWWWW |\n| 2 | Napoli | 18 | 9-2 | 1004-954 | +50 | WWWLWWWWLWW |\n| 3 | Milano | 14 | 7-3 | 894-809 | +85 | WLWWLWWWLW |\n| 4 | Varese | 14 | 7-3 | 900-854 | +46 | LWWLWWLWWW |\n| 5 | Maxima Roma | 14 | 7-3 | 896-854 | +42 | LLWWWWWLWW |\n| 6 | Treviso | 12 | 6-4 | 897-909 | -12 | WWLWWWLWLL |\n| 7 | Verona | 12 | 6-5 | 976-984 | -8 | LWWWLLLWWLW |\n| 8 | Venezia | 12 | 6-5 | 960-967 | -7 | WWLWLLWWLWL |\n| 9 | Trento | 10 | 5-6 | 929-951 | -22 | WLWWLLLLWLW |\n| 10 | **Udine** | 10 | 5-5 | 809-812 | -3 | WWLLLWWLLW |\n| 11 | Trieste | 8 | 4-6 | 909-884 | +25 | LLLWWWWLLL |\n| 12 | Tortona | 8 | 4-7 | 934-990 | -56 | WLLLLLWWWLL |\n| 13 | **BC Roma** | 6 | 3-8 | 1074-1082 | -8 | LWLLLWLLLWL |\n| 14 | Reggio Emilia | 6 | 3-7 | 839-864 | -25 | LLWLWLLLWL |\n| 15 | Scafati | 6 | 3-8 | 909-991 | -82 | LLLLWLLLWLW |\n| 16 | Cantù | 0 | 0-11 | 859-997 | -138 | LLLLLLLLLLL |\n\n2 points per win. Teams level on points are ordered by the games between them, then by point difference; with so few games played most of them have not met yet, so the order inside a group on the same points is provisional (newspapers sometimes list it differently).\n"
+  "standings_md": "## LBA so far: results and standings\n\nAll 88 LBA games played before this match (rounds 1 to 11); home team first.\n\n- **Round 1**: **Treviso 109-94 BC Roma** · Venezia 85-73 Cantù · Reggio Emilia 78-83 Trento · Milano 83-79 Trieste · Tortona 101-93 Verona · **Udine 87-63 Scafati** · Maxima Roma 75-94 Napoli · Varese 69-90 Virtus Bologna\n- **Round 2**: Trento 90-93 Treviso · Napoli 99-93 Reggio Emilia · **BC Roma 108-70 Tortona** · Scafati 77-85 Varese · Trieste 82-87 Venezia · Virtus Bologna 98-89 Maxima Roma · **Cantù 84-85 Udine** · Verona 75-72 Milano\n- **Round 3**: **Udine 66-74 Trento** · Varese 85-84 Trieste · Milano 106-77 Treviso · Reggio Emilia 93-86 Tortona · Cantù 80-99 Napoli · Scafati 82-89 Verona · **Maxima Roma 96-95 BC Roma** · Venezia 86-93 Virtus Bologna\n- **Round 4**: **BC Roma 98-104 Venezia** · Napoli 82-98 Milano · Trento 87-85 Varese · **Treviso 102-86 Udine** · Verona 94-81 Reggio Emilia · Trieste 92-72 Cantù · Virtus Bologna 108-83 Scafati · Tortona 75-89 Maxima Roma\n- **Round 5**: **Varese 110-103 BC Roma** · Scafati 87-81 Trento · Tortona 90-92 Napoli · Milano 94-98 Virtus Bologna · **Maxima Roma 81-75 Udine** · Venezia 89-97 Treviso · Trieste 108-99 Verona · Reggio Emilia 81-60 Cantù\n- **Round 6**: **BC Roma 103-90 Scafati** · Verona 88-99 Varese · Treviso 81-68 Reggio Emilia · Napoli 99-81 Venezia · Trento 62-88 Maxima Roma · **Udine 86-77 Tortona** · Virtus Bologna 93-100 Trieste · Cantù 82-95 Milano\n- **Round 7**: Reggio Emilia 78-83 Venezia · **Trieste 116-100 BC Roma** · Maxima Roma 99-87 Cantù · Milano 88-86 Trento · Tortona 87-76 Treviso · Scafati 89-91 Napoli · **Varese 81-84 Udine** · Virtus Bologna 95-81 Verona\n- **Round 8**: Reggio Emilia 84-99 Varese · **BC Roma 88-89 Verona** · Treviso 91-81 Scafati · Napoli 90-89 Trieste · Cantù 92-106 Tortona · Venezia 88-81 Maxima Roma · **Udine 70-83 Milano** · Trento 75-88 Virtus Bologna\n- **Round 9**: Trento 100-86 Napoli · Trieste 89-94 Reggio Emilia · Tortona 83-80 Milano · Scafati 83-67 Cantù · **Virtus Bologna 117-110 BC Roma** · Maxima Roma 108-91 Treviso · **Verona 97-89 Udine** · Varese 96-71 Venezia\n- **Round 10**: Venezia 92-73 Tortona · Napoli 93-90 Verona · Cantù 86-91 Varese · Reggio Emilia 89-90 Maxima Roma · Milano 95-77 Scafati · **BC Roma 106-102 Trento** · **Udine 81-70 Trieste** · Treviso 80-100 Virtus Bologna\n- **Round 11**: Trento 89-86 Tortona · **BC Roma 69-79 Napoli** · Verona 81-76 Cantù · Scafati 97-94 Venezia · Milano 79-64 Reggio Emilia · Varese 114-82 Maxima Roma · Trieste 104-113 Treviso · **Virtus Bologna 90-78 Udine**\n\n![standings](00_standings.png)\n\n**Standings after round 11**\n\n| # | Team | Pts | W-L | Points for-against | Diff | Results |\n|---:|---|---:|:---:|:---:|---:|:---:|\n| 1 | Virtus Bologna | 20 | 10-1 | 1070-945 | +125 | WWWWWLWWWWW |\n| 2 | Napoli | 18 | 9-2 | 1004-954 | +50 | WWWLWWWWLWW |\n| 3 | Milano | 16 | 8-3 | 973-873 | +100 | WLWWLWWWLWW |\n| 4 | Varese | 16 | 8-3 | 1014-936 | +78 | LWWLWWLWWWW |\n| 5 | Maxima Roma | 14 | 7-4 | 978-968 | +10 | LLWWWWWLWWL |\n| 6 | Treviso | 14 | 7-4 | 1010-1013 | -3 | WWLWWWLWLLW |\n| 7 | Venezia | 12 | 6-5 | 960-967 | -7 | WWLWLLWWLWL |\n| 8 | Verona | 12 | 6-5 | 976-984 | -8 | LWWWLLLWWLW |\n| 9 | Trento | 10 | 5-6 | 929-951 | -22 | WLWWLLLLWLW |\n| 10 | **Udine** | 10 | 5-6 | 887-902 | -15 | WWLLLWWLLWL |\n| 11 | Trieste | 8 | 4-7 | 1013-997 | +16 | LLLWWWWLLLL |\n| 12 | Tortona | 8 | 4-7 | 934-990 | -56 | WLLLLLWWWLL |\n| 13 | **BC Roma** | 6 | 3-8 | 1074-1082 | -8 | LWLLLWLLLWL |\n| 14 | Reggio Emilia | 6 | 3-8 | 903-943 | -40 | LLWLWLLLWLL |\n| 15 | Scafati | 6 | 3-8 | 909-991 | -82 | LLLLWLLLWLW |\n| 16 | Cantù | 0 | 0-11 | 859-997 | -138 | LLLLLLLLLLL |\n\n2 points per win. Teams level on points are ordered by the games between them, then by point difference; with so few games played most of them have not met yet, so the order inside a group on the same points is provisional (newspapers sometimes list it differently).\n"
 }
