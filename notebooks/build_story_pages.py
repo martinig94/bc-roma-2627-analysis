@@ -1,15 +1,20 @@
-"""Write the story pages of Lietkabelis (9 Dec) and Napoli (12 Dec) from the layout of the Trento page.
+"""Write the story pages of Lietkabelis (9 Dec), Napoli (12 Dec), Balkan (15 Dec) and Udine (19 Dec) from the layout of the Trento page.
 
 The head (styles) and the drawing script come from weekly/games/2026-12-06/story.html; the script is made
 data-driven (league, drives, screens, numbers of games) and the texts below are written by hand from the
-numbers of the Hudl feed. The data block is left empty: ``python -m hudl.story_data`` fills it.
+numbers of the data block. The data block is left empty: ``python -m hudl.story_data`` fills it, or
+``python -m synergy.story_data`` for a page with ``"source": "synergy"`` (Synergy has no substitutions, assist
+pairs or shot-clock times: that page shows the most used fives and the defensive situations instead of the
+rotation by minute, the passer and scorer pairs, the shot clock and the pick-and-roll coverages).
 
-    python notebooks/build_story_pages.py
+    python notebooks/build_story_pages.py                (every page)
+    python notebooks/build_story_pages.py 2026-12-15     (only that one)
     python -m hudl.story_data "BC Lietkabelis Panevezys" 2026-12-09 --league EuroCup --role "Milos Ilic=Center"
     python -m hudl.story_data "GeVi Napoli" 2026-12-12 --roster "Napoli Basketball"
 """
 import json
 import pathlib
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SOURCE = (ROOT / "weekly/games/2026-12-06/story.html").read_text(encoding="utf-8")
@@ -17,6 +22,28 @@ ORDINALS = ["one", "two", "three", "four", "five", "six", "seven"]
 PNR_SUB = ("How his pick-and-rolls end, {games} games: share of the endings, shots made of taken, points per play. "
            "Only those that end with his shot or the screener's are in the feed: no kick-outs, no turnovers. "
            "A shooting foul is a play, not a shot.")
+PNR_SUB_SYNERGY = ("How his pick-and-rolls end, {games} games: share of the endings, shots made of taken, points per shot. "
+                   "Only possessions that end with a shot are counted: no fouls drawn, no turnovers.")
+SYNERGY_CHARTS = """
+/** The fives with most possessions together: possessions and points per 100 possessions, scored minus allowed. */
+function drawUnits() {
+  if (!$("units")) return;
+  const top = Math.max(...DATA.units.map((u) => u.poss));
+  $("units").innerHTML = DATA.units.map((u, i) => `<div class="grp">${u.players.join(" · ")}</div>` +
+    barRow(u.players.join(","), `${u.poss} poss.`, (u.poss / top) * 100, u.net >= 0 ? "teal" : "violet",
+      `<b>${u.net > 0 ? "+" : ""}${Math.round(u.net)}</b> per 100`, i * 70)).join("");
+}
+
+/** Defensive situations: share of the possessions defended and points allowed, next to the competition average. */
+function drawSchemes() {
+  if (!$("schemes")) return;
+  const top = Math.max(...DATA.schemes.flatMap((s) => [s.share, s.leagueShare]));
+  $("schemes").innerHTML = DATA.schemes.map((s, i) =>
+    `<div class="row" data-key="${s.label}"><span class="lab">${s.label}</span>${duel([s.share, s.leagueShare], ["white", "violet"], top, i * 90)}` +
+    `<span class="num"><b>${s.share < 10 ? s.share.toFixed(1) : Math.round(s.share)}%</b> · ${s.ppp.toFixed(2)} pts <small>(${s.leaguePpp.toFixed(2)})</small></span></div>`).join("");
+}
+
+"""
 PREVIEW = """<script>
 // Preview from weekly/games/<date>/: photos are read from the data folders (the one-file copy embeds them).
 const PHOTO_FOLDERS = ["../../../data/photos/", "../../../data/eurocup/photos/"];
@@ -77,6 +104,16 @@ def generic_script() -> str:
     js = swap(js, "Per game he played, Serie A and EuroCup (${games} team games).", "Per game he played, ${COMPETITIONS} (${games} team games).")
     js = swap(js, 'const ROTATION_HELP = "One column or row per role, from point guard to center. Pick a player, or tap a minute. 17 games.";',
               "const ROTATION_HELP = `One column or row per role, from point guard to center. Pick a player, or tap a minute. ${DATA.results.length} games.`;")
+    js = swap(js, "const five = DATA.rotation[0][0].lanes.map(", "const five = (DATA.five ? DATA.five.map((name) => [name, null]) : DATA.rotation[0][0].lanes).map(")
+    js = swap(js, '${roles[i]} · </span>${pct(share)}', '${roles[i]}${share === null ? "" : " · "}</span>${share === null ? "" : pct(share)}')
+    for chart in ("clock", "assists", "coverage"):
+        name = f"function draw{chart.capitalize()}() {{\n"
+        js = swap(js, name, name + f'  if (!$("{chart}")) return;\n')
+    js = swap(js, 'const section = document.getElementById("rotation");\n', 'const section = document.getElementById("rotation");\n  if (!section) return;\n')
+    js = swap(js, '<div class="grp">He passes to the screener</div>',
+              '<div class="grp">${handler.solutions.length > KEEPS + 2 ? "He passes" : "He passes to the screener"}</div>')
+    js = swap(js, "    $(`pnr-${h}`).innerHTML = ", "    if (!$(`pnr-${h}`)) return;   // a handler without a hand-written title\n    $(`pnr-${h}`).innerHTML = ")
+    js = swap(js, "drawResults(); drawFaces();", SYNERGY_CHARTS.lstrip("\n") + "drawUnits(); drawSchemes(); drawResults(); drawFaces();")
     for leftover in ("SCREENS[", "LEAGUE_TURNOVERS", "17 games", "309", "Trento", "s.number"):
         assert leftover not in js, leftover
     return js
@@ -137,6 +174,7 @@ LINKS = """  <h3>Want the full picture?</h3>
 def page(t: dict) -> str:
     """Return the whole page of one opponent described by the texts of ``t``."""
     name, league, games, all_games = t["name"], t["league"], t["league_games"], t["games"]
+    synergy = t.get("source") == "synergy"
     outline = '<span><i class="sw" style="background:none;border-radius:2px;box-shadow:inset 0 0 0 2px var(--teal)"></i>outlined = better of the two</span>'
     head = SOURCE[:SOURCE.index("<script>\n// Preview from weekly/games")]
     head = cut(head, "<title>", "</title>", f"<title>{t['title']}").replace("</style>", NOTICE_CSS + "</style>")
@@ -172,18 +210,34 @@ def page(t: dict) -> str:
                           f'<div class="legend"><span><i class="sw white"></i>{name}</span><span><i class="sw amber"></i>BC Roma</span>{outline}</div>\n      '
                           + rows("compare", 170, "; gap: 12px")))
     body += [part(0, *t["one"]), scrolly(t["one_steps"], figures)]
+    lineup = (figure("lineup", "The five that play most together", t["lineup_sub"], '<div class="courtbox" data-chart="lineup"></div>', wide=True)
+              if synergy else
+              figure("lineup", "The five on the floor at the tip",
+                     f"Most frequent players in the first minute, with the share of that minute they are on the court. {all_games} games.",
+                     '<div class="courtbox" data-chart="lineup"></div>', wide=True))
+    units = [figure("units", "The five most used fives",
+                    f"Bar = possessions played together in attack, {all_games} games. Number = points per 100 possessions, scored minus allowed.",
+                    legend(("teal", "outscores the opponent"), ("violet", "is outscored")) + rows("units", 84))] if synergy else []
     body += [part(1, *t["two"]), scrolly(t["two_steps"], [
-        figure("lineup", "The five on the floor at the tip",
-               f"Most frequent players in the first minute, with the share of that minute they are on the court. {all_games} games.",
-               '<div class="courtbox" data-chart="lineup"></div>', wide=True),
+        lineup, *units,
         figure("minutes", "Who plays, and how much", f"Minutes and points per game, {league}, {games} games. Players with 3 games or more.",
                rows("minutes", 120)),
     ])]
-    body.append(part(None, "Who is on the floor, minute by minute",
-                     "Pick a player to see when he plays. Tap a minute to see who else could be there. The stronger the colour, "
-                     "the more often he is on the court at that moment.", kicker="Try it"))
-    body.append('<section class="rotation" id="rotation" data-reveal>\n  <div class="rot-top"><div class="chips" id="rotation-chips"></div>\n'
-                '  <div class="info" id="rotation-info"></div></div>\n  <div class="qscroll" id="rotation-grid"></div>\n</section>\n')
+    if not synergy:
+        body.append(part(None, "Who is on the floor, minute by minute",
+                         "Pick a player to see when he plays. Tap a minute to see who else could be there. The stronger the colour, "
+                         "the more often he is on the court at that moment.", kicker="Try it"))
+        body.append('<section class="rotation" id="rotation" data-reveal>\n  <div class="rot-top"><div class="chips" id="rotation-chips"></div>\n'
+                    '  <div class="info" id="rotation-info"></div></div>\n  <div class="qscroll" id="rotation-grid"></div>\n</section>\n')
+    clock_and_assists = [] if synergy else [
+        figure("clock", "When the shot comes", "Share of the plays by seconds into the possession, and points per play (league average in brackets).",
+               legend(("white", name), ("violet", f"{league} average")) + rows("clock", 70)),
+        figure("assists", "Favourite connections",
+               "Most frequent passer and scorer pairs, number of assists. Under each pair: how the pass and the basket are connected "
+               f"(the three most frequent ways), and the kind of shot when one prevails. {all_games} games.", '<div class="pairs" data-chart="assists"></div>', wide=True),
+    ]
+    turnovers = figure("turnovers", "Turnovers, game by game", f"{league}, {games} games. Gold line = {t['league_turnovers']} a game, the league average.",
+                       '<div class="results" data-chart="turnovers"></div>')
     body += [part(2, *t["three"]), scrolly(t["three_steps"], [
         figure("teamshots", f"Every {name} shot", f"{t['competitions']}, {all_games} games. Basket at the top.",
                legend(("teal", "made"), ("ring", "missed")) + '<div class="courtbox zoom" data-chart="teamshots"></div>\n      <p class="zoomnote" id="zoomnote"></p>',
@@ -192,27 +246,28 @@ def page(t: dict) -> str:
                rows("zones", 150)),
         figure("offense", f"How {name} ends its possessions",
                f"Bar = share of the possessions. Number = points per possession, with the rank in the {league}.", rows("offense", 150)),
-        figure("clock", "When the shot comes", "Share of the plays by seconds into the possession, and points per play (league average in brackets).",
-               legend(("white", name), ("violet", f"{league} average")) + rows("clock", 70)),
-        figure("turnovers", "Turnovers, game by game", f"{league}, {games} games. Gold line = {t['league_turnovers']} a game, the league average.",
-               '<div class="results" data-chart="turnovers"></div>'),
-        figure("assists", "Favourite connections",
-               "Most frequent passer and scorer pairs, number of assists. Under each pair: how the pass and the basket are connected "
-               f"(the three most frequent ways), and the kind of shot when one prevails. {all_games} games.", '<div class="pairs" data-chart="assists"></div>', wide=True),
+        *clock_and_assists[:1], turnovers, *clock_and_assists[1:],
     ])]
     body.append(part(3, "Six players to know", "They take most of the shots. For each one: where he shoots from, the play he uses most and "
                      "the one that pays most, what he does best, and where his numbers drop."))
     body.append('<div class="legend keyline"><span><i class="sw teal"></i>made</span><span><i class="sw ring"></i>missed</span></div>\n'
                 '<div id="players"></div>\n<details class="nextsix">\n  <summary>The next six players<small>The rest of the rotation, by minutes played. '
                 'Open to see their cards.</small></summary>\n  <div id="players-next"></div>\n</details>\n')
-    pnr = [figure(f"pnr-{i}", title, PNR_SUB.format(games=all_games), rows(f"pnr-{i}", 160)) for i, title in enumerate(t["pnr_titles"])]
+    pnr_sub = (PNR_SUB_SYNERGY if synergy else PNR_SUB).format(games=all_games)
+    pnr = [figure(f"pnr-{i}", title, pnr_sub, rows(f"pnr-{i}", 160)) for i, title in enumerate(t["pnr_titles"])]
+    drives_sub = (f"Direction of the drives that end with his shot, {all_games} games, players with 10 or more." if synergy
+                  else f"Direction of the drives, {all_games} games, players with 15 drives or more.")
+    on_off_sample = "150 possessions or more on the floor and 100 off it" if synergy else "100 minutes or more"
     body += [part(4, *t["five"]), scrolly(t["five_steps"], pnr + [
-        figure("drives", "Left or right", f"Direction of the drives, {all_games} games, players with 15 drives or more. The darker side is the one he prefers.",
-               rows("drives", 120)),
+        figure("drives", "Left or right", f"{drives_sub} The darker side is the one he prefers.", rows("drives", 120)),
         figure("onoff", "The team with him, minus the team without him",
-               f"Points per 100 possessions, scored minus allowed. Players with 100 minutes or more, {all_games} games.", rows("onoff", 120, cls="rows onoff")),
+               f"Points per 100 possessions, scored minus allowed. Players with {on_off_sample}, {all_games} games.", rows("onoff", 120, cls="rows onoff")),
     ])]
     body += [part(5, *t["six"]), scrolly(t["six_steps"], [
+        figure("schemes", "Where the defense is tested",
+               f"Share of the possessions defended in each situation and points allowed per possession ({league} average in brackets). "
+               "The press, the time-outs and the late clock are also counted in the rows above them.",
+               legend(("white", name), ("violet", f"{league} average")) + rows("schemes", 112)) if synergy else
         figure("coverage", "How they defend the pick-and-roll", f"Share of the screens defended each way, {league}.",
                legend(("white", name), ("violet", f"{league} average"), ("amber", "BC Roma")) + rows("coverage", 80)),
         figure("defense", f"What a possession is worth against {name}",
@@ -544,16 +599,331 @@ NAPOLI = {
               "with a shot or a shooting foul of the handler or the screener.",
 }
 
-PAGES = {"2026-12-09": LIETKABELIS, "2026-12-12": NAPOLI}
+BALKAN = {
+    "source": "synergy",
+    "name": "Balkan", "league": "EuroCup", "teams": 32, "league_games": 9, "games": 9, "competitions": "EuroCup",
+    "league_turnovers": 13.7, "weekday": "Tuesday",
+    "title": "Balkan: last in attack, one scorer",
+    "kicker": "Meet the opponent · Balkan Botevgrad · EuroCup, 15 Dec 2026, away · Synergy data only",
+    "hero": "Two wins in nine games. The lowest-scoring attack of the EuroCup, built around one player, and a defense that stops the ball handler and leaves the shooters.",
+    "tiles": [("81.7", 1, "", "points per 100 possessions, last of 32"), ("25.7", 1, "%", "from three, 31st of 32"),
+              ("0.68", 2, "", "points allowed per pick-and-roll ball handler, 3rd best")],
+    "notice": ["How fresh are these numbers",
+               "Every number comes from Synergy and stops at <strong>9 Dec 2026</strong>: 9 EuroCup games of Balkan (last one on 8 Dec, at Bahcesehir) and 9 of BC Roma.",
+               "Balkan also plays the Bulgarian league: those games are not in this page.",
+               "Synergy has no substitutions, no passer of each basket and no shot-clock times, so this page has no rotation by minute, no passer and scorer pairs and no shot-clock chart."],
+    "one": ("Nine games, two wins", "Last in the group, one place behind BC Roma. Five games under 70 points."),
+    "results_title": "Nine EuroCup games, seven losses",
+    "results_sub": "Bars: points scored, in order of date. Gold line = points allowed.",
+    "faces": None,
+    "one_steps": [
+        step("results", "The EuroCup so far", [
+            "Balkan is <strong>2-7, last of the eight teams</strong> of the group. BC Roma is 3-6, one place above.",
+            "The two wins: at Bosna (78-70) and at home against Ulm (86-78). The last game was the heaviest loss: 68-108 at Bahcesehir."]),
+        step("results", "The first game", [
+            "The third bar is the first leg, on 13 Oct in Rome: <strong>BC Roma won 77-72</strong>.",
+            "Balkan lost the ball 22 times that night, its highest number of the nine games, and played without McCoy."]),
+        step("compare", "Next to BC Roma", [
+            "<strong>The lowest-scoring attack of the EuroCup</strong>: 81.7 points per 100 possessions, 32nd of 32. BC Roma is 18th with 94.5.",
+            "The two defenses are close: 98.3 allowed (24th) and 97.6 (21st). And so are the lost balls: Balkan 31st, BC Roma 32nd.",
+            "The gap is on the defensive glass: Balkan takes 75% of the opponents' misses (4th), BC Roma 67% (31st)."],
+            short="The worst attack of the 32, an average defense, strong on the defensive glass."),
+    ],
+    "two": ("Who is on the floor", "No fixed five: 146 different fives in nine games, none with more than 25 possessions together."),
+    "lineup_sub": "Synergy has no starters: these are the five players who shared the floor for most possessions in attack (25), "
+                  "from point guard to center by Synergy role. 9 games.",
+    "two_steps": [
+        step("lineup", "The most used five", [
+            "<strong>Toshkov, Stoimenov, McCoy, Bonilla, Chomche</strong>: 25 possessions together in attack, in nine games.",
+            "It is little: Balkan has used 146 different fives, and the roster has changed. Edge played only the first three games; Bonilla arrived in the fourth."]),
+        step("units", "Five fives", [
+            "Only one of the five most used fives <strong>outscores its opponents</strong>: Toshkov, Stoimenov, McCoy, Okwera, Dimitrov (+9 per 100 possessions, on 20 possessions).",
+            "Two of the five include Edge, who has not played since 13 Oct. Samples of 19 to 25 possessions: a first look, not a ranking."]),
+        step("minutes", "The minutes", [
+            "<strong>Toshkov and McCoy play 29 minutes</strong>, Bonilla 27. In the last three games Toshkov was at 30, 34 and 35.",
+            "Chomche played 27 and 25 minutes in the last two games, after 15 on average in the first seven. Mathon, the other center, did not play in either."]),
+        step("minutes", "Who went out", [
+            "<strong>Okwera</strong> played 37 minutes in the first game and 7, 10 and 8 in the last three.",
+            "Edge (31 minutes, 12.3 points in three games) is not in the recent box scores. Check who is available."],
+            hl="Okwera,Edge,Mathon", short="Toshkov, McCoy and Bonilla carry the minutes; the rest changes."),
+    ],
+    "three": ("Where the points come from", "Not from outside. Balkan is last or next to last in every number that involves a jump shot."),
+    "three_steps": [
+        step("teamshots", "Every shot of the season", ["Each dot is a Balkan shot, filled if it went in. Nine games on one floor.", "Now watch the arc."], zoom="all"),
+        step("teamshots", "One in four from three", [
+            "<strong>25.7% from three</strong>: 52 of 202, 31st of 32. Above the break 24.8% (31st), in the corners 28.1% (29th).",
+            "Balkan knows it: only 36% of its shots are threes, the 26th share. On the catch it makes 25.5%, the lowest value of the 32."],
+            zoom="three", note="Threes: 36% of the shots, 25.7% made, 31st of 32"),
+        step("teamshots", "Zoom in: the rim", [
+            "Four shots in ten are at the rim, made at <strong>59%</strong>: 24th.",
+            "The short shots just outside it go in more than elsewhere in the EuroCup (18 of 36, 4th), but they are few."],
+            zoom="rim", note="At the rim: 59%, 24th of 32"),
+        step("zones", "The whole menu", ["Five zones, one line each: how often Balkan shoots from there, and how well.",
+                                         "The two three-point zones are 29th and 31st."]),
+        step("offense", "The most frequent play is the worst", [
+            "<strong>Spot-ups end 26% of the possessions</strong> and are worth 0.68 points: last of 32.",
+            "The pick-and-roll ball handler is next: 19% of the possessions, 0.75 points, 29th."], hl="Spot-up,P&R ball handler"),
+        step("offense", "What is left", [
+            "The fast break is the most paying of the frequent plays, <strong>1.08 points</strong>, and still 27th. Cuts: 1.16, 28th.",
+            "Only the plays off screens are in the top ten (6th), on 1% of the possessions. The roll man is 17th."],
+            hl="Transition,Cut,Off screen,P&R roll man"),
+        step("turnovers", "The lost balls", [
+            "<strong>Fifteen turnovers or more in 5 games of 9</strong>; 22 in Rome, 21 in the last game.",
+            "McCoy loses 3.4 a game, Stoimenov and Bonilla 2.3. Per 100 possessions Balkan is 31st; only BC Roma loses more."],
+            short="No outside shot, a pick-and-roll that does not pay, many lost balls."),
+    ],
+    "players": [
+        player("McCoy", "The scorer", "Twenty points a game, twice the second scorer. He missed the first leg.",
+               ["20.4 points in 29 minutes", "58% on two-point shots (52 of 89); 28 of 52 away from the rim", "1.30 points per fast-break play (20 plays) and 1.38 per handoff (13)"],
+               ["26% from three (7 of 27)", "3.4 turnovers a game", "0.67 points per play as pick-and-roll handler, on 48 plays"],
+               "Drives right twice as often as left: 20 against 11. After a ball screen 18 of his 63 shots are his own drives to the rim (9 made)."),
+        player("Toshkov", "The point guard", "The one player Balkan cannot take off the floor: 35 minutes in the last game.",
+               ["With him the team loses by 8 points per 100 possessions; without him by 38", "40% from three (12 of 30), the only regular above 36%",
+                "1.19 points per play as pick-and-roll handler (31 plays)"],
+               ["0.64 points per isolation (11 plays)", "3 of 9 on two-point shots away from the rim"],
+               "After a ball screen he passes: 36 of the 67 shots that follow are kick-outs to a teammate, made 12 times. "
+               "As a defender he faces the most plays of the team: 94."),
+        player("Stoimenov", "The second option", "The second most used player, on low percentages.",
+               ["10.0 points in 21 minutes", "1.19 points per fast-break play (21 plays)", "22 points at Bosna, in one of the two wins"],
+               ["0.74 points per play on 122 plays", "24% from three (8 of 34) and 45% on twos (26 of 58)", "61% on free throws (14 of 23)"],
+               "As pick-and-roll handler: 0.55 points per play; 2 of 11 on floaters and mid-range shots after the screen."),
+        player("Bonilla", "The wing who rebounds", "Six games since he arrived: 27 minutes, six rebounds, no three.",
+               ["6.3 rebounds and 2.8 assists a game", "The team is 22 points per 100 possessions better with him on the floor", "36 of his 42 shots are twos"],
+               ["0 of 6 from three", "0.71 points per fast-break play, on 21 plays", "2.3 turnovers a game"],
+               "Three shots in four are at the rim (32 of 42), made 17 times."),
+        player("Chomche", "The center", "Everything at the rim: put-backs, cuts and rolls. More minutes in the last two games.",
+               ["76% from the field (26 of 34), all twos", "1.29 points per put-back (17 plays) and 1.40 as roll man (10)", "22 offensive rebounds and 11 blocks in 153 minutes"],
+               ["42% on free throws (8 of 19)", "The team is 10 points per 100 possessions worse with him on the floor"],
+               "27 and 25 minutes in the last two games, with Mathon out; 15 a game before."),
+        player("Ivanov", "The shooter off the bench", "Fifteen minutes, two shots in three from behind the arc.",
+               ["35% from three (6 of 17), second of the team after Toshkov", "9 of 10 on free throws", "1.15 points per spot-up (13 plays)"],
+               ["4.6 points a game", "3 of 9 on two-point shots", "0.5 rebounds a game"],
+               "30 and 28 minutes in the second and third game, 15 or fewer in every game since."),
+    ],
+    "next_roles": {"Okwera": "Forward, few minutes lately", "Ducas": "Wing off the bench", "Mathon": "Center, out of the last two games",
+                   "Edge": "Guard, first three games only", "Dimitrov": "Forward off the bench", "Grozev": "Wing, end of the bench"},
+    "five": ("Habits and hidden value", "Three things a box score does not show."),
+    "pnr_titles": ["Toshkov: the pass first", "McCoy: to the rim", "Stoimenov: the shot that does not fall"],
+    "five_steps": [
+        step("pnr-0", "After the screen: Toshkov", [
+            "<strong>He passes more than he shoots.</strong> Of the 67 shots that follow his ball screens, 36 are kick-outs to a teammate: 12 made, 29 points.",
+            "When he keeps it, he goes to the rim (7 of 10) or shoots the three (5 of 8). Three mid-range shots in nine games."]),
+        step("pnr-1", "After the screen: McCoy", [
+            "<strong>The drive to the rim is his first ending</strong>: 18 shots, 9 made.",
+            "His kick-outs pay more than Toshkov's: 25 points on 22 shots. The three off the dribble does not: 1 of 6."]),
+        step("pnr-2", "After the screen: Stoimenov", [
+            "<strong>Two of 11 on floaters and mid-range shots</strong>, his most frequent ending when he keeps the ball.",
+            "The screeners get little from any of the three: 22 shots in total for the roll man and the pick and pop."]),
+        step("drives", "Which way they go", [
+            "<strong>McCoy goes right</strong>: 20 of his 31 drives that end with a shot.",
+            "Stoimenov (8 left, 10 right) and Toshkov (5 and 5) have no favourite side."]),
+        step("onoff", "Who changes the team", [
+            "Balkan is outscored with every player on the floor. With <strong>Toshkov</strong> the gap is 8 points per 100 possessions; in the 220 possessions without him, 38.",
+            "Bonilla is next. Okwera, Edge and Ducas are at the bottom. Nine games: a question for the film, not a ranking."]),
+    ],
+    "six": ("A defense that stops the ball, not the pass", "Third against the ball handler. Thirtieth against the roll man, thirty-first against the spot-up."),
+    "six_steps": [
+        step("schemes", "Where it is tested", [
+            "No zone in nine games. <strong>Opponents run on 16% of the possessions</strong> against Balkan, the second highest share of the 32, for 1.27 points.",
+            "After a time-out it allows 1.08 points; the EuroCup average is 0.90."]),
+        step("defense", "What is closed", [
+            "<strong>The pick-and-roll ball handler</strong>: 0.68 points each time, 3rd best, with a turnover on 23% of those plays.",
+            "Put-backs are worth 0.88 (2nd), cuts 1.13 (4th). Balkan takes three defensive rebounds in four (4th)."],
+            hl="P&R ball handler,Put-back,Cut,Off screen"),
+        step("defense", "What is open", [
+            "<strong>The pass out of the pick-and-roll</strong>: the roll man scores 1.26 (30th), the spot-up 1.09 (31st).",
+            "From the corners opponents make 47% of their threes (30th). Fast breaks: 26th. Post-ups and handoffs: 28th."],
+            hl="P&R roll man,Spot-up,Transition,Post-up,Handoff", short="It takes the ball handler away; the pass behind him finds open shots."),
+    ],
+    "expect": [
+        ("The ball", "Balkan loses it on 18.6 of 100 possessions (31st), BC Roma on 19.8 (32nd). Both take it away: BC Roma is 1st in steals (9.1 a game), Balkan 2nd (8.8)."),
+        ("The catch and the shot", "Balkan allows 1.09 points per spot-up (31st) and 47% from the corners. The spot-up is BC Roma's most frequent play (27% of the possessions), worth 0.86 (24th)."),
+        ("The roll man", "Balkan allows 0.68 points to the ball handler (3rd) and 1.26 to the roll man (30th). BC Roma's roll man scores 1.10 (14th), its ball handler 0.90 (10th)."),
+        ("The fast break", "Opponents run on 16% of the possessions against Balkan, for 1.27 points (26th). BC Roma runs on 15% of its own, for 1.16 (16th)."),
+        ("The second shot", "Balkan takes 75% of the defensive rebounds (4th); BC Roma is 28th in offensive rebounds. At the other end BC Roma allows 1.44 points per put-back, the most of the 32."),
+        ("The free throws", "BC Roma shoots 37.5 free throws per 100 shots (6th) and makes 82% (2nd). Balkan shoots 24.9 (31st) and makes 73%."),
+    ],
+    "watch": ["Turnovers and steals of both teams.", "BC Roma's spot-up threes, and how many from the corners.",
+              "Points of BC Roma's roll man.", "BC Roma's fast-break points.",
+              "Balkan's offensive rebounds and put-backs, Chomche first.", "McCoy's shots: drives to the right, and his turnovers."],
+    "footer": "Tendencies, not predictions. Every number comes from the Synergy pull of 14 Dec 2026: 9 EuroCup games of Balkan (to 8 Dec) and 9 of BC Roma "
+              "(to 9 Dec). The Bulgarian league games of Balkan are not in the numbers. Ranks are among the 32 EuroCup teams, 1 = best. Minutes come from the "
+              "Synergy box scores, roles are Synergy's offensive roles. Pick-and-roll endings and drive directions count only possessions that end with a shot; "
+              "on/off values and fives come from the lineup possessions of 9 games: small samples.",
+}
+
+UDINE = {
+    "source": "synergy",
+    "name": "Udine", "league": "Serie A", "teams": 16, "league_games": 11, "games": 11, "competitions": "Serie A",
+    "league_turnovers": 13.0, "weekday": "Saturday",
+    "title": "Udine: a top-five defense, the last shooting",
+    "kicker": "Meet the opponent · APU Udine · Serie A, 19 Dec 2026, away · Synergy data only",
+    "hero": "Five wins in eleven games. A defense that closes the rim and the guarded three, an attack that takes many threes and makes the fewest, "
+            "and a point guard who has been out for a month.",
+    "tiles": [("94.2", 1, "", "points allowed per 100 possessions, 5th of 16"), ("30.0", 1, "%", "from three, last of 16"),
+              ("74.6", 1, "%", "of the defensive rebounds, 3rd")],
+    "notice": ["How fresh are these numbers",
+               ("Every number comes from Synergy and stops at <strong>13 Dec 2026</strong>: 11 Serie A games of Udine (last one on 13 Dec, at Virtus Bologna) "
+                "and 11 of BC Roma (last one on 12 Dec, Napoli)."),
+               "It is the first game of the season between the two teams. Udine's loss in Rome on 25 Oct was against Maxima Roma.",
+               "Synergy has no substitutions, no passer of each basket and no shot-clock times, so this page has no rotation by minute, no passer and scorer pairs and no shot-clock chart."],
+    "one": ("Eleven games, five wins", "Tenth in Serie A, three places above BC Roma. Three wins at home, two away by one basket."),
+    "results_title": "Eleven Serie A games, five wins",
+    "results_sub": "Bars: points scored, in order of date. Gold line = points allowed.",
+    "faces": None,
+    "one_steps": [
+        step("results", "Serie A so far", [
+            "Udine is <strong>5-6, tenth</strong>. BC Roma is 3-8, thirteenth.",
+            "Three wins at home (Scafati, Tortona, Trieste) and two away by a single basket: 85-84 at Cantù, 84-81 at Varese."]),
+        step("results", "The last five", [
+            "<strong>Two wins in the last five</strong>: Varese and Trieste. Losses to Milano, at Verona and, last Sunday, 78-90 at Virtus Bologna.",
+            "Udine has not scored 90 points in any of the eleven games; it allowed 90 or more three times."]),
+        step("compare", "Next to BC Roma", [
+            "<strong>Opposite teams.</strong> Udine scores 89.7 points per 100 possessions (15th of 16) and allows 94.2 (5th). BC Roma scores 105.3 (2nd) and allows 106.1 (16th).",
+            "Udine has the lowest effective field-goal percentage of the league, BC Roma the highest.",
+            "Udine takes 75% of the defensive rebounds (3rd), BC Roma 70% (8th)."],
+            short="The 15th attack and the 5th defense against the 2nd attack and the 16th defense."),
+    ],
+    "two": ("Who is on the floor", "The most used five has not played together since 8 Nov: Sisko, the point guard, is out."),
+    "lineup_sub": "Synergy has no starters: these are the five players who shared the floor for most possessions in attack (79), "
+                  "from point guard to center by Synergy role. 11 games. Sisko has not played since 8 Nov.",
+    "two_steps": [
+        step("lineup", "The most used five", [
+            "<strong>Sisko, Mobio, Battle, Valentine, McGlynn</strong>: 79 possessions together in attack, all before 8 Nov.",
+            "Sisko played 9 minutes that day and none since. Calzavara has taken his place: 32 and 25 minutes in the last two games."]),
+        step("units", "Five fives", [
+            "Only the first of the five most used fives <strong>outscores its opponents</strong> (+6 per 100 possessions), and it is the one with Sisko.",
+            "The two without him, Calzavara with Mobio, Battle, Valentine and Spencer or McGlynn, are at -23 and -17, on about 40 possessions each."]),
+        step("minutes", "The minutes", [
+            "<strong>Valentine 29 minutes, Battle 28</strong>, Calzavara 24. Then Mobio and Spencer at 22.",
+            "Bucarelli played 22 minutes in each of the last three games, after 13 on average before."]),
+        step("minutes", "Who is out, who is new", [
+            "<strong>Sisko</strong> (5.7 assists) has missed four games, <strong>Bendzius</strong> (11 of 34 from three) the last three.",
+            "Minchev played his first two games on 6 and 13 Dec: 22 and 20 minutes. Check who is available."],
+            hl="Sisko,Bendzius,Minchev", short="Battle and Valentine carry the minutes; the point guard has changed."),
+    ],
+    "three": ("Where the points come from", "From behind the arc, in theory: 45% of the shots are threes, and three in ten go in."),
+    "three_steps": [
+        step("teamshots", "Every shot of the season", ["Each dot is a Udine shot, filled if it went in. Eleven games on one floor.", "Now watch the arc."], zoom="all"),
+        step("teamshots", "Many threes, few made", [
+            "<strong>30.0% from three</strong>: 101 of 337, last of 16. Only four teams take a larger share of their shots from there (45%).",
+            "On the catch Udine makes 30.1%, also the lowest value of the league."],
+            zoom="three", note="Threes: 45% of the shots, 30.0% made, last of 16"),
+        step("teamshots", "Zoom in: the rim", [
+            "A third of the shots are at the rim, made at <strong>60%</strong>: 13th.",
+            "Udine goes to the line less than anyone: 26 free throws per 100 shots."],
+            zoom="rim", note="At the rim: 60%, 13th of 16"),
+        step("zones", "The whole menu", ["Five zones, one line each: how often Udine shoots from there, and how well.",
+                                         "The two three-point zones are 15th and 16th; the short and mid-range shots are in the top six."]),
+        step("offense", "Shooters and a ball handler", [
+            "<strong>Spot-ups end 26% of the possessions</strong> (2nd highest share) and are worth 1.00 point: 8th.",
+            "The pick-and-roll ball handler is next: 20% of the possessions, 0.74 points, 14th."], hl="Spot-up,P&R ball handler"),
+        step("offense", "What works, what does not", [
+            "<strong>Isolations are worth 1.08 points, 2nd in the league</strong>, on 5% of the possessions.",
+            "No team runs less: 11% of the possessions in transition, and 16th in points there. Post-ups are 15th."],
+            hl="Isolation,Transition,Post-up"),
+        step("turnovers", "The lost balls", [
+            "<strong>16 turnovers per 100 possessions</strong>, the 4th most in the league. BC Roma loses 13.8 (5th fewest).",
+            "Three of the last four games are above the league average: 19, 18 and 23, the last at Virtus Bologna."],
+            short="Many threes at the lowest percentage, few free throws, no fast break."),
+    ],
+    "players": [
+        player("Battle", "The scorer", "Nineteen points a game, and the team's balance turns with him.",
+               ["18.8 points in 28 minutes; 27 at Virtus Bologna", "1.14 points per spot-up (65 plays), 1.12 off screens (33) and in transition (32)",
+                "40 of 46 on free throws", "With him Udine is +2 per 100 possessions; without him -19"],
+               ["32% from three (27 of 85)", "0.71 points per play as pick-and-roll handler (28 plays)", "2.5 turnovers a game"],
+               "As a defender he faces the most plays of the team, 116, for 0.74 points each."),
+        player("Valentine", "The shooter who rebounds", "Three shots in four from behind the arc, 29 minutes a game.",
+               ["5.4 rebounds a game from the guard spot", "1.11 points per spot-up (38 plays)", "Opponents score 0.55 points per spot-up against him (47 plays)"],
+               ["31% from three (27 of 88)", "0.69 points per play as pick-and-roll handler (39 plays)",
+                "With him on the floor Udine is -10 per 100 possessions; in the 265 without him, +12"],
+               "After a ball screen he shoots the three off the dribble: 20 of his 44 endings, 6 made."),
+        player("Calzavara", "The point guard now", "Starter in the last two games, with Sisko out. He lives at the line.",
+               ["4.3 assists a game", "52 free throws, the most of the team (39 made)", "1.41 points per isolation (17 plays)"],
+               ["29% from three (10 of 34); 0 of 6 off the dribble after a screen", "Opponents score 1.16 points per pick-and-roll against him (43 plays)",
+                "2.1 turnovers a game"],
+               "Drives right: 12 of his 15 drives that end with a shot. After a screen his kick-outs are worth 77 points on 58 shots."),
+        player("Spencer", "The center at the rim", "Rebounds, blocks and put-backs. No shot outside the paint.",
+               ["6.5 rebounds in 22 minutes; 31 offensive rebounds", "70% from the field (28 of 40)", "12 blocks; 1.29 points per put-back (17 plays)"],
+               ["4 of 12 on free throws", "5.5 points a game"],
+               "Put-backs, rolls and cuts are 80% of his plays."),
+        player("McGlynn", "The other center", "He starts; Spencer plays more.",
+               ["1.40 points per cut (15 plays) and 1.04 as roll man (23)", "5.4 rebounds in 18 minutes", "12 of 14 on free throws"],
+               ["0.50 points per post-up (16 plays)", "48% on two-point shots (29 of 60)"],
+               "The most frequent screener of Calzavara and Sisko."),
+        player("Bucarelli", "The second ball handler", "Twenty-two minutes in each of the last three games.",
+               ["3.0 assists in 16 minutes", "33% from three (11 of 33), the best of the regular shooters"],
+               ["0.63 points per play as pick-and-roll handler (35 plays)", "35% on two-point shots (11 of 31)",
+                "Opponents score 1.13 points per play against him (77 plays)"],
+               "8 turnovers at Virtus Bologna, in the last game."),
+    ],
+    "next_roles": {"Mobio": "Forward, starter", "Sisko": "Point guard, out since 8 Nov", "Bendzius": "Shooting forward, out of the last three games",
+                   "Cavallero": "Forward off the bench", "Minchev": "Forward, two games so far"},
+    "five": ("Habits and hidden value", "Three things a box score does not show."),
+    "pnr_titles": ["Calzavara: the kick-out", "Sisko: the roll man (out since 8 Nov)", "Bucarelli: to the rim, with little", "Valentine: the three off the dribble"],
+    "five_steps": [
+        step("pnr-0", "After the screen: Calzavara", [
+            "<strong>Half of the shots are kick-outs</strong>: 58 of 115, worth 77 points, 30 made.",
+            "When he keeps it he drives (13 of 28 at the rim). His three off the dribble: 0 of 6."]),
+        step("pnr-1", "After the screen: Sisko", [
+            "<strong>He finds the roll man more than the others</strong>: 19 of 73 shots, 11 made.",
+            "He has not played since 8 Nov; if he is back, this is his habit."]),
+        step("pnr-2", "After the screen: Bucarelli", [
+            "<strong>Twelve drives, four made</strong>, and 1 of 7 on floaters and mid-range shots.",
+            "His kick-outs: 23 points on 22 shots."]),
+        step("pnr-3", "After the screen: Valentine", [
+            "<strong>Twenty threes off the dribble in 44 endings</strong>, 6 made.",
+            "One pass to the roll man in eleven games."]),
+        step("drives", "Which way they go", [
+            "<strong>Calzavara goes right</strong>: 12 of 15. Battle goes left twice as often as right (15 and 7), Valentine too (11 and 4).",
+            "Only drives that end with a shot are counted."]),
+        step("onoff", "Who changes the team", [
+            "<strong>Battle and Valentine are at the two ends.</strong> With Battle Udine is +2 per 100 possessions and -19 without him.",
+            "With Valentine it is -10, and +12 in the 265 possessions without him. Eleven games: a question for the film, not a ranking."]),
+    ],
+    "six": ("A defense that closes the first option", "Second against the ball handler, second against the spot-up, first against cuts."),
+    "six_steps": [
+        step("schemes", "Where it is tested", [
+            "No zone in eleven games. In the half court Udine allows <strong>0.89 points per possession</strong>; the league average is 0.95.",
+            "In transition it allows 1.21, above the average, and opponents run on 15% of the possessions (5th highest share)."]),
+        step("defense", "What is closed", [
+            "<strong>The pick-and-roll ball handler</strong> (0.78 points, 2nd) and <strong>the spot-up</strong> (0.88, 2nd). Cuts: 1st.",
+            "At the rim opponents make 57% (3rd lowest). The catch-and-shoot threes tagged as guarded go in at 25%, the lowest value of the league."],
+            hl="P&R ball handler,Spot-up,Cut"),
+        step("defense", "What is open", [
+            "<strong>The fast break</strong> (1.21, 12th), the roll man (1.18, 12th), post-ups (14th) and put-backs (11th).",
+            "When the shooter is left open the three goes in at 46% (37 of 80), the highest value allowed in the league. Post-ups draw 0.8 free throws per shot."],
+            hl="Transition,P&R roll man,Post-up,Put-back", short="It closes the first option; it pays on the run, on the roll and on the open three."),
+    ],
+    "expect": [
+        ("The best attack against a top-five defense", "BC Roma scores 105.3 points per 100 possessions (2nd), with the highest effective field-goal percentage of the league. Udine allows 94.2 (5th) and the 3rd lowest."),
+        ("The ball handler", "BC Roma's pick-and-roll ball handler is worth 1.01 points (2nd); Udine allows him 0.78 (2nd)."),
+        ("The fast break", "BC Roma runs on 16% of its possessions (4th highest share) for 1.10 points. Udine's defense is 12th there, and Udine itself runs less than anyone."),
+        ("The roll man", "BC Roma's roll man ends 9% of the possessions (3rd highest share) for 1.08 points (7th). Udine is 12th against him."),
+        ("Udine's threes", "Udine makes 30.0% (16th) on 45% of its shots. BC Roma allows 37.9% (14th), and 1.12 points per spot-up (15th)."),
+        ("The second shot", "Udine takes 31% of its own misses (6th). BC Roma allows 1.38 points per put-back, the most in the league."),
+    ],
+    "watch": ["BC Roma's fast-break possessions and points.", "Points of BC Roma's ball handler and of its roll man.",
+              "BC Roma's threes: guarded or open on the catch.", "Udine's three-point attempts and percentage.",
+              "Udine's offensive rebounds and put-backs, Spencer first.", "Who runs Udine's attack: Calzavara, Bucarelli, or Sisko back."],
+    "footer": "Tendencies, not predictions. Every number comes from the Synergy pull of 14 Dec 2026: 11 Serie A games of Udine (to 13 Dec) and 11 of BC Roma "
+              "(to 12 Dec). Ranks are among the 16 Serie A teams, 1 = best. Minutes come from the Synergy box scores, roles are Synergy's offensive roles. "
+              "Pick-and-roll endings and drive directions count only possessions that end with a shot; on/off values and fives come from the lineup "
+              "possessions of 11 games: small samples.",
+}
+
+PAGES = {"2026-12-09": LIETKABELIS, "2026-12-12": NAPOLI, "2026-12-15": BALKAN, "2026-12-19": UDINE}
 
 
-def main() -> None:
-    """Write the story page of every game in ``PAGES``, with an empty data block."""
+def main(days: list[str]) -> None:
+    """Write the story page of the games of ``days`` (every game of ``PAGES`` when empty), with an empty data block."""
     for day, texts in PAGES.items():
+        if days and day not in days:
+            continue
         target = ROOT / "weekly" / "games" / day / "story.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page(texts), encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

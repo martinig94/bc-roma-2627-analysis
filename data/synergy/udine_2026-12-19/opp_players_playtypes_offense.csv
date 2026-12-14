@@ -1,0 +1,103 @@
+player,play_type,poss,pts,ppp,full
+Battle,Spot Up,65,74,1.138,Raeqaun Battle
+Battle,Off Screen,33,37,1.121,Raeqaun Battle
+Battle,Transition,32,36,1.125,Raeqaun Battle
+Battle,P&R Ball Handler,28,20,0.714,Raeqaun Battle
+Battle,Handoffs,12,8,0.667,Raeqaun Battle
+Battle,P&R Roll Man,9,3,0.333,Raeqaun Battle
+Battle,Cut,7,10,1.429,Raeqaun Battle
+Battle,Isolation,7,5,0.714,Raeqaun Battle
+Battle,Offensive Rebounds (Put Backs),6,6,1,Raeqaun Battle
+Battle,Miscellaneous Plays,4,5,1.25,Raeqaun Battle
+Bendzius,Spot Up,40,38,0.95,Eimantas Bendzius
+Bendzius,P&R Roll Man,8,5,0.625,Eimantas Bendzius
+Bendzius,Post-Up,5,2,0.4,Eimantas Bendzius
+Bendzius,Miscellaneous Plays,5,4,0.8,Eimantas Bendzius
+Bendzius,Transition,3,4,1.333,Eimantas Bendzius
+Bendzius,Offensive Rebounds (Put Backs),3,4,1.333,Eimantas Bendzius
+Bendzius,Cut,1,0,0,Eimantas Bendzius
+Bendzius,Handoffs,1,0,0,Eimantas Bendzius
+Bendzius,Off Screen,1,3,3,Eimantas Bendzius
+Bucarelli,P&R Ball Handler,35,22,0.629,Lorenzo Bucarelli
+Bucarelli,Spot Up,22,20,0.909,Lorenzo Bucarelli
+Bucarelli,Isolation,9,11,1.222,Lorenzo Bucarelli
+Bucarelli,Transition,5,3,0.6,Lorenzo Bucarelli
+Bucarelli,Miscellaneous Plays,5,0,0,Lorenzo Bucarelli
+Bucarelli,Cut,3,4,1.333,Lorenzo Bucarelli
+Bucarelli,Post-Up,3,3,1,Lorenzo Bucarelli
+Bucarelli,Handoffs,2,2,1,Lorenzo Bucarelli
+Bucarelli,Offensive Rebounds (Put Backs),1,1,1,Lorenzo Bucarelli
+Bucarelli,Off Screen,1,0,0,Lorenzo Bucarelli
+Calzavara,P&R Ball Handler,66,56,0.848,Andrea Calzavara
+Calzavara,Spot Up,18,20,1.111,Andrea Calzavara
+Calzavara,Isolation,17,24,1.412,Andrea Calzavara
+Calzavara,Transition,8,10,1.25,Andrea Calzavara
+Calzavara,Miscellaneous Plays,8,0,0,Andrea Calzavara
+Calzavara,Off Screen,5,3,0.6,Andrea Calzavara
+Calzavara,Offensive Rebounds (Put Backs),4,4,1,Andrea Calzavara
+Calzavara,Post-Up,3,2,0.667,Andrea Calzavara
+Calzavara,Cut,2,2,1,Andrea Calzavara
+Calzavara,P&R Roll Man,1,0,0,Andrea Calzavara
+Calzavara,Handoffs,1,0,0,Andrea Calzavara
+Cavallero,Spot Up,15,17,1.133,Matteo Cavallero
+Cavallero,Transition,5,7,1.4,Matteo Cavallero
+Cavallero,Off Screen,4,4,1,Matteo Cavallero
+Cavallero,P&R Roll Man,3,5,1.667,Matteo Cavallero
+Cavallero,Cut,3,2,0.667,Matteo Cavallero
+Cavallero,Miscellaneous Plays,3,1,0.333,Matteo Cavallero
+Cavallero,Offensive Rebounds (Put Backs),2,0,0,Matteo Cavallero
+Cavallero,P&R Ball Handler,1,0,0,Matteo Cavallero
+Cavallero,Post-Up,1,0,0,Matteo Cavallero
+Grassi,Miscellaneous Plays,1,0,0,Mattia Grassi
+McGlynn,P&R Roll Man,23,24,1.043,Nicholas McGlynn
+McGlynn,Post-Up,16,8,0.5,Nicholas McGlynn
+McGlynn,Cut,15,21,1.4,Nicholas McGlynn
+McGlynn,Offensive Rebounds (Put Backs),11,12,1.091,Nicholas McGlynn
+McGlynn,Miscellaneous Plays,10,2,0.2,Nicholas McGlynn
+McGlynn,Spot Up,4,2,0.5,Nicholas McGlynn
+McGlynn,Transition,4,4,1,Nicholas McGlynn
+Minchev,Spot Up,3,4,1.333,Yordan Minchev
+Minchev,Transition,2,4,2,Yordan Minchev
+Minchev,P&R Roll Man,2,4,2,Yordan Minchev
+Minchev,Cut,2,2,1,Yordan Minchev
+Minchev,Miscellaneous Plays,2,0,0,Yordan Minchev
+Minchev,Offensive Rebounds (Put Backs),1,0,0,Yordan Minchev
+Minchev,Post-Up,1,2,2,Yordan Minchev
+Mobio,Spot Up,36,32,0.889,Joseph Mobio
+Mobio,Transition,11,10,0.909,Joseph Mobio
+Mobio,Cut,8,8,1,Joseph Mobio
+Mobio,Miscellaneous Plays,7,0,0,Joseph Mobio
+Mobio,Offensive Rebounds (Put Backs),5,4,0.8,Joseph Mobio
+Mobio,Post-Up,4,2,0.5,Joseph Mobio
+Mobio,P&R Roll Man,3,2,0.667,Joseph Mobio
+Mobio,Isolation,2,2,1,Joseph Mobio
+Mobio,Off Screen,1,0,0,Joseph Mobio
+Sisko,P&R Ball Handler,25,21,0.84,Zan Mark Sisko
+Sisko,Spot Up,11,5,0.455,Zan Mark Sisko
+Sisko,Transition,9,15,1.667,Zan Mark Sisko
+Sisko,Isolation,6,4,0.667,Zan Mark Sisko
+Sisko,Miscellaneous Plays,5,4,0.8,Zan Mark Sisko
+Sisko,Handoffs,4,6,1.5,Zan Mark Sisko
+Sisko,Cut,3,6,2,Zan Mark Sisko
+Sisko,Offensive Rebounds (Put Backs),2,2,1,Zan Mark Sisko
+Sisko,Post-Up,1,0,0,Zan Mark Sisko
+Spencer,P&R Roll Man,17,19,1.118,Skylar Spencer
+Spencer,Offensive Rebounds (Put Backs),17,22,1.294,Skylar Spencer
+Spencer,Cut,13,15,1.154,Skylar Spencer
+Spencer,Miscellaneous Plays,11,4,0.364,Skylar Spencer
+Spencer,Post-Up,1,0,0,Skylar Spencer
+Stjepanovic,Transition,3,0,0,Igor Stjepanovic
+Stjepanovic,Spot Up,2,0,0,Igor Stjepanovic
+Stjepanovic,P&R Ball Handler,2,0,0,Igor Stjepanovic
+Stjepanovic,Isolation,1,2,2,Igor Stjepanovic
+Stjepanovic,Off Screen,1,0,0,Igor Stjepanovic
+Valentine,P&R Ball Handler,39,27,0.692,Denzel Valentine
+Valentine,Spot Up,38,42,1.105,Denzel Valentine
+Valentine,Transition,22,14,0.636,Denzel Valentine
+Valentine,Off Screen,19,10,0.526,Denzel Valentine
+Valentine,Handoffs,9,6,0.667,Denzel Valentine
+Valentine,Isolation,7,5,0.714,Denzel Valentine
+Valentine,Miscellaneous Plays,7,6,0.857,Denzel Valentine
+Valentine,Offensive Rebounds (Put Backs),4,6,1.5,Denzel Valentine
+Valentine,P&R Roll Man,3,2,0.667,Denzel Valentine
+Valentine,Cut,2,4,2,Denzel Valentine

@@ -1,0 +1,22 @@
+{
+ "last3_opp": [
+  "6a8e9a3e9b1d8fa01bc46d09",
+  "6a8e97e8c95a7358fb720da1",
+  "6a8e97e7c95a7358fb720d90"
+ ],
+ "last3_ref": [
+  "6a8e9a3f9b1d8fa01bc46d10",
+  "6a8e97e8c95a7358fb720da2",
+  "6a8e97e8c95a7358fb720d9d"
+ ],
+ "pulled": "2026-12-14T14:32:24.562Z",
+ "last_game": "2026-12-08T16:00:00Z",
+ "opp_fga": 558,
+ "teams": 32,
+ "config": {
+  "S": "69bba845d0611197290c7acc",
+  "C": "54457dce300969b132fcfb3f:COMP:560100ac8dc7a24394b95656",
+  "OPP": "54457df4300969b132fd0f6d",
+  "REF": "54457df1300969b132fd0e16"
+ }
+}

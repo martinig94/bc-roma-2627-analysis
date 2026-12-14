@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Udine",
+    "abbr": "APU",
+    "games": 11,
+    "games_all": 11
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 11,
+    "games_all": 20
+  },
+  "league": "LBA",
+  "competition": "Italian Serie A",
+  "league_games_each": 11,
+  "season": "2026-27",
+  "date": "14 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

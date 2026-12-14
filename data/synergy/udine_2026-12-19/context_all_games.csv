@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Udine,offense,PPP,0.897,11
+Udine,offense,Possessions/game,89.5,11
+Udine,offense,eFG%,49.5,11
+Udine,offense,TO%,16,11
+Udine,offense,%FT,10,11
+Udine,offense,Score%,40.4,11
+Udine,offense,FG%,42.6,11
+Udine,defense,PPP,0.942,11
+Udine,defense,Possessions/game,86.8,11
+Udine,defense,eFG%,51,11
+Udine,defense,TO%,14.3,11
+Udine,defense,%FT,13.7,11
+Udine,defense,Score%,44.2,11
+Udine,defense,FG%,44.1,11
+BC Roma,offense,PPP,1.006,20
+BC Roma,offense,Possessions/game,90.7,20
+BC Roma,offense,eFG%,55.9,20
+BC Roma,offense,TO%,16.4,20
+BC Roma,offense,%FT,12.3,20
+BC Roma,offense,Score%,45,20
+BC Roma,offense,FG%,47.9,20
+BC Roma,defense,PPP,1.023,20
+BC Roma,defense,Possessions/game,92.5,20
+BC Roma,defense,eFG%,55,20
+BC Roma,defense,TO%,13.6,20
+BC Roma,defense,%FT,14.1,20
+BC Roma,defense,Score%,46.1,20
+BC Roma,defense,FG%,47,20

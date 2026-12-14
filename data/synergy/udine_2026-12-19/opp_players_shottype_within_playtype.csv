@@ -1,0 +1,110 @@
+player,play_type,shot_type,fga,fgm
+Battle,Off Screen,To basket,8,6
+Battle,Off Screen,"Guarded, 3PT",6,2
+Battle,Off Screen,"Dribble jumper, short (<17 ft)",5,2
+Battle,Off Screen,"Open, 3PT",3,1
+Battle,Off Screen,"Dribble jumper, 3PT",2,1
+Battle,Off Screen,"Dribble jumper, mid-range",1,0
+Battle,Other,"Dribble jumper, 3PT",4,0
+Battle,Other,To basket,2,1
+Battle,Other,"Dribble jumper, mid-range",2,0
+Battle,Other,"Guarded, 3PT",2,2
+Battle,P&R Ball Handler,"Dribble jumper, 3PT",8,2
+Battle,P&R Ball Handler,To basket,7,5
+Battle,P&R Ball Handler,"Dribble jumper, mid-range",4,1
+Battle,P&R Ball Handler,"Dribble jumper, short (<17 ft)",2,0
+Battle,P&R Ball Handler,"Guarded, 3PT",2,0
+Battle,Spot Up,"Guarded, 3PT",25,8
+Battle,Spot Up,"Open, 3PT",11,5
+Battle,Spot Up,To basket,9,6
+Battle,Spot Up,"Dribble jumper, short (<17 ft)",4,3
+Battle,Spot Up,"Dribble jumper, 3PT",4,2
+Battle,Spot Up,"Dribble jumper, mid-range",2,1
+Battle,Spot Up,"Open, mid-range",1,0
+Battle,Transition,To basket,11,8
+Battle,Transition,"Open, 3PT",6,3
+Battle,Transition,"Guarded, 3PT",5,0
+Battle,Transition,"Dribble jumper, short (<17 ft)",2,1
+Battle,Transition,"Dribble jumper, mid-range",1,1
+Bendzius,Spot Up,"Guarded, 3PT",19,4
+Bendzius,Spot Up,"Open, 3PT",11,5
+Bendzius,Spot Up,To basket,4,1
+Bendzius,Spot Up,"Guarded, mid-range",1,0
+Bendzius,Spot Up,"Dribble jumper, 3PT",1,1
+Bucarelli,Isolation,To basket,4,2
+Bucarelli,Isolation,"Dribble jumper, 3PT",4,2
+Bucarelli,P&R Ball Handler,To basket,12,4
+Bucarelli,P&R Ball Handler,"Dribble jumper, short (<17 ft)",7,1
+Bucarelli,P&R Ball Handler,"Dribble jumper, 3PT",6,3
+Bucarelli,Spot Up,"Open, 3PT",12,4
+Bucarelli,Spot Up,"Guarded, 3PT",7,2
+Bucarelli,Spot Up,"Dribble jumper, short (<17 ft)",2,0
+Bucarelli,Spot Up,To basket,1,1
+Calzavara,Isolation,To basket,6,3
+Calzavara,Isolation,"Dribble jumper, 3PT",6,4
+Calzavara,P&R Ball Handler,To basket,28,13
+Calzavara,P&R Ball Handler,"Dribble jumper, 3PT",6,0
+Calzavara,P&R Ball Handler,"Dribble jumper, short (<17 ft)",2,0
+Calzavara,P&R Ball Handler,"Dribble jumper, mid-range",2,1
+Calzavara,Spot Up,"Open, 3PT",7,4
+Calzavara,Spot Up,To basket,3,1
+Calzavara,Spot Up,"Guarded, 3PT",3,1
+Calzavara,Spot Up,"Dribble jumper, 3PT",1,0
+Calzavara,Spot Up,"Guarded, mid-range",1,1
+Cavallero,Spot Up,"Guarded, 3PT",4,1
+Cavallero,Spot Up,"Open, 3PT",4,2
+Cavallero,Spot Up,To basket,2,2
+Cavallero,Spot Up,"Dribble jumper, short (<17 ft)",2,1
+Cavallero,Spot Up,"Guarded, mid-range",2,1
+McGlynn,Cut,To basket,13,8
+McGlynn,Cut,Other,1,1
+McGlynn,Offensive Rebounds (Put Backs),To basket,8,3
+McGlynn,Other,To basket,9,2
+McGlynn,Other,Other,4,0
+McGlynn,Other,Hook,3,2
+McGlynn,P&R Roll Man,To basket,17,10
+McGlynn,P&R Roll Man,"Open, 3PT",2,1
+McGlynn,P&R Roll Man,"Guarded, 3PT",1,0
+Mobio,Spot Up,"Guarded, 3PT",16,7
+Mobio,Spot Up,"Dribble jumper, short (<17 ft)",5,4
+Mobio,Spot Up,"Open, 3PT",5,0
+Mobio,Spot Up,To basket,3,1
+Mobio,Spot Up,"Guarded, mid-range",2,0
+Mobio,Transition,To basket,6,5
+Mobio,Transition,"Open, 3PT",2,0
+Mobio,Transition,"Open, mid-range",1,0
+Mobio,Transition,"Dribble jumper, 3PT",1,0
+Mobio,Transition,"Guarded, 3PT",1,0
+Sisko,P&R Ball Handler,To basket,8,4
+Sisko,P&R Ball Handler,"Dribble jumper, 3PT",5,2
+Sisko,P&R Ball Handler,"Dribble jumper, short (<17 ft)",3,1
+Sisko,P&R Ball Handler,"Dribble jumper, mid-range",2,2
+Sisko,P&R Ball Handler,"Guarded, 3PT",1,0
+Sisko,Spot Up,"Open, 3PT",4,0
+Sisko,Spot Up,"Guarded, 3PT",3,1
+Sisko,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Spencer,Cut,To basket,10,7
+Spencer,Offensive Rebounds (Put Backs),To basket,13,10
+Spencer,Offensive Rebounds (Put Backs),Put-back attempt,1,1
+Spencer,P&R Roll Man,To basket,15,9
+Valentine,Off Screen,"Guarded, 3PT",6,0
+Valentine,Off Screen,To basket,3,2
+Valentine,Off Screen,"Open, 3PT",2,1
+Valentine,Off Screen,"Dribble jumper, 3PT",2,1
+Valentine,Off Screen,"Dribble jumper, short (<17 ft)",1,0
+Valentine,Other,"Guarded, 3PT",4,1
+Valentine,Other,"Dribble jumper, 3PT",3,1
+Valentine,Other,"Open, 3PT",3,0
+Valentine,Other,"Guarded, short (<17 ft)",1,1
+Valentine,P&R Ball Handler,"Dribble jumper, 3PT",19,6
+Valentine,P&R Ball Handler,To basket,10,3
+Valentine,P&R Ball Handler,"Guarded, 3PT",1,0
+Valentine,Spot Up,"Guarded, 3PT",16,8
+Valentine,Spot Up,"Open, 3PT",10,4
+Valentine,Spot Up,To basket,5,2
+Valentine,Spot Up,"Dribble jumper, mid-range",1,0
+Valentine,Spot Up,"Dribble jumper, 3PT",1,0
+Valentine,Transition,"Dribble jumper, 3PT",8,2
+Valentine,Transition,"Guarded, 3PT",5,1
+Valentine,Transition,To basket,4,1
+Valentine,Transition,"Open, 3PT",2,1

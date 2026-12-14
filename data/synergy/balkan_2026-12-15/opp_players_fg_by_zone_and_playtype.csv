@@ -1,0 +1,151 @@
+player,dimension,category,fgm,fga
+Alipiev,play_type,Spot Up,0,1
+Alipiev,play_type,P&R Roll Man,1,1
+Alipiev,play_type,Cut,1,1
+Alipiev,shot_location,Top 3,1,1
+Alipiev,shot_location,Wing 3,0,1
+Alipiev,shot_location,Paint,1,1
+Bonilla,play_type,Transition,5,12
+Bonilla,play_type,Spot Up,4,10
+Bonilla,play_type,Cut,4,6
+Bonilla,play_type,Offensive Rebounds (Put Backs),3,5
+Bonilla,play_type,P&R Roll Man,0,2
+Bonilla,play_type,P&R Ball Handler,0,2
+Bonilla,play_type,Isolation,1,1
+Bonilla,play_type,Other,1,3
+Bonilla,play_type,Off Screen,1,1
+Bonilla,shot_location,Paint,19,34
+Bonilla,shot_location,Mid-range,0,2
+Bonilla,shot_location,Wing 3,0,6
+Chomche,play_type,Offensive Rebounds (Put Backs),10,13
+Chomche,play_type,Cut,7,9
+Chomche,play_type,P&R Roll Man,6,6
+Chomche,play_type,Other,1,4
+Chomche,play_type,Transition,2,2
+Chomche,shot_location,Paint,25,32
+Chomche,shot_location,Mid-range,1,2
+Dimitrov,play_type,Spot Up,2,9
+Dimitrov,play_type,P&R Roll Man,0,3
+Dimitrov,play_type,Other,0,1
+Dimitrov,shot_location,Top 3,1,5
+Dimitrov,shot_location,Corner 3,1,3
+Dimitrov,shot_location,Paint,0,2
+Dimitrov,shot_location,Wing 3,0,3
+Ducas,play_type,Spot Up,1,16
+Ducas,play_type,Transition,3,6
+Ducas,play_type,Other,0,1
+Ducas,play_type,P&R Roll Man,1,1
+Ducas,play_type,Offensive Rebounds (Put Backs),1,1
+Ducas,play_type,Off Screen,0,1
+Ducas,shot_location,Corner 3,2,9
+Ducas,shot_location,Top 3,1,3
+Ducas,shot_location,Wing 3,1,8
+Ducas,shot_location,Paint,2,4
+Ducas,shot_location,Mid-range,0,2
+Edge,play_type,P&R Ball Handler,5,14
+Edge,play_type,Spot Up,3,8
+Edge,play_type,Transition,2,3
+Edge,play_type,Cut,2,4
+Edge,play_type,Other,1,4
+Edge,play_type,Isolation,0,2
+Edge,shot_location,Paint,5,12
+Edge,shot_location,Mid-range,5,11
+Edge,shot_location,Wing 3,2,8
+Edge,shot_location,Top 3,1,3
+Edge,shot_location,Corner 3,0,1
+Grozev,play_type,Spot Up,3,12
+Grozev,play_type,Cut,4,4
+Grozev,play_type,Transition,3,3
+Grozev,play_type,Offensive Rebounds (Put Backs),0,2
+Grozev,play_type,Other,0,1
+Grozev,shot_location,Mid-range,1,2
+Grozev,shot_location,Wing 3,0,3
+Grozev,shot_location,Paint,9,14
+Grozev,shot_location,Top 3,0,1
+Grozev,shot_location,Corner 3,0,2
+Ivanov,play_type,Spot Up,5,10
+Ivanov,play_type,P&R Ball Handler,0,3
+Ivanov,play_type,Transition,0,2
+Ivanov,play_type,Other,1,3
+Ivanov,play_type,Off Screen,1,3
+Ivanov,play_type,Isolation,1,3
+Ivanov,play_type,Cut,1,1
+Ivanov,play_type,Offensive Rebounds (Put Backs),0,1
+Ivanov,shot_location,Paint,1,2
+Ivanov,shot_location,Mid-range,2,7
+Ivanov,shot_location,Corner 3,3,4
+Ivanov,shot_location,Wing 3,3,12
+Ivanov,shot_location,Top 3,0,1
+Mathon,play_type,P&R Roll Man,6,13
+Mathon,play_type,Offensive Rebounds (Put Backs),0,5
+Mathon,play_type,Cut,1,4
+Mathon,play_type,Other,1,5
+Mathon,play_type,Spot Up,1,1
+Mathon,shot_location,Top 3,3,5
+Mathon,shot_location,Paint,6,20
+Mathon,shot_location,Mid-range,0,2
+Mathon,shot_location,Wing 3,0,1
+McCoy,play_type,P&R Ball Handler,12,33
+McCoy,play_type,Spot Up,10,24
+McCoy,play_type,Transition,13,17
+McCoy,play_type,Isolation,7,15
+McCoy,play_type,Other,10,15
+McCoy,play_type,Cut,4,8
+McCoy,play_type,Offensive Rebounds (Put Backs),1,2
+McCoy,play_type,Off Screen,2,2
+McCoy,shot_location,Paint,31,52
+McCoy,shot_location,Corner 3,0,3
+McCoy,shot_location,Top 3,2,9
+McCoy,shot_location,Wing 3,5,15
+McCoy,shot_location,Mid-range,21,37
+Melikyan,play_type,P&R Roll Man,3,4
+Melikyan,play_type,Offensive Rebounds (Put Backs),1,2
+Melikyan,shot_location,Paint,3,5
+Melkian,shot_location,Paint,1,1
+Okwera,play_type,Spot Up,5,24
+Okwera,play_type,P&R Roll Man,2,4
+Okwera,play_type,Cut,1,3
+Okwera,play_type,P&R Ball Handler,1,2
+Okwera,play_type,Transition,0,2
+Okwera,play_type,Isolation,0,2
+Okwera,play_type,Other,0,1
+Okwera,play_type,Offensive Rebounds (Put Backs),1,2
+Okwera,shot_location,Corner 3,1,12
+Okwera,shot_location,Wing 3,2,6
+Okwera,shot_location,Mid-range,0,5
+Okwera,shot_location,Paint,7,14
+Okwera,shot_location,Top 3,0,3
+Sotirov,play_type,Spot Up,2,9
+Sotirov,play_type,Transition,1,2
+Sotirov,play_type,Isolation,1,2
+Sotirov,play_type,Other,1,4
+Sotirov,shot_location,Top 3,0,1
+Sotirov,shot_location,Mid-range,2,6
+Sotirov,shot_location,Paint,0,2
+Sotirov,shot_location,Wing 3,1,5
+Sotirov,shot_location,Corner 3,2,3
+Spirov,play_type,Spot Up,0,1
+Spirov,shot_location,Corner 3,0,1
+Stoimenov,play_type,Spot Up,8,31
+Stoimenov,play_type,P&R Ball Handler,6,21
+Stoimenov,play_type,Transition,10,17
+Stoimenov,play_type,Isolation,4,12
+Stoimenov,play_type,Other,1,5
+Stoimenov,play_type,Cut,3,3
+Stoimenov,play_type,Offensive Rebounds (Put Backs),2,3
+Stoimenov,shot_location,Paint,20,33
+Stoimenov,shot_location,Mid-range,6,25
+Stoimenov,shot_location,Corner 3,2,9
+Stoimenov,shot_location,Wing 3,5,12
+Stoimenov,shot_location,Top 3,1,13
+Toshkov,play_type,P&R Ball Handler,12,21
+Toshkov,play_type,Spot Up,8,19
+Toshkov,play_type,Isolation,2,8
+Toshkov,play_type,Other,1,3
+Toshkov,play_type,Transition,2,4
+Toshkov,play_type,Cut,2,2
+Toshkov,shot_location,Paint,14,21
+Toshkov,shot_location,Corner 3,5,10
+Toshkov,shot_location,Mid-range,1,6
+Toshkov,shot_location,Top 3,4,7
+Toshkov,shot_location,Wing 3,3,13
