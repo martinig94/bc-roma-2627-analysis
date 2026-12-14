@@ -1,0 +1,99 @@
+player,play_type,shot_type,fga,fgm
+Bonilla,Spot Up,To basket,5,4
+Bonilla,Spot Up,"Guarded, 3PT",3,0
+Bonilla,Spot Up,"Open, 3PT",2,0
+Bonilla,Transition,To basket,11,5
+Bonilla,Transition,"Dribble jumper, 3PT",1,0
+Chomche,Cut,To basket,9,7
+Chomche,Offensive Rebounds (Put Backs),To basket,10,8
+Chomche,Offensive Rebounds (Put Backs),Put-back attempt,3,2
+Dimitrov,Spot Up,"Open, 3PT",4,1
+Dimitrov,Spot Up,"Guarded, 3PT",4,1
+Dimitrov,Spot Up,"Dribble jumper, 3PT",1,0
+Ducas,Spot Up,"Open, 3PT",9,0
+Ducas,Spot Up,"Guarded, 3PT",5,1
+Ducas,Spot Up,To basket,1,0
+Ducas,Spot Up,"Dribble jumper, mid-range",1,0
+Edge,P&R Ball Handler,"Dribble jumper, 3PT",8,3
+Edge,P&R Ball Handler,To basket,4,2
+Edge,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,0
+Edge,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Edge,Spot Up,"Dribble jumper, mid-range",4,2
+Edge,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Edge,Spot Up,"Open, 3PT",1,0
+Edge,Spot Up,"Guarded, 3PT",1,0
+Edge,Spot Up,To basket,1,1
+Grozev,Spot Up,To basket,6,3
+Grozev,Spot Up,"Guarded, 3PT",4,0
+Grozev,Spot Up,"Dribble jumper, 3PT",1,0
+Grozev,Spot Up,"Open, 3PT",1,0
+Ivanov,Spot Up,"Guarded, 3PT",5,3
+Ivanov,Spot Up,"Open, 3PT",2,2
+Ivanov,Spot Up,"Dribble jumper, 3PT",2,0
+Ivanov,Spot Up,"Dribble jumper, mid-range",1,0
+Mathon,P&R Roll Man,To basket,7,3
+Mathon,P&R Roll Man,"Open, 3PT",4,2
+Mathon,P&R Roll Man,"Guarded, 3PT",2,1
+McCoy,Cut,To basket,8,4
+McCoy,Isolation,"Dribble jumper, short (<17 ft)",7,1
+McCoy,Isolation,To basket,4,4
+McCoy,Isolation,"Dribble jumper, 3PT",2,1
+McCoy,Isolation,"Dribble jumper, mid-range",2,1
+McCoy,Other,"Dribble jumper, 3PT",4,1
+McCoy,Other,To basket,3,2
+McCoy,Other,"Dribble jumper, short (<17 ft)",3,2
+McCoy,Other,"Guarded, 3PT",2,2
+McCoy,Other,"Guarded, short (<17 ft)",1,1
+McCoy,Other,Other,1,1
+McCoy,Other,"Dribble jumper, mid-range",1,1
+McCoy,P&R Ball Handler,To basket,18,9
+McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",7,1
+McCoy,P&R Ball Handler,"Dribble jumper, 3PT",5,1
+McCoy,P&R Ball Handler,"Dribble jumper, mid-range",2,1
+McCoy,P&R Ball Handler,"Open, 3PT",1,0
+McCoy,Spot Up,"Dribble jumper, short (<17 ft)",7,5
+McCoy,Spot Up,"Open, 3PT",6,1
+McCoy,Spot Up,To basket,5,2
+McCoy,Spot Up,"Dribble jumper, 3PT",3,1
+McCoy,Spot Up,"Guarded, 3PT",2,0
+McCoy,Spot Up,"Dribble jumper, mid-range",1,1
+McCoy,Transition,To basket,13,11
+McCoy,Transition,"Open, 3PT",2,0
+McCoy,Transition,"Dribble jumper, short (<17 ft)",2,2
+Okwera,Spot Up,"Guarded, 3PT",9,0
+Okwera,Spot Up,"Open, 3PT",7,2
+Okwera,Spot Up,To basket,6,2
+Okwera,Spot Up,"Dribble jumper, short (<17 ft)",2,1
+Sotirov,Spot Up,"Guarded, 3PT",3,0
+Sotirov,Spot Up,"Open, 3PT",2,2
+Sotirov,Spot Up,To basket,1,0
+Sotirov,Spot Up,"Dribble jumper, mid-range",1,0
+Sotirov,Spot Up,"Dribble jumper, 3PT",1,0
+Sotirov,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Stoimenov,Isolation,To basket,5,2
+Stoimenov,Isolation,"Dribble jumper, 3PT",5,2
+Stoimenov,Isolation,"Dribble jumper, short (<17 ft)",2,0
+Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",10,1
+Stoimenov,P&R Ball Handler,To basket,8,3
+Stoimenov,P&R Ball Handler,"Dribble jumper, 3PT",2,1
+Stoimenov,P&R Ball Handler,"Dribble jumper, mid-range",1,1
+Stoimenov,Spot Up,"Open, 3PT",11,3
+Stoimenov,Spot Up,"Guarded, 3PT",8,2
+Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",5,3
+Stoimenov,Spot Up,To basket,3,0
+Stoimenov,Spot Up,"Dribble jumper, 3PT",3,0
+Stoimenov,Spot Up,"Guarded, mid-range",1,0
+Stoimenov,Transition,To basket,13,10
+Stoimenov,Transition,"Dribble jumper, short (<17 ft)",2,0
+Stoimenov,Transition,"Open, 3PT",1,0
+Stoimenov,Transition,"Guarded, 3PT",1,0
+Toshkov,Isolation,To basket,5,2
+Toshkov,Isolation,"Dribble jumper, 3PT",3,0
+Toshkov,P&R Ball Handler,To basket,10,7
+Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",8,5
+Toshkov,P&R Ball Handler,"Dribble jumper, mid-range",2,0
+Toshkov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,0
+Toshkov,Spot Up,"Open, 3PT",11,6
+Toshkov,Spot Up,"Guarded, 3PT",4,0
+Toshkov,Spot Up,To basket,3,2
+Toshkov,Spot Up,"Dribble jumper, 3PT",1,0

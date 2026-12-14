@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Balkan,offense,PPP,0.914,18
+Balkan,offense,Possessions/game,86.2,18
+Balkan,offense,eFG%,52.1,18
+Balkan,offense,TO%,16.9,18
+Balkan,offense,%FT,10.4,18
+Balkan,offense,Score%,42.1,18
+Balkan,offense,FG%,46,18
+Balkan,defense,PPP,0.929,18
+Balkan,defense,Possessions/game,84.2,18
+Balkan,defense,eFG%,51,18
+Balkan,defense,TO%,16.4,18
+Balkan,defense,%FT,14.3,18
+Balkan,defense,Score%,43.3,18
+Balkan,defense,FG%,45.1,18
+BC Roma,offense,PPP,1.006,20
+BC Roma,offense,Possessions/game,90.7,20
+BC Roma,offense,eFG%,55.9,20
+BC Roma,offense,TO%,16.4,20
+BC Roma,offense,%FT,12.3,20
+BC Roma,offense,Score%,45,20
+BC Roma,offense,FG%,47.9,20
+BC Roma,defense,PPP,1.023,20
+BC Roma,defense,Possessions/game,92.5,20
+BC Roma,defense,eFG%,55,20
+BC Roma,defense,TO%,13.6,20
+BC Roma,defense,%FT,14.1,20
+BC Roma,defense,Score%,46.1,20
+BC Roma,defense,FG%,47,20

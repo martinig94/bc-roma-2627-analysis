@@ -1,0 +1,111 @@
+player,play_type,poss,pts,ppp,full
+Alipiev,Spot Up,1,0,0,Ivan Alipiev
+Alipiev,P&R Roll Man,1,3,3,Ivan Alipiev
+Alipiev,Cut,1,3,3,Ivan Alipiev
+Bonilla,Transition,21,15,0.714,Gael Bonilla
+Bonilla,Spot Up,15,8,0.533,Gael Bonilla
+Bonilla,Cut,7,8,1.143,Gael Bonilla
+Bonilla,Offensive Rebounds (Put Backs),5,6,1.2,Gael Bonilla
+Bonilla,P&R Roll Man,3,0,0,Gael Bonilla
+Bonilla,P&R Ball Handler,2,0,0,Gael Bonilla
+Bonilla,Isolation,2,2,1,Gael Bonilla
+Bonilla,Post-Up,2,2,1,Gael Bonilla
+Bonilla,Miscellaneous Plays,2,0,0,Gael Bonilla
+Bonilla,Handoffs,1,1,1,Gael Bonilla
+Bonilla,Off Screen,1,2,2,Gael Bonilla
+Chomche,Offensive Rebounds (Put Backs),17,22,1.294,UIrich Chomche
+Chomche,Cut,13,15,1.154,UIrich Chomche
+Chomche,P&R Roll Man,10,14,1.4,UIrich Chomche
+Chomche,Miscellaneous Plays,10,1,0.1,UIrich Chomche
+Chomche,Post-Up,4,4,1,UIrich Chomche
+Chomche,Transition,2,4,2,UIrich Chomche
+Dimitrov,Spot Up,11,7,0.636,Dimitar Dimitrov
+Dimitrov,P&R Roll Man,6,2,0.333,Dimitar Dimitrov
+Dimitrov,Miscellaneous Plays,4,2,0.5,Dimitar Dimitrov
+Dimitrov,Post-Up,2,2,1,Dimitar Dimitrov
+Dimitrov,Transition,1,0,0,Dimitar Dimitrov
+Ducas,Spot Up,17,3,0.176,Alex Ducas
+Ducas,Transition,6,8,1.333,Alex Ducas
+Ducas,P&R Ball Handler,3,0,0,Alex Ducas
+Ducas,Handoffs,2,0,0,Alex Ducas
+Ducas,P&R Roll Man,1,3,3,Alex Ducas
+Ducas,Offensive Rebounds (Put Backs),1,2,2,Alex Ducas
+Ducas,Off Screen,1,0,0,Alex Ducas
+Ducas,Miscellaneous Plays,1,1,1,Alex Ducas
+Edge,P&R Ball Handler,20,18,0.9,Darnell Edge
+Edge,Spot Up,8,6,0.75,Darnell Edge
+Edge,Transition,4,6,1.5,Darnell Edge
+Edge,Cut,4,4,1,Darnell Edge
+Edge,Handoffs,4,2,0.5,Darnell Edge
+Edge,Isolation,2,0,0,Darnell Edge
+Edge,Offensive Rebounds (Put Backs),1,1,1,Darnell Edge
+Edge,Off Screen,1,0,0,Darnell Edge
+Edge,Miscellaneous Plays,1,0,0,Darnell Edge
+Grozev,Spot Up,13,6,0.462,Nikolay Grozev
+Grozev,Cut,5,8,1.6,Nikolay Grozev
+Grozev,Transition,3,6,2,Nikolay Grozev
+Grozev,Offensive Rebounds (Put Backs),3,2,0.667,Nikolay Grozev
+Grozev,P&R Ball Handler,1,0,0,Nikolay Grozev
+Grozev,Handoffs,1,0,0,Nikolay Grozev
+Grozev,Miscellaneous Plays,1,0,0,Nikolay Grozev
+Ivanov,Spot Up,13,15,1.154,Pavlin Ivanov
+Ivanov,P&R Ball Handler,5,3,0.6,Pavlin Ivanov
+Ivanov,Transition,4,1,0.25,Pavlin Ivanov
+Ivanov,Handoffs,4,4,1,Pavlin Ivanov
+Ivanov,Off Screen,4,5,1.25,Pavlin Ivanov
+Ivanov,Isolation,3,2,0.667,Pavlin Ivanov
+Ivanov,Cut,1,2,2,Pavlin Ivanov
+Ivanov,Offensive Rebounds (Put Backs),1,0,0,Pavlin Ivanov
+Ivanov,Miscellaneous Plays,1,0,0,Pavlin Ivanov
+Mathon,P&R Roll Man,16,15,0.938,Sukhmail Mathon
+Mathon,Offensive Rebounds (Put Backs),8,4,0.5,Sukhmail Mathon
+Mathon,Cut,6,4,0.667,Sukhmail Mathon
+Mathon,Post-Up,5,2,0.4,Sukhmail Mathon
+Mathon,Miscellaneous Plays,4,3,0.75,Sukhmail Mathon
+Mathon,Spot Up,2,2,1,Sukhmail Mathon
+McCoy,P&R Ball Handler,48,32,0.667,Javante McCoy
+McCoy,Spot Up,27,24,0.889,Javante McCoy
+McCoy,Transition,20,26,1.3,Javante McCoy
+McCoy,Isolation,18,17,0.944,Javante McCoy
+McCoy,Handoffs,13,18,1.385,Javante McCoy
+McCoy,Miscellaneous Plays,10,8,0.8,Javante McCoy
+McCoy,Cut,9,10,1.111,Javante McCoy
+McCoy,Offensive Rebounds (Put Backs),2,2,1,Javante McCoy
+McCoy,Off Screen,2,4,2,Javante McCoy
+McCoy,Post-Up,1,2,2,Javante McCoy
+Melikyan,P&R Roll Man,4,6,1.5,Yura Melikyan
+Melikyan,Offensive Rebounds (Put Backs),3,2,0.667,Yura Melikyan
+Melikyan,Miscellaneous Plays,2,0,0,Yura Melikyan
+Okwera,Spot Up,27,12,0.444,David Okwera
+Okwera,P&R Roll Man,5,5,1,David Okwera
+Okwera,Cut,5,3,0.6,David Okwera
+Okwera,P&R Ball Handler,3,3,1,David Okwera
+Okwera,Transition,3,0,0,David Okwera
+Okwera,Isolation,3,0,0,David Okwera
+Okwera,Miscellaneous Plays,3,0,0,David Okwera
+Okwera,Offensive Rebounds (Put Backs),2,2,1,David Okwera
+Okwera,Post-Up,2,0,0,David Okwera
+Sotirov,Spot Up,11,8,0.727,Martin Sotirov
+Sotirov,P&R Ball Handler,2,0,0,Martin Sotirov
+Sotirov,Transition,2,3,1.5,Martin Sotirov
+Sotirov,Isolation,2,2,1,Martin Sotirov
+Sotirov,Handoffs,2,0,0,Martin Sotirov
+Sotirov,Post-Up,1,2,2,Martin Sotirov
+Sotirov,Miscellaneous Plays,1,0,0,Martin Sotirov
+Spirov,Miscellaneous Plays,2,0,0,Ivan Spirov
+Spirov,Spot Up,1,0,0,Ivan Spirov
+Stoimenov,Spot Up,34,21,0.618,Aleksandar Stoimenov
+Stoimenov,P&R Ball Handler,33,18,0.545,Aleksandar Stoimenov
+Stoimenov,Transition,21,25,1.19,Aleksandar Stoimenov
+Stoimenov,Isolation,14,12,0.857,Aleksandar Stoimenov
+Stoimenov,Miscellaneous Plays,8,2,0.25,Aleksandar Stoimenov
+Stoimenov,Handoffs,5,2,0.4,Aleksandar Stoimenov
+Stoimenov,Cut,4,6,1.5,Aleksandar Stoimenov
+Stoimenov,Offensive Rebounds (Put Backs),3,4,1.333,Aleksandar Stoimenov
+Toshkov,P&R Ball Handler,31,37,1.194,Konstantin Toshkov
+Toshkov,Spot Up,21,24,1.143,Konstantin Toshkov
+Toshkov,Isolation,11,7,0.636,Konstantin Toshkov
+Toshkov,Miscellaneous Plays,7,2,0.286,Konstantin Toshkov
+Toshkov,Transition,4,4,1,Konstantin Toshkov
+Toshkov,Cut,3,4,1.333,Konstantin Toshkov
+Toshkov,Handoffs,3,3,1,Konstantin Toshkov

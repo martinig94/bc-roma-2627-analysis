@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Balkan",
+    "abbr": "BAL",
+    "games": 9,
+    "games_all": 18
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 9,
+    "games_all": 20
+  },
+  "league": "EuroCup",
+  "competition": "EuroCup",
+  "league_games_each": 9,
+  "season": "2026-27",
+  "date": "14 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

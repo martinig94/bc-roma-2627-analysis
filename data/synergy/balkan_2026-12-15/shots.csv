@@ -1,0 +1,559 @@
+date,game,period,clock,player,play_type,shot_type,zone,made,description
+2026-12-08,Balkan@Bahcesehir,4,0:41,UIrich Chomche,Transition,To basket,Paint,1,14 UIrich Chomche > Transition > Right Wing > To Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,0:59,Aleksandar Stoimenov,Spot Up,To basket,Paint,0,3 Aleksandar Stoimenov > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,1:36,Pavlin Ivanov,Off Screen,To basket,Paint,0,10 Pavlin Ivanov > Off Screen > To Shooter's Right > Straight > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,1:58,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,1:59,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,2:55,UIrich Chomche,Offensive Rebounds (Put Backs),Put-back attempt,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,2:57,Aleksandar Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,3:24,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,5:09,Pavlin Ivanov,Isolation,"Dribble jumper, mid-range",Mid-range,0,10 Pavlin Ivanov > ISO > Left > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,6:54,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,7:13,Konstantin Toshkov,Spot Up,To basket,Paint,1,22 Konstantin Toshkov > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,7:52,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,,Javante McCoy,Other,To basket,Paint,0,13 Javante McCoy > No Play Type > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,4,9:18,Dimitar Dimitrov,Spot Up,"Open, 3PT",Top 3,1,34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,,Martin Sotirov,Other,"Dribble jumper, 3PT",Top 3,0,44 Martin Sotirov > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,0:26,Alex Ducas,Spot Up,"Open, 3PT",Corner 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,1:34,Gael Bonilla,Cut,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,1:55,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,3:02,Aleksandar Stoimenov,Offensive Rebounds (Put Backs),To basket,Paint,1,3 Aleksandar Stoimenov > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,3:03,Javante McCoy,Spot Up,"Open, 3PT",Corner 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,3:55,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,4:24,Aleksandar Stoimenov,Transition,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > Transition > Ballhandler > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,4:49,Javante McCoy,Spot Up,To basket,Paint,1,13 Javante McCoy > Spot-Up > Drives Straight > To Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,4:54,Javante McCoy,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,5:06,David Okwera,Spot Up,"Open, 3PT",Corner 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,5:38,David Okwera,Spot Up,"Guarded, 3PT",Wing 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,6:13,Javante McCoy,Other,"Dribble jumper, 3PT",Wing 3,1,13 Javante McCoy > Hand Off > From Dribble > Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,6:31,David Okwera,Cut,Other,Mid-range,0,13 Javante McCoy > ISO > Top > Defense Commits > Ball Delivered > 0 David Okwera > Cut > Flash > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,7:26,Dimitar Dimitrov,Spot Up,"Open, 3PT",Corner 3,0,34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,3,7:35,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,8:07,Javante McCoy,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,8:19,Javante McCoy,Transition,To basket,Paint,0,13 Javante McCoy > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,8:38,UIrich Chomche,Offensive Rebounds (Put Backs),Put-back attempt,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,3,8:41,Gael Bonilla,Other,Hook,Paint,0,2 Gael Bonilla > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,0:02,Alex Ducas,P&R Roll Man,"Open, 3PT",Top 3,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,0:31,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,0,22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,1:00,Alex Ducas,Spot Up,"Open, 3PT",Corner 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,1:05,Gael Bonilla,Transition,To basket,Paint,0,2 Gael Bonilla > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,1:22,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,1:49,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,2:28,Konstantin Toshkov,Spot Up,"Dribble jumper, 3PT",Top 3,0,22 Konstantin Toshkov > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,3:08,Alex Ducas,Spot Up,"Open, 3PT",Top 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,3:14,Gael Bonilla,Offensive Rebounds (Put Backs),To basket,Paint,0,2 Gael Bonilla > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,3:15,Gael Bonilla,Cut,To basket,Paint,0,22 Konstantin Toshkov > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 2 Gael Bonilla > Cut > Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,3:58,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,4:08,Alex Ducas,Spot Up,"Open, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,4:57,Javante McCoy,Other,"Guarded, 3PT",Wing 3,1,13 Javante McCoy > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,2,5:23,Martin Sotirov,Other,"Dribble jumper, short (<17 ft)",Mid-range,0,44 Martin Sotirov > Hand Off > From Dribble > Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,5:48,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,7:41,UIrich Chomche,P&R Roll Man,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,8:14,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,9:39,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,2,9:46,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,0:07,Konstantin Toshkov,Isolation,To basket,Paint,1,22 Konstantin Toshkov > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,0:41,Gael Bonilla,P&R Roll Man,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > P&R Roll Man > Slips the Pick > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,1:07,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,1,2:27,Konstantin Toshkov,Cut,To basket,Paint,1,22 Konstantin Toshkov > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,3:12,Javante McCoy,Cut,To basket,Paint,1,13 Javante McCoy > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,3:47,Javante McCoy,Isolation,"Dribble jumper, 3PT",Wing 3,1,13 Javante McCoy > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-12-08,Balkan@Bahcesehir,1,4:26,Aleksandar Stoimenov,Transition,"Open, 3PT",Corner 3,0,3 Aleksandar Stoimenov > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,1,5:22,Aleksandar Stoimenov,Cut,To basket,Paint,1,3 Aleksandar Stoimenov > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,6:32,Javante McCoy,Cut,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Cut > Basket > Make 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,7:01,Nikolay Grozev,Spot Up,To basket,Mid-range,0,33 Nikolay Grozev > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-12-08,Balkan@Bahcesehir,1,8:31,Dimitar Dimitrov,Spot Up,"Open, 3PT",Corner 3,0,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Balkan@Bahcesehir,1,9:05,Javante McCoy,Spot Up,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-17,Ulm@Balkan,4,0:19,Gael Bonilla,Transition,To basket,Paint,1,2 Gael Bonilla > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,4,1:20,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,1,13 Javante McCoy > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,4,2:53,Aleksandar Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-17,Ulm@Balkan,4,3:27,Nikolay Grozev,Spot Up,"Dribble jumper, 3PT",Wing 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,4,4:05,Gael Bonilla,Isolation,To basket,Paint,1,2 Gael Bonilla > ISO > Left > Drives Left > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,4,4:41,Javante McCoy,Transition,"Open, 3PT",Corner 3,0,13 Javante McCoy > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,4,5:00,Gael Bonilla,Spot Up,To basket,Mid-range,0,2 Gael Bonilla > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,4,5:44,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,4,5:47,Javante McCoy,Cut,To basket,Paint,0,2 Gael Bonilla > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Cut > Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,4,7:02,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Corner 3,1,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,4,7:35,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,4,7:51,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,0:35,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Left Wing > To Basket > Make 2 Pts Foul > 0 Pts
+2026-11-17,Ulm@Balkan,3,1:31,Pavlin Ivanov,Spot Up,"Dribble jumper, mid-range",Mid-range,0,10 Pavlin Ivanov > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-17,Ulm@Balkan,3,2:05,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-17,Ulm@Balkan,3,2:55,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,3:23,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,4:07,Dimitar Dimitrov,Other,Hook,Paint,0,34 Dimitar Dimitrov > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-11-17,Ulm@Balkan,3,4:37,Gael Bonilla,Off Screen,To basket,Paint,1,2 Gael Bonilla > Off Screen > To Shooter's Left > Flare > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,5:10,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,5:24,Gael Bonilla,Transition,To basket,Paint,1,2 Gael Bonilla > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,5:43,Gael Bonilla,Cut,To basket,Paint,1,2 Gael Bonilla > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,6:20,Konstantin Toshkov,Spot Up,"Guarded, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,3,7:11,Javante McCoy,Transition,To basket,Mid-range,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,3,7:22,Pavlin Ivanov,Isolation,"Dribble jumper, mid-range",Mid-range,0,10 Pavlin Ivanov > ISO > Right > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-17,Ulm@Balkan,3,8:56,Javante McCoy,Spot Up,"Open, 3PT",Wing 3,1,2 Gael Bonilla > Post-Up > Left Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,3,9:37,Javante McCoy,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,2,0:38,Dimitar Dimitrov,Spot Up,"Guarded, 3PT",Corner 3,1,34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,2,0:50,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,1,22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,2,1:51,Dimitar Dimitrov,Spot Up,"Guarded, 3PT",Top 3,0,34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,2,3:28,Konstantin Toshkov,Isolation,To basket,Paint,1,22 Konstantin Toshkov > ISO > Top > Drives Left > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,2,3:58,Pavlin Ivanov,Spot Up,"Open, 3PT",Corner 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,2,4:46,Konstantin Toshkov,Spot Up,To basket,Paint,1,22 Konstantin Toshkov > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,2,5:15,Javante McCoy,Spot Up,"Open, 3PT",Wing 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,2,6:29,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,2,6:57,Javante McCoy,Isolation,"Dribble jumper, mid-range",Mid-range,0,13 Javante McCoy > ISO > Left > Early Jumper > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-17,Ulm@Balkan,2,7:22,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-17,Ulm@Balkan,2,8:29,Alex Ducas,Spot Up,"Open, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,2,9:38,Aleksandar Stoimenov,Spot Up,"Guarded, mid-range",Mid-range,0,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts
+2026-11-17,Ulm@Balkan,2,9:46,David Okwera,Offensive Rebounds (Put Backs),To basket,Paint,0,0 David Okwera > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,2,9:48,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,1,0:05,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,3 Aleksandar Stoimenov > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,1,0:19,David Okwera,Transition,To basket,Paint,0,0 David Okwera > Transition > First Middle > To Basket > Miss 2 Pts
+2026-11-17,Ulm@Balkan,1,0:55,Dimitar Dimitrov,Spot Up,"Guarded, 3PT",Wing 3,0,2 Gael Bonilla > Post-Up > Flash Middle > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,1,2:13,Aleksandar Stoimenov,Isolation,To basket,Paint,1,3 Aleksandar Stoimenov > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,2:36,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,1,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-17,Ulm@Balkan,1,4:30,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,4:42,Nikolay Grozev,Transition,To basket,Paint,1,33 Nikolay Grozev > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,4:55,Javante McCoy,Other,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > Hand Off > From Stationary > Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-17,Ulm@Balkan,1,5:37,Nikolay Grozev,Cut,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,6:26,Javante McCoy,Other,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Hand Off > From Stationary > Top > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,7:13,Gael Bonilla,Cut,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,7:58,Javante McCoy,Isolation,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > ISO > Left > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,9:00,Nikolay Grozev,Cut,To basket,Paint,1,33 Nikolay Grozev > Cut > Basket > Make 2 Pts
+2026-11-17,Ulm@Balkan,1,9:25,UIrich Chomche,Transition,To basket,Paint,1,14 UIrich Chomche > Transition > Trailer > To Basket > Make 2 Pts Foul > 0 Pts
+2026-11-10,PAOK@Balkan,1,8:10,Gael Bonilla,Spot Up,"Guarded, 3PT",Wing 3,0,13 Javante McCoy > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,1,8:57,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,1,1:08,Aleksandar Stoimenov,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,0,3 Aleksandar Stoimenov > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,1:36,Sukhmail Mathon,P&R Roll Man,"Open, 3PT",Top 3,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-10,PAOK@Balkan,1,2:11,Sukhmail Mathon,Offensive Rebounds (Put Backs),To basket,Paint,0,41 Sukhmail Mathon > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,2:13,Sukhmail Mathon,Offensive Rebounds (Put Backs),To basket,Paint,0,41 Sukhmail Mathon > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,2:17,Aleksandar Stoimenov,Transition,To basket,Paint,0,3 Aleksandar Stoimenov > Transition > Trailer > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,2:43,Javante McCoy,Isolation,To basket,Paint,1,13 Javante McCoy > ISO > Top > Drives Left > To Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,1,3:16,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Paint,0,13 Javante McCoy > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,,Sukhmail Mathon,Offensive Rebounds (Put Backs),To basket,Paint,0,41 Sukhmail Mathon > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,3:54,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,4:04,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,1,5:09,Gael Bonilla,Spot Up,"Guarded, 3PT",Wing 3,0,3 Aleksandar Stoimenov > ISO > Left > Drives Right > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,1,6:23,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,1,6:26,Javante McCoy,Spot Up,To basket,Paint,0,13 Javante McCoy > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,9:44,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,4,0:13,Konstantin Toshkov,Isolation,To basket,Paint,0,22 Konstantin Toshkov > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,4,1:05,Javante McCoy,Other,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > Hand Off > From Dribble > Top > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,4,1:28,Konstantin Toshkov,Transition,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,4,2:01,Pavlin Ivanov,Spot Up,"Guarded, 3PT",Wing 3,1,10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-10,PAOK@Balkan,4,2:46,Sukhmail Mathon,P&R Roll Man,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,4,3:43,Sukhmail Mathon,Cut,To basket,Paint,1,41 Sukhmail Mathon > Cut > Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,4,4:28,Javante McCoy,Cut,To basket,Paint,1,13 Javante McCoy > Cut > Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,4,6:36,Alex Ducas,Transition,To basket,Paint,0,8 Alex Ducas > Transition > Leak Outs > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,4,7:03,Sukhmail Mathon,Other,Hook,Paint,1,41 Sukhmail Mathon > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Make 2 Pts
+2026-11-10,PAOK@Balkan,4,7:42,Nikolay Grozev,Spot Up,"Guarded, 3PT",Top 3,0,41 Sukhmail Mathon > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,4,9:10,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,4,9:38,Gael Bonilla,P&R Ball Handler,To basket,Paint,0,2 Gael Bonilla > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,0:28,Gael Bonilla,Offensive Rebounds (Put Backs),Put-back attempt,Paint,1,2 Gael Bonilla > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-11-10,PAOK@Balkan,3,0:30,Javante McCoy,Spot Up,"Open, 3PT",Corner 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,0:58,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,1:31,Dimitar Dimitrov,P&R Roll Man,"Open, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,2:02,Aleksandar Stoimenov,Spot Up,"Dribble jumper, 3PT",Corner 3,0,3 Aleksandar Stoimenov > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,2:08,Nikolay Grozev,Offensive Rebounds (Put Backs),To basket,Paint,0,33 Nikolay Grozev > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,,Gael Bonilla,Other,To basket,Paint,0,2 Gael Bonilla > No Play Type > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,3:09,Konstantin Toshkov,Isolation,To basket,Paint,0,22 Konstantin Toshkov > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,3:54,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,3,4:26,Nikolay Grozev,Spot Up,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,4:58,Nikolay Grozev,Cut,To basket,Paint,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Cut > Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,3,5:07,Dimitar Dimitrov,Spot Up,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,6:18,Nikolay Grozev,Spot Up,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,3,6:33,Aleksandar Stoimenov,Other,"Open, 3PT",Wing 3,0,3 Aleksandar Stoimenov > Hand Off > From Stationary > Left > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,6:32,Nikolay Grozev,Spot Up,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,6:49,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,3,7:01,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > ISO > Right > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,7:39,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,3,8:49,Gael Bonilla,Transition,To basket,Paint,0,2 Gael Bonilla > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,2,0:07,Aleksandar Stoimenov,Cut,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Cut > Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,2,1:20,Pavlin Ivanov,Transition,"Guarded, 3PT",Top 3,0,10 Pavlin Ivanov > Transition > Trailer > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,2,1:41,Javante McCoy,Other,"Dribble jumper, short (<17 ft)",Paint,0,13 Javante McCoy > Hand Off > From Dribble > Top > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,2,2:23,Javante McCoy,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-10,PAOK@Balkan,2,3:07,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,2,4:36,Javante McCoy,Off Screen,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Off Screen > To Shooter's Right > Fade > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-10,PAOK@Balkan,2,5:05,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-10,PAOK@Balkan,2,5:44,Alex Ducas,Spot Up,"Open, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,PAOK@Balkan,2,7:01,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-10,PAOK@Balkan,2,7:39,Alex Ducas,Transition,"Open, 3PT",Corner 3,1,8 Alex Ducas > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-10,PAOK@Balkan,2,8:22,Martin Sotirov,Spot Up,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-10,PAOK@Balkan,2,9:11,Martin Sotirov,Other,To basket,Mid-range,1,44 Martin Sotirov > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+2026-11-10,PAOK@Balkan,1,0:09,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,PAOK@Balkan,1,0:36,Dimitar Dimitrov,P&R Roll Man,"Dribble jumper, short (<17 ft)",Paint,0,44 Martin Sotirov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > P&R Roll Man > Pick and Pops > Drives Straight > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,,Javante McCoy,Isolation,"Dribble jumper, 3PT",Top 3,0,13 Javante McCoy > ISO > Left > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,4,1:28,David Okwera,Spot Up,To basket,Paint,0,0 David Okwera > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,2:00,Javante McCoy,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,4,3:12,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Paint,1,13 Javante McCoy > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,3:52,Gael Bonilla,Offensive Rebounds (Put Backs),To basket,Paint,1,2 Gael Bonilla > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,3:55,David Okwera,Spot Up,"Open, 3PT",Corner 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,4,4:35,Javante McCoy,P&R Ball Handler,To basket,Mid-range,1,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,4,5:46,Gael Bonilla,Other,To basket,Paint,1,2 Gael Bonilla > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,6:53,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Top 3,0,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,4,7:30,Konstantin Toshkov,Spot Up,"Guarded, 3PT",Wing 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Baseline > Go Away from Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,4,8:06,Aleksandar Stoimenov,Isolation,"Dribble jumper, 3PT",Wing 3,1,3 Aleksandar Stoimenov > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,4,8:43,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > ISO > Top > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,,Javante McCoy,Other,"Dribble jumper, 3PT",Top 3,0,13 Javante McCoy > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,0:15,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Corner 3,0,10 Pavlin Ivanov > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,0:55,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,1:12,Javante McCoy,Isolation,To basket,Paint,1,13 Javante McCoy > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,1:45,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,2:23,Javante McCoy,Other,To basket,Paint,1,13 Javante McCoy > Hand Off > From Dribble > Top > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,2:47,Konstantin Toshkov,Isolation,"Dribble jumper, 3PT",Top 3,0,22 Konstantin Toshkov > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,3:48,Nikolay Grozev,Spot Up,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,4:13,Gael Bonilla,Spot Up,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,4:45,Javante McCoy,Spot Up,"Open, 3PT",Top 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,5:23,Javante McCoy,Other,"Guarded, short (<17 ft)",Mid-range,1,13 Javante McCoy > No Play Type > No Dribble Jumper > Guarded > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,5:58,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,6:34,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,7:16,Javante McCoy,Transition,"Dribble jumper, short (<17 ft)",Paint,1,13 Javante McCoy > Transition > Right Wing > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,7:42,Gael Bonilla,Cut,To basket,Paint,0,34 Dimitar Dimitrov > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 2 Gael Bonilla > Cut > Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,8:14,Dimitar Dimitrov,Spot Up,"Dribble jumper, 3PT",Top 3,0,34 Dimitar Dimitrov > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,9:04,Aleksandar Stoimenov,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > ISO > Top > Early Jumper > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,9:28,Aleksandar Stoimenov,Spot Up,"Dribble jumper, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,0:10,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,0:45,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,2,1:38,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,2:34,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > First Middle > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,2,3:55,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,3:55,Gael Bonilla,Offensive Rebounds (Put Backs),Put-back attempt,Paint,1,2 Gael Bonilla > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,3:55,Dimitar Dimitrov,P&R Roll Man,"Guarded, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 34 Dimitar Dimitrov > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,4:18,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Top 3,0,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,5:30,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,2,6:21,Aleksandar Stoimenov,Offensive Rebounds (Put Backs),To basket,Paint,1,3 Aleksandar Stoimenov > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,6:25,Javante McCoy,Spot Up,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,7:10,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,7:29,Sukhmail Mathon,P&R Roll Man,"Open, 3PT",Top 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,8:00,Sukhmail Mathon,P&R Roll Man,"Guarded, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,8:25,Gael Bonilla,Spot Up,"Open, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,9:04,Sukhmail Mathon,P&R Roll Man,"Open, 3PT",Top 3,1,13 Javante McCoy > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,2,9:33,Konstantin Toshkov,Spot Up,"Open, 3PT",Wing 3,1,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,1,,Gael Bonilla,Transition,"Dribble jumper, 3PT",Wing 3,0,2 Gael Bonilla > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,0:22,Javante McCoy,Other,Other,Mid-range,1,13 Javante McCoy > Post-Up > Left Block > Right Shoulder > Dribble Move > To Jumper > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,0:39,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,1:53,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,2:29,Aleksandar Stoimenov,Other,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > Hand Off > From Stationary > Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,2:57,David Okwera,Isolation,"Guarded, 3PT",Corner 3,0,0 David Okwera > ISO > Right > Early Jumper > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,3:42,Javante McCoy,P&R Ball Handler,"Open, 3PT",Top 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Takes Early Jump Shot > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,4:16,Javante McCoy,Other,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Hand Off > From Stationary > Top > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,4:52,Sukhmail Mathon,Cut,To basket,Paint,0,41 Sukhmail Mathon > Cut > Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,5:49,Gael Bonilla,Spot Up,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,6:49,David Okwera,Offensive Rebounds (Put Backs),To basket,Paint,1,0 David Okwera > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,6:59,Gael Bonilla,Transition,To basket,Paint,0,2 Gael Bonilla > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,7:42,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,7:42,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,8:56,UIrich Chomche,P&R Roll Man,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,8:56,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,9:19,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Spot-Up > Drives Straight > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,9:27,UIrich Chomche,Cut,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > Cut > Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,4,,Aleksandar Stoimenov,Other,"Dribble jumper, 3PT",Top 3,0,3 Aleksandar Stoimenov > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,4,0:54,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,4,1:39,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,4,2:16,Gael Bonilla,Transition,To basket,Paint,0,2 Gael Bonilla > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,4,3:13,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,4,5:27,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,4,5:29,Gael Bonilla,P&R Ball Handler,To basket,Paint,0,2 Gael Bonilla > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,4,5:49,Konstantin Toshkov,Isolation,"Dribble jumper, 3PT",Top 3,0,22 Konstantin Toshkov > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,4,8:06,Javante McCoy,Other,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > Hand Off > From Dribble > Right > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-27,Manresa@Balkan,4,9:19,Gael Bonilla,Spot Up,To basket,Paint,1,2 Gael Bonilla > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,3,1:12,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,3,1:38,Aleksandar Stoimenov,Transition,"Guarded, 3PT",Corner 3,0,3 Aleksandar Stoimenov > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,3,2:09,Konstantin Toshkov,Isolation,"Dribble jumper, 3PT",Corner 3,0,22 Konstantin Toshkov > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,3,2:37,Javante McCoy,Spot Up,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,3,3:19,Javante McCoy,Transition,"Open, 3PT",Wing 3,0,13 Javante McCoy > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,3,3:53,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-27,Manresa@Balkan,3,4:40,Aleksandar Stoimenov,Transition,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > Transition > Ballhandler > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,4:56,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,3,5:05,Javante McCoy,Offensive Rebounds (Put Backs),To basket,Paint,0,13 Javante McCoy > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,5:08,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,6:35,Sukhmail Mathon,Cut,To basket,Paint,0,41 Sukhmail Mathon > Cut > Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,7:04,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,7:52,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Left Wing > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-27,Manresa@Balkan,3,8:10,David Okwera,Cut,To basket,Paint,0,0 David Okwera > Cut > Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,3,8:57,Javante McCoy,Spot Up,"Dribble jumper, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,3,9:36,Sukhmail Mathon,Other,To basket,Paint,0,41 Sukhmail Mathon > Post-Up > Left Block > Right Shoulder > No Dribble Move > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,0:05,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,1:09,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,1,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,2,1:32,Javante McCoy,P&R Ball Handler,To basket,Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,2:08,Alex Ducas,Transition,To basket,Paint,1,8 Alex Ducas > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,2,2:25,Javante McCoy,Cut,To basket,Paint,0,10 Pavlin Ivanov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Cut > Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,2:59,Javante McCoy,Spot Up,"Guarded, 3PT",Top 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,2,3:46,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,2,4:39,Javante McCoy,Spot Up,"Open, 3PT",Top 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,2,4:45,Alex Ducas,Transition,"Open, 3PT",Corner 3,0,8 Alex Ducas > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,2,5:33,Gael Bonilla,Cut,To basket,Paint,1,2 Gael Bonilla > Cut > Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,2,6:04,Gael Bonilla,Spot Up,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,2,6:48,Alex Ducas,Transition,"Open, 3PT",Wing 3,1,8 Alex Ducas > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,2,7:07,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,0,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,7:08,Alex Ducas,Spot Up,To basket,Mid-range,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,2,8:27,Javante McCoy,Spot Up,"Dribble jumper, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,2,9:10,Gael Bonilla,Transition,To basket,Paint,1,2 Gael Bonilla > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,1,0:11,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,0:54,Gael Bonilla,Spot Up,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,1,1:20,Aleksandar Stoimenov,Isolation,To basket,Paint,0,3 Aleksandar Stoimenov > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,1:42,Javante McCoy,Transition,To basket,Paint,0,13 Javante McCoy > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,2:08,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,2:49,Javante McCoy,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,1,13 Javante McCoy > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-10-27,Manresa@Balkan,1,2:52,Gael Bonilla,Offensive Rebounds (Put Backs),To basket,Paint,0,2 Gael Bonilla > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,2:54,Gael Bonilla,Transition,To basket,Mid-range,0,2 Gael Bonilla > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,3:27,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,3:53,David Okwera,Transition,To basket,Paint,0,0 David Okwera > Transition > First Middle > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,4:43,Javante McCoy,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,1,5:55,David Okwera,Spot Up,"Open, 3PT",Corner 3,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-27,Manresa@Balkan,1,6:29,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-27,Manresa@Balkan,1,6:57,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-27,Manresa@Balkan,1,7:53,Konstantin Toshkov,Other,"Dribble jumper, mid-range",Mid-range,0,22 Konstantin Toshkov > Hand Off > From Dribble > Top > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,8:21,Javante McCoy,Spot Up,To basket,Paint,0,13 Javante McCoy > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-27,Manresa@Balkan,1,8:30,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Manresa@Balkan,1,9:10,Javante McCoy,Isolation,To basket,Paint,1,13 Javante McCoy > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,0:40,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,0,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,0:42,Aleksandar Stoimenov,Isolation,To basket,Paint,0,3 Aleksandar Stoimenov > ISO > Right > Drives Left > To Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,1:16,Pavlin Ivanov,Transition,"Guarded, 3PT",Wing 3,0,10 Pavlin Ivanov > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,4,1:43,UIrich Chomche,Offensive Rebounds (Put Backs),Put-back attempt,Paint,0,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,1:45,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,4,2:43,Pavlin Ivanov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,10 Pavlin Ivanov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,4,3:44,UIrich Chomche,P&R Roll Man,To basket,Mid-range,1,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,5:00,Konstantin Toshkov,Spot Up,"Open, 3PT",Wing 3,0,22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,4,6:00,Aleksandar Stoimenov,Isolation,"Dribble jumper, 3PT",Top 3,0,3 Aleksandar Stoimenov > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,4,7:52,UIrich Chomche,Cut,To basket,Paint,1,14 UIrich Chomche > Cut > Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,4,8:26,Nikolay Grozev,Spot Up,"Guarded, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,3,0:26,Aleksandar Stoimenov,Cut,To basket,Paint,1,3 Aleksandar Stoimenov > Cut > Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,1:24,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,2:06,Gael Bonilla,Transition,To basket,Paint,1,2 Gael Bonilla > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,2:49,Aleksandar Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,3 Aleksandar Stoimenov > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,2:58,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,3,3:31,Gael Bonilla,P&R Roll Man,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,5:43,Nikolay Grozev,Transition,To basket,Paint,1,33 Nikolay Grozev > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,6:04,UIrich Chomche,Cut,To basket,Paint,0,14 UIrich Chomche > Cut > Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,6:37,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,7:15,Aleksandar Stoimenov,Transition,To basket,Mid-range,1,3 Aleksandar Stoimenov > Transition > Trailer > To Basket > Make 2 Pts Foul > 0 Pts
+2026-10-20,Lietkabelis@Balkan,3,7:54,Gael Bonilla,Transition,To basket,Paint,1,2 Gael Bonilla > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,8:45,Konstantin Toshkov,P&R Ball Handler,To basket,Mid-range,1,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,3,9:01,Aleksandar Stoimenov,Isolation,"Dribble jumper, 3PT",Top 3,0,3 Aleksandar Stoimenov > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,3,9:35,Nikolay Grozev,Spot Up,To basket,Mid-range,1,2 Gael Bonilla > Post-Up > Left Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,0:19,UIrich Chomche,Other,To basket,Paint,1,14 UIrich Chomche > Post-Up > Flash Middle > Post Pin > No Dribble Move > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,0:30,Konstantin Toshkov,Spot Up,To basket,Paint,0,22 Konstantin Toshkov > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,0:57,Pavlin Ivanov,Spot Up,"Guarded, 3PT",Wing 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-20,Lietkabelis@Balkan,2,1:44,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,2:13,Aleksandar Stoimenov,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,2:47,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-20,Lietkabelis@Balkan,2,3:56,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,4:27,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,4:48,Martin Sotirov,Other,"Dribble jumper, mid-range",Mid-range,0,44 Martin Sotirov > Hand Off > From Stationary > Top > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,6:27,Martin Sotirov,Spot Up,"Dribble jumper, mid-range",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,6:56,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,7:32,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,0,10 Pavlin Ivanov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,2,8:41,Sukhmail Mathon,Other,Other,Mid-range,0,41 Sukhmail Mathon > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,2,8:54,Alex Ducas,Spot Up,"Guarded, 3PT",Wing 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,2,9:40,Pavlin Ivanov,Other,"Dribble jumper, short (<17 ft)",Mid-range,1,10 Pavlin Ivanov > Hand Off > From Dribble > Top > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,0:16,Dimitar Dimitrov,Spot Up,"Open, 3PT",Top 3,0,34 Dimitar Dimitrov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,1,1:36,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,22 Konstantin Toshkov > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,2:08,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,0,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,1,3:35,Gael Bonilla,Transition,To basket,Paint,0,2 Gael Bonilla > Transition > Trailer > To Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,4:14,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,5:05,Alex Ducas,Offensive Rebounds (Put Backs),To basket,Paint,1,8 Alex Ducas > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,5:09,Alex Ducas,Transition,To basket,Paint,0,8 Alex Ducas > Transition > First Middle > To Basket > Miss 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,5:34,Aleksandar Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,6:12,Gael Bonilla,Spot Up,"Open, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Gael Bonilla > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,1,7:28,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Top 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-20,Lietkabelis@Balkan,1,8:12,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-20,Lietkabelis@Balkan,1,8:53,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,5,,Martin Sotirov,Transition,"Guarded, 3PT",Wing 3,0,44 Martin Sotirov > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,5,,Sukhmail Mathon,P&R Roll Man,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > Drives Right > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,5,1:12,Sukhmail Mathon,P&R Roll Man,"Guarded, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,5,1:41,Alex Ducas,Spot Up,"Guarded, 3PT",Wing 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,5,2:21,Martin Sotirov,Spot Up,"Guarded, 3PT",Wing 3,0,44 Martin Sotirov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,5,3:29,Sukhmail Mathon,P&R Roll Man,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Slips the Pick > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,5,3:59,Pavlin Ivanov,Spot Up,"Dribble jumper, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,5,4:39,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,0:38,Sukhmail Mathon,P&R Roll Man,To basket,Paint,1,10 Pavlin Ivanov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,0:38,Pavlin Ivanov,Off Screen,"Guarded, 3PT",Corner 3,0,10 Pavlin Ivanov > Off Screen > To Shooter's Left > Flare > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,0:50,Konstantin Toshkov,P&R Ball Handler,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,1:32,Pavlin Ivanov,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,10 Pavlin Ivanov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,2:04,Martin Sotirov,Isolation,To basket,Paint,0,44 Martin Sotirov > ISO > Right > Drives Right > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,2:29,Sukhmail Mathon,Other,Hook,Paint,0,41 Sukhmail Mathon > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,3:23,Konstantin Toshkov,Other,"Dribble jumper, 3PT",Top 3,1,22 Konstantin Toshkov > Hand Off > From Dribble > Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,3:57,Martin Sotirov,Spot Up,"Guarded, 3PT",Wing 3,0,10 Pavlin Ivanov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,4:29,Martin Sotirov,Transition,"Open, 3PT",Corner 3,1,44 Martin Sotirov > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,4:58,Pavlin Ivanov,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,1,10 Pavlin Ivanov > ISO > Top > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,5:39,Pavlin Ivanov,Cut,To basket,Paint,1,10 Pavlin Ivanov > Cut > Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,7:01,David Okwera,Spot Up,"Open, 3PT",Wing 3,1,0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,7:26,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,4,7:49,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Wing 3,1,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,4,9:14,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,0:27,Sukhmail Mathon,P&R Roll Man,To basket,Paint,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Slips the Pick > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,1:50,Darnell Edge,Transition,To basket,Paint,0,1 Darnell Edge > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,2:16,David Okwera,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,0 David Okwera > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,3,2:55,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,3,5:15,David Okwera,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,5:26,Pavlin Ivanov,Spot Up,"Guarded, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,3,6:49,Sukhmail Mathon,P&R Roll Man,To basket,Paint,1,10 Pavlin Ivanov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,7:05,Darnell Edge,Other,"Dribble jumper, mid-range",Mid-range,0,1 Darnell Edge > Hand Off > From Dribble > Top > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,8:17,David Okwera,Spot Up,To basket,Mid-range,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,8:35,Nikolay Grozev,Transition,To basket,Paint,1,33 Nikolay Grozev > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,9:25,Aleksandar Stoimenov,Spot Up,"Dribble jumper, 3PT",Top 3,0,1 Darnell Edge > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,3,9:25,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Split > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,3,9:44,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Corner 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,,Darnell Edge,Isolation,"Dribble jumper, mid-range",Mid-range,0,1 Darnell Edge > ISO > Top > Early Jumper > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,0:45,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Top 3,0,3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,1:52,Darnell Edge,P&R Ball Handler,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,2:18,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,3:25,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,4:12,Alex Ducas,Other,"Guarded, 3PT",Wing 3,0,8 Alex Ducas > Hand Off > From Dribble > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,4:46,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,5:22,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Corner 3,1,1 Darnell Edge > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,5:52,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Corner 3,0,1 Darnell Edge > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,6:06,Pavlin Ivanov,Spot Up,"Guarded, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,7:17,Nikolay Grozev,Cut,To basket,Paint,1,10 Pavlin Ivanov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Cut > Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,7:52,Pavlin Ivanov,Off Screen,"Open, 3PT",Corner 3,1,10 Pavlin Ivanov > Off Screen > To Shooter's Left > Flare > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,8:36,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,2,8:49,Konstantin Toshkov,Isolation,To basket,Mid-range,0,22 Konstantin Toshkov > ISO > Top > Drives Left > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,2,9:33,Nikolay Grozev,Spot Up,"Open, 3PT",Corner 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,,UIrich Chomche,P&R Roll Man,To basket,Paint,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,1:07,Alex Ducas,Off Screen,"Open, 3PT",Wing 3,0,8 Alex Ducas > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,1:08,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,,Pavlin Ivanov,Other,"Dribble jumper, 3PT",Wing 3,0,10 Pavlin Ivanov > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,2:07,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,2:55,Darnell Edge,Other,"Dribble jumper, short (<17 ft)",Mid-range,1,1 Darnell Edge > Hand Off > From Dribble > Top > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,3:03,David Okwera,Spot Up,"Open, 3PT",Wing 3,0,0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,3:48,Nikolay Grozev,Other,To basket,Paint,0,33 Nikolay Grozev > Hand Off > From Dribble > Right > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,4:16,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,5:25,Darnell Edge,Transition,To basket,Paint,1,1 Darnell Edge > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,5:41,Darnell Edge,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,,Aleksandar Stoimenov,Other,"Dribble jumper, 3PT",Wing 3,0,3 Aleksandar Stoimenov > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,6:32,Nikolay Grozev,Offensive Rebounds (Put Backs),To basket,Paint,0,33 Nikolay Grozev > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,6:35,Nikolay Grozev,Spot Up,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Nikolay Grozev > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,7:16,Sukhmail Mathon,P&R Roll Man,"Open, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Slips the Pick > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-13,Balkan@Roma SPQR,1,7:51,Nikolay Grozev,Spot Up,To basket,Paint,1,33 Nikolay Grozev > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,8:29,Sukhmail Mathon,Cut,Other,Paint,0,41 Sukhmail Mathon > Cut > Screen > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,9:59,Aleksandar Stoimenov,P&R Ball Handler,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-13,Balkan@Roma SPQR,1,9:59,Aleksandar Stoimenov,Transition,To basket,Paint,1,3 Aleksandar Stoimenov > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,0:39,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,1:12,Konstantin Toshkov,Other,"Open, 3PT",Wing 3,0,22 Konstantin Toshkov > Hand Off > From Stationary > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,1:40,Martin Sotirov,Spot Up,"Open, 3PT",Wing 3,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,2:14,Aleksandar Stoimenov,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,2:47,Pavlin Ivanov,Spot Up,"Open, 3PT",Corner 3,1,10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,4:01,Aleksandar Stoimenov,Isolation,To basket,Paint,1,3 Aleksandar Stoimenov > ISO > Left > Drives Right > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,5:10,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,5:26,Martin Sotirov,Spot Up,"Open, 3PT",Corner 3,1,44 Martin Sotirov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,5:38,Darnell Edge,P&R Ball Handler,To basket,Paint,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,6:14,Konstantin Toshkov,Transition,To basket,Paint,1,22 Konstantin Toshkov > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,7:14,UIrich Chomche,P&R Roll Man,To basket,Paint,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,7:57,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,4,8:34,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,8:37,Darnell Edge,Cut,To basket,Paint,0,1 Darnell Edge > Cut > Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,9:34,Pavlin Ivanov,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,0,10 Pavlin Ivanov > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,4,9:37,Martin Sotirov,Spot Up,"Dribble jumper, 3PT",Wing 3,0,10 Pavlin Ivanov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,0:29,Darnell Edge,Cut,To basket,Paint,1,1 Darnell Edge > Cut > Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,1:03,UIrich Chomche,P&R Roll Man,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 UIrich Chomche > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,1:21,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,1:56,Martin Sotirov,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,1,44 Martin Sotirov > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,2:39,Alex Ducas,Spot Up,"Open, 3PT",Wing 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,3:47,Darnell Edge,Spot Up,"Dribble jumper, mid-range",Mid-range,0,10 Pavlin Ivanov > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,4:36,Alex Ducas,Spot Up,"Guarded, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,5:25,UIrich Chomche,Other,Hook,Paint,0,14 UIrich Chomche > Post-Up > Flash Middle > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,5:58,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,6:34,UIrich Chomche,Offensive Rebounds (Put Backs),To basket,Paint,1,14 UIrich Chomche > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,6:37,Martin Sotirov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,1 Darnell Edge > P&R Ball Handler > Right P&R > Baseline > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,7:17,Aleksandar Stoimenov,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,3 Aleksandar Stoimenov > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,7:52,Pavlin Ivanov,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,10 Pavlin Ivanov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,8:21,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,1 Darnell Edge > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,3,8:41,Sukhmail Mathon,P&R Roll Man,To basket,Paint,0,1 Darnell Edge > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 41 Sukhmail Mathon > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,3,9:22,Aleksandar Stoimenov,Spot Up,"Open, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,1:22,Darnell Edge,P&R Ball Handler,To basket,Paint,0,1 Darnell Edge > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,1:53,Yura Melikyan,P&R Roll Man,To basket,Paint,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 77 Yura Melikyan > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,2:47,Pavlin Ivanov,Spot Up,"Guarded, 3PT",Wing 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,3:39,Konstantin Toshkov,Spot Up,"Guarded, 3PT",Wing 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,4:21,Yura Melikyan,Offensive Rebounds (Put Backs),To basket,Paint,1,77 Yura Melikyan > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,4:23,Aleksandar Stoimenov,Isolation,To basket,Paint,0,3 Aleksandar Stoimenov > ISO > Left > Drives Right > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,5:02,Darnell Edge,Other,To basket,Paint,0,1 Darnell Edge > Hand Off > From Dribble > Right > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,5:33,David Okwera,Spot Up,"Open, 3PT",Corner 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,6:09,Pavlin Ivanov,Spot Up,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Pavlin Ivanov > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,7:02,Sukhmail Mathon,Offensive Rebounds (Put Backs),Put-back attempt,Paint,0,41 Sukhmail Mathon > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,7:06,Sukhmail Mathon,Other,Other,Mid-range,0,41 Sukhmail Mathon > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,7:37,Darnell Edge,Cut,To basket,Paint,0,3 Aleksandar Stoimenov > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Cut > Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,8:18,Aleksandar Stoimenov,Transition,To basket,Paint,0,3 Aleksandar Stoimenov > Transition > Trailer > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,2,8:57,Konstantin Toshkov,Spot Up,"Open, 3PT",Corner 3,0,22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,2,9:19,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,22 Konstantin Toshkov > ISO > Right > Drives Right > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,1,0:46,Yura Melikyan,P&R Roll Man,To basket,Paint,1,10 Pavlin Ivanov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 77 Yura Melikyan > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,1:18,Pavlin Ivanov,Other,"Guarded, 3PT",Wing 3,0,10 Pavlin Ivanov > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,1,1:59,Konstantin Toshkov,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-07,Bahcesehir@Balkan,1,2:28,David Okwera,Spot Up,To basket,Paint,0,0 David Okwera > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,3:11,Darnell Edge,Other,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > Hand Off > From Stationary > Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,1,3:47,Konstantin Toshkov,Transition,To basket,Paint,0,22 Konstantin Toshkov > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,5:30,Konstantin Toshkov,Transition,To basket,Paint,1,22 Konstantin Toshkov > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,5:49,Sukhmail Mathon,Spot Up,To basket,Paint,1,41 Sukhmail Mathon > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,6:23,Aleksandar Stoimenov,Isolation,"Dribble jumper, 3PT",Top 3,0,3 Aleksandar Stoimenov > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-07,Bahcesehir@Balkan,1,7:20,Darnell Edge,Spot Up,"Dribble jumper, short (<17 ft)",Paint,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,7:50,Sukhmail Mathon,Offensive Rebounds (Put Backs),To basket,Paint,0,41 Sukhmail Mathon > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,7:52,Javante McCoy,Cut,To basket,Paint,0,13 Javante McCoy > Cut > Basket > Miss 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,8:30,Aleksandar Stoimenov,Other,To basket,Paint,1,3 Aleksandar Stoimenov > Hand Off > From Dribble > Right > To Basket > Make 2 Pts
+2026-10-07,Bahcesehir@Balkan,1,9:36,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,4,0:03,Aleksandar Stoimenov,Transition,To basket,Paint,0,3 Aleksandar Stoimenov > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,4,0:32,Yura Melikyan,Offensive Rebounds (Put Backs),To basket,Paint,0,77 Yura Melikyan > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,4,0:58,Javante McCoy,Transition,To basket,Mid-range,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,1:19,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,1:49,Darnell Edge,Spot Up,"Open, 3PT",Wing 3,0,0 David Okwera > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,4,2:07,Javante McCoy,Cut,To basket,Paint,1,13 Javante McCoy > Cut > Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,2:36,David Okwera,Cut,To basket,Paint,1,0 David Okwera > Cut > Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,3:14,Martin Sotirov,Spot Up,"Guarded, 3PT",Corner 3,0,13 Javante McCoy > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 44 Martin Sotirov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,4,3:52,Yura Melikyan,P&R Roll Man,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 77 Yura Melikyan > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,4:23,Javante McCoy,Other,"Guarded, 3PT",Top 3,1,13 Javante McCoy > Hand Off > From Dribble > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,4,5:20,Darnell Edge,Spot Up,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > ISO > Left > Drives Right > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,5:51,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,6:23,Javante McCoy,Isolation,To basket,Paint,1,13 Javante McCoy > ISO > Right > Drives Left > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,4,6:55,David Okwera,P&R Roll Man,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > P&R Roll Man > Slips the Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-30,Balkan@Ulm,4,7:03,Darnell Edge,Spot Up,"Guarded, 3PT",Corner 3,0,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,4,7:39,David Okwera,P&R Ball Handler,To basket,Paint,1,0 David Okwera > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-09-30,Balkan@Ulm,4,8:13,Javante McCoy,Off Screen,"Dribble jumper, mid-range",Mid-range,1,13 Javante McCoy > Off Screen > To Shooter's Right > Straight > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,1:23,Darnell Edge,Cut,Other,Mid-range,1,3 Aleksandar Stoimenov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Cut > Flash > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,1:54,Aleksandar Stoimenov,Spot Up,To basket,Mid-range,0,3 Aleksandar Stoimenov > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,3,2:21,David Okwera,Spot Up,"Guarded, 3PT",Corner 3,0,0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,3,3:04,Aleksandar Stoimenov,Isolation,"Dribble jumper, 3PT",Top 3,1,3 Aleksandar Stoimenov > ISO > Top > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,3,3:24,David Okwera,Spot Up,To basket,Paint,0,0 David Okwera > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,3,3:57,Darnell Edge,P&R Ball Handler,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts Foul > 0 Pts
+2026-09-30,Balkan@Ulm,3,4:37,Aleksandar Stoimenov,Spot Up,To basket,Paint,0,3 Aleksandar Stoimenov > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,3,4:56,Yura Melkian,P&R Roll Man,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 77 Yura Melkian > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,5:26,Javante McCoy,Transition,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Transition > Left Wing > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,6:28,Javante McCoy,Spot Up,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Javante McCoy > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,6:57,Darnell Edge,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,1 Darnell Edge > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-09-30,Balkan@Ulm,3,7:36,David Okwera,Spot Up,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,3,8:55,UIrich Chomche,Other,Hook,Paint,0,14 UIrich Chomche > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-09-30,Balkan@Ulm,3,9:05,Javante McCoy,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,3,9:39,Darnell Edge,Spot Up,"Dribble jumper, mid-range",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > Drives Straight > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-09-30,Balkan@Ulm,2,,David Okwera,Spot Up,"Guarded, 3PT",Wing 3,0,0 David Okwera > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,0:46,Darnell Edge,Transition,To basket,Paint,1,1 Darnell Edge > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,1:14,Darnell Edge,Spot Up,"Dribble jumper, mid-range",Mid-range,1,1 Darnell Edge > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,1:43,David Okwera,P&R Roll Man,"Open, 3PT",Top 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,2:07,David Okwera,Spot Up,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,2:43,David Okwera,Spot Up,"Open, 3PT",Top 3,0,0 David Okwera > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,2:46,Alex Ducas,Spot Up,"Guarded, 3PT",Corner 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,2:51,Javante McCoy,Cut,To basket,Paint,0,13 Javante McCoy > Cut > Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,2,3:18,Javante McCoy,Spot Up,"Guarded, 3PT",Wing 3,0,13 Javante McCoy > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,3:22,Ivan Spirov,Spot Up,"Guarded, 3PT",Corner 3,0,8 Alex Ducas > ISO > Right > Drives Left > Defense Commits > Ball Delivered > 91 Ivan Spirov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,4:18,Darnell Edge,Spot Up,To basket,Mid-range,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Darnell Edge > Spot-Up > Drives Straight > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,4:37,David Okwera,Isolation,"Dribble jumper, 3PT",Top 3,0,0 David Okwera > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,5:05,Alex Ducas,Spot Up,"Open, 3PT",Corner 3,0,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,2,5:41,Darnell Edge,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,2,6:09,David Okwera,P&R Roll Man,To basket,Paint,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,6:43,Javante McCoy,P&R Ball Handler,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,7:09,David Okwera,P&R Roll Man,"Open, 3PT",Wing 3,1,1 Darnell Edge > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 0 David Okwera > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,2,7:55,David Okwera,Other,Other,Mid-range,0,0 David Okwera > Post-Up > Left Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-09-30,Balkan@Ulm,2,8:27,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,2,9:18,Konstantin Toshkov,Cut,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Cut > Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,1,,UIrich Chomche,Other,"Dribble jumper, short (<17 ft)",Mid-range,0,14 UIrich Chomche > No Play Type > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-30,Balkan@Ulm,1,0:10,Javante McCoy,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > ISO > Top > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-30,Balkan@Ulm,1,0:46,Konstantin Toshkov,Spot Up,"Guarded, 3PT",Wing 3,0,13 Javante McCoy > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 22 Konstantin Toshkov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,1,1:09,Aleksandar Stoimenov,Spot Up,"Guarded, 3PT",Corner 3,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Aleksandar Stoimenov > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,1,1:48,Javante McCoy,Transition,To basket,Paint,1,13 Javante McCoy > Transition > Right Wing > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,1,2:11,Javante McCoy,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,13 Javante McCoy > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-09-30,Balkan@Ulm,1,2:50,Ivan Alipiev,P&R Roll Man,"Open, 3PT",Top 3,1,22 Konstantin Toshkov > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 35 Ivan Alipiev > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,1,3:21,Alex Ducas,Spot Up,"Open, 3PT",Corner 3,0,8 Alex Ducas > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,1,,Javante McCoy,Other,To basket,Paint,1,13 Javante McCoy > No Play Type > To Basket > Make 2 Pts
+2026-09-30,Balkan@Ulm,1,5:06,Ivan Alipiev,Spot Up,"Guarded, 3PT",Wing 3,0,22 Konstantin Toshkov > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 35 Ivan Alipiev > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,1,5:29,Javante McCoy,P&R Ball Handler,To basket,Mid-range,0,13 Javante McCoy > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-09-30,Balkan@Ulm,1,6:18,Ivan Alipiev,Cut,To basket,Paint,1,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 35 Ivan Alipiev > Cut > Basket > Make 2 Pts Foul > 1 Pts
+2026-09-30,Balkan@Ulm,1,7:32,Darnell Edge,Isolation,"Dribble jumper, 3PT",Top 3,0,1 Darnell Edge > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-30,Balkan@Ulm,1,8:14,Alex Ducas,Spot Up,"Guarded, 3PT",Corner 3,1,8 Alex Ducas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-30,Balkan@Ulm,1,8:44,David Okwera,Spot Up,"Dribble jumper, short (<17 ft)",Paint,1,0 David Okwera > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-09-30,Balkan@Ulm,1,9:19,Alex Ducas,Spot Up,"Dribble jumper, mid-range",Mid-range,0,8 Alex Ducas > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-09-30,Balkan@Ulm,1,9:25,Javante McCoy,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,13 Javante McCoy > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts

@@ -1,0 +1,138 @@
+player,dimension,category,fgm,fga
+Battle,play_type,Spot Up,25,56
+Battle,play_type,Off Screen,12,25
+Battle,play_type,Transition,13,25
+Battle,play_type,P&R Ball Handler,8,23
+Battle,play_type,Other,3,10
+Battle,play_type,P&R Roll Man,1,7
+Battle,play_type,Cut,4,5
+Battle,play_type,Isolation,1,3
+Battle,play_type,Offensive Rebounds (Put Backs),2,5
+Battle,shot_location,Paint,27,41
+Battle,shot_location,Corner 3,5,19
+Battle,shot_location,Mid-range,15,33
+Battle,shot_location,Top 3,7,18
+Battle,shot_location,Wing 3,15,48
+Bendzius,play_type,Spot Up,11,36
+Bendzius,play_type,P&R Roll Man,2,6
+Bendzius,play_type,Other,1,5
+Bendzius,play_type,Offensive Rebounds (Put Backs),2,3
+Bendzius,play_type,Cut,0,1
+Bendzius,play_type,Off Screen,1,1
+Bendzius,shot_location,Corner 3,5,14
+Bendzius,shot_location,Wing 3,6,15
+Bendzius,shot_location,Paint,6,16
+Bendzius,shot_location,Top 3,0,5
+Bendzius,shot_location,Mid-range,0,2
+Bucarelli,play_type,P&R Ball Handler,8,25
+Bucarelli,play_type,Spot Up,7,22
+Bucarelli,play_type,Isolation,4,8
+Bucarelli,play_type,Transition,0,2
+Bucarelli,play_type,Other,1,3
+Bucarelli,play_type,Cut,2,3
+Bucarelli,play_type,Off Screen,0,1
+Bucarelli,shot_location,Paint,7,15
+Bucarelli,shot_location,Mid-range,4,16
+Bucarelli,shot_location,Top 3,3,11
+Bucarelli,shot_location,Corner 3,2,6
+Bucarelli,shot_location,Wing 3,6,16
+Calzavara,play_type,P&R Ball Handler,14,38
+Calzavara,play_type,Spot Up,7,15
+Calzavara,play_type,Isolation,7,12
+Calzavara,play_type,Transition,5,7
+Calzavara,play_type,Other,0,5
+Calzavara,play_type,Off Screen,1,5
+Calzavara,play_type,Offensive Rebounds (Put Backs),1,3
+Calzavara,play_type,Cut,1,1
+Calzavara,play_type,P&R Roll Man,0,1
+Calzavara,shot_location,Paint,23,47
+Calzavara,shot_location,Top 3,2,11
+Calzavara,shot_location,Wing 3,8,20
+Calzavara,shot_location,Mid-range,3,6
+Calzavara,shot_location,Corner 3,0,3
+Cavallero,play_type,Spot Up,7,14
+Cavallero,play_type,Transition,1,2
+Cavallero,play_type,Off Screen,2,4
+Cavallero,play_type,P&R Roll Man,1,2
+Cavallero,play_type,Cut,1,1
+Cavallero,play_type,Other,0,1
+Cavallero,play_type,Offensive Rebounds (Put Backs),0,2
+Cavallero,shot_location,Paint,6,8
+Cavallero,shot_location,Mid-range,2,5
+Cavallero,shot_location,Corner 3,2,8
+Cavallero,shot_location,Wing 3,2,4
+Cavallero,shot_location,Top 3,0,1
+Grassi,play_type,Other,0,1
+Grassi,shot_location,Top 3,0,1
+McGlynn,play_type,P&R Roll Man,11,20
+McGlynn,play_type,Other,4,16
+McGlynn,play_type,Cut,9,14
+McGlynn,play_type,Offensive Rebounds (Put Backs),3,8
+McGlynn,play_type,Spot Up,1,4
+McGlynn,play_type,Transition,2,3
+McGlynn,shot_location,Paint,28,53
+McGlynn,shot_location,Mid-range,1,7
+McGlynn,shot_location,Top 3,1,4
+McGlynn,shot_location,Wing 3,0,1
+Minchev,play_type,Spot Up,1,2
+Minchev,play_type,Transition,1,1
+Minchev,play_type,P&R Roll Man,2,2
+Minchev,play_type,Cut,1,2
+Minchev,play_type,Other,1,1
+Minchev,play_type,Offensive Rebounds (Put Backs),0,1
+Minchev,shot_location,Paint,5,7
+Minchev,shot_location,Corner 3,0,1
+Minchev,shot_location,Mid-range,1,1
+Mobio,play_type,Spot Up,12,31
+Mobio,play_type,Transition,5,11
+Mobio,play_type,Cut,4,6
+Mobio,play_type,Other,1,4
+Mobio,play_type,Offensive Rebounds (Put Backs),2,4
+Mobio,play_type,P&R Roll Man,1,3
+Mobio,play_type,Isolation,1,1
+Mobio,play_type,Off Screen,0,1
+Mobio,shot_location,Paint,13,18
+Mobio,shot_location,Corner 3,5,14
+Mobio,shot_location,Mid-range,6,17
+Mobio,shot_location,Wing 3,2,9
+Mobio,shot_location,Top 3,0,3
+Sisko,play_type,P&R Ball Handler,9,19
+Sisko,play_type,Spot Up,2,8
+Sisko,play_type,Transition,6,6
+Sisko,play_type,Isolation,2,6
+Sisko,play_type,Other,4,5
+Sisko,play_type,Cut,3,3
+Sisko,play_type,Offensive Rebounds (Put Backs),1,2
+Sisko,shot_location,Wing 3,1,6
+Sisko,shot_location,Paint,17,26
+Sisko,shot_location,Mid-range,7,9
+Sisko,shot_location,Top 3,2,7
+Sisko,shot_location,Corner 3,0,1
+Spencer,play_type,P&R Roll Man,9,15
+Spencer,play_type,Offensive Rebounds (Put Backs),11,14
+Spencer,play_type,Cut,7,10
+Spencer,play_type,Other,1,1
+Spencer,shot_location,Paint,28,39
+Spencer,shot_location,Mid-range,0,1
+Stjepanovic,play_type,Transition,0,2
+Stjepanovic,play_type,Spot Up,0,2
+Stjepanovic,play_type,P&R Ball Handler,0,1
+Stjepanovic,play_type,Isolation,1,1
+Stjepanovic,play_type,Off Screen,0,1
+Stjepanovic,shot_location,Paint,1,4
+Stjepanovic,shot_location,Corner 3,0,2
+Stjepanovic,shot_location,Top 3,0,1
+Valentine,play_type,P&R Ball Handler,9,30
+Valentine,play_type,Spot Up,14,33
+Valentine,play_type,Transition,5,19
+Valentine,play_type,Off Screen,4,14
+Valentine,play_type,Other,3,11
+Valentine,play_type,Isolation,1,5
+Valentine,play_type,Offensive Rebounds (Put Backs),3,4
+Valentine,play_type,P&R Roll Man,1,3
+Valentine,play_type,Cut,2,2
+Valentine,shot_location,Wing 3,14,46
+Valentine,shot_location,Paint,10,24
+Valentine,shot_location,Corner 3,7,15
+Valentine,shot_location,Mid-range,5,9
+Valentine,shot_location,Top 3,6,27

@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Udine",
+    "abbr": "APU",
+    "team_id": "54457df0300969b132fd0dc1"
+  },
+  "competition": "Serie A",
+  "game": "Serie A round 12, away, Sat 19 Dec 2026",
+  "game_short": "Serie A, Sat 19 Dec",
+  "game_date": "2026-12-19",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "14 Dec 2026",
+  "author": "Giulia Martini"
+}
