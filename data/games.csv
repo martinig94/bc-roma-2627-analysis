@@ -71,7 +71,7 @@ game_id,championship_id,competition,year,round,round_name,phase_id,match_datetim
 25437,602,,2026,10,10° Giornata,1,2026-12-06T17:00:00.000+01:00,2,1760,UNA Hotels Reggio Emilia,1762,Maxima Roma,89,90,,,,,,,,,,,PalaBigi,Reggio nell'Emilia,,Priftis Dimitris,Cotelli Matteo,2026-12-06T18:57:47.903+01:00
 25438,602,,2026,10,10° Giornata,1,2026-12-06T16:00:00.000+01:00,2,1765,Acqua S.Bernardo Cantù,1766,Openjobmetis Varese,86,91,,,,,,,,,,,PalaDesio,Desio,,Brotto Pierluigi,Kastritis Ioannis,2026-12-06T17:57:29.519+01:00
 25439,602,,2026,10,10° Giornata,1,2026-12-06T19:00:00.000+01:00,2,1771,APU Old Wild West Udine,1767,Pallacanestro Trieste,81,70,,,,,,,,,,,PalaCarnera Credifriuli,Udine,,Vertemati Adriano,Taccetti Francesco,2026-12-06T20:45:51.816+01:00
-25440,602,,2026,11,11° Giornata,1,2026-12-13T18:15:00.000+01:00,2,1750,Virtus Costa Bologna,1771,APU Old Wild West Udine,90,78,,,,,,,,,,,Unipol Hall,Bologna,,Mumbru Alex,Vertemati Adriano,2026-12-13T20:07:47.093+01:00
+25440,602,,2026,11,11° Giornata,1,2026-12-13T18:15:00.000+01:00,2,1750,Virtus Costa Bologna,1771,APU Old Wild West Udine,90,78,,,,,,,,,,,Unipol Hall,Bologna,,Mumbru Alex,Vertemati Adriano,2026-12-14T11:07:45.303+01:00
 25441,602,,2026,11,11° Giornata,1,2026-12-12T20:30:00.000+01:00,2,1761,BC Roma,1772,Napoli Basketball,69,79,,,,,,,,,,,Palazzetto dello Sport,Roma,2950,Magro Alessandro,Repesa Jasmin,2026-12-13T08:27:20.436+01:00
 25442,602,,2026,11,11° Giornata,1,2026-12-12T20:30:00.000+01:00,2,1769,Tezenis Verona,1765,Acqua S.Bernardo Cantù,81,76,,,,,,,,,,,Pala MAGIS,Verona,,Ramagli Alessandro,Brotto Pierluigi,2026-12-12T22:36:40.683+01:00
 25443,602,,2026,11,11° Giornata,1,2026-12-13T12:00:00.000+01:00,2,1751,Armani Olimpia Milano,1760,UNA Hotels Reggio Emilia,79,64,,,,,,,,,,,Unipol Forum,Assago,5869,Banchi Luca,Priftis Dimitris,2026-12-13T14:14:07.463+01:00
@@ -84,7 +84,7 @@ game_id,championship_id,competition,year,round,round_name,phase_id,match_datetim
 25450,602,,2026,12,12° Giornata,,2026-12-20T16:00:00.000+01:00,0,1753,Umana Reyer Venezia,1751,Armani Olimpia Milano,0,0,,,,,,,,,,,Palasport Taliercio,Venezia,,,,2026-11-10T09:10:49.916+01:00
 25451,602,,2026,12,12° Giornata,,2026-12-19T17:00:00.000+01:00,0,1772,Napoli Basketball,1766,Openjobmetis Varese,0,0,,,,,,,,,,,Alcott Arena,Napoli,,,,2026-11-03T12:10:24.401+01:00
 25452,602,,2026,12,12° Giornata,,2026-12-20T12:00:00.000+01:00,0,1762,Maxima Roma,1767,Pallacanestro Trieste,0,0,,,,,,,,,,,Palazzetto dello Sport,Roma,,,,2026-12-04T18:29:07.636+01:00
-25453,602,,2026,12,12° Giornata,,2026-12-20T19:30:00.000+01:00,0,1760,UNA Hotels Reggio Emilia,1750,Virtus Costa Bologna,0,0,,,,,,,,,,,PalaBigi,Reggio nell'Emilia,,,,2026-11-02T09:50:36.426+01:00
+25453,602,,2026,12,12° Giornata,,2026-12-20T19:30:00.000+01:00,0,1760,UNA Hotels Reggio Emilia,1750,Virtus Costa Bologna,0,0,,,,,,,,,,,PalaBigi,Reggio nell'Emilia,,,,2026-12-14T15:40:37.658+01:00
 25454,602,,2026,12,12° Giornata,,2026-12-19T20:30:00.000+01:00,0,1765,Acqua S.Bernardo Cantù,1763,Dolomiti Energia Trentino,0,0,,,,,,,,,,,PalaDesio,Desio,,,,2026-12-04T17:28:42.830+01:00
 25455,602,,2026,12,12° Giornata,,2026-12-19T20:00:00.000+01:00,0,1771,APU Old Wild West Udine,1761,BC Roma,0,0,,,,,,,,,,,PalaCarnera Credifriuli,Udine,,,,2026-11-02T09:53:31.376+01:00
 25456,602,,2026,13,13° Giornata,,2026-12-26T20:00:00.000+01:00,0,1750,Virtus Costa Bologna,1752,Bertram Derthona Tortona,0,0,,,,,,,,,,,Unipol Hall,Bologna,,,,2026-12-11T12:05:52.522+01:00

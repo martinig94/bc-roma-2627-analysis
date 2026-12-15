@@ -14,13 +14,13 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1765,Acqua S.Bernardo Cantù,2534,Erick,Green,32,-,1992-05-09,Inglewood,USA,,,2026-11-15,2027-06-30,x94UpNGgsTmTS5FZWAHA6ExG
 2026,1765,Acqua S.Bernardo Cantù,9072,Matteo,Molteni,36,-,2008-01-19,Cantù,ITA,,,2026-10-25,2027-06-30,
 2026,1765,Acqua S.Bernardo Cantù,9109,Federico,Bagordo,36,-,2009-10-08,Trieste,ITA,,,2026-07-01,2027-06-30,
-2026,1771,APU Old Wild West Udine,9069,Igor,Stjepanovic,1,-,2008-06-10,,,,,2026-11-15,2027-06-30,
+2026,1771,APU Old Wild West Udine,9069,Igor,Stjepanovic,1,-,2008-06-10,,SVN,188,,2026-11-15,2027-06-30,
 2026,1771,APU Old Wild West Udine,6189,Joseph,Mobio,3,Ala,1998-05-26,Tivoli,ITA,199,94,2026-07-01,2027-06-30,yECJAdc65HMQgYPcg8qnN2e8
 2026,1771,APU Old Wild West Udine,6653,Skylar,Spencer,6,Centro,1994-07-11,Inglewood,USA,205,107,2026-07-01,2027-06-30,G9g2q5JSxRAhUAQrejPufRDV
 2026,1771,APU Old Wild West Udine,9358,Zan,Sisko,11,Playmaker,1997-06-29,Lubiana,SVN,191,84,2026-07-01,2027-06-30,ocWYP6U3286abaoyWDdscDBd
 2026,1771,APU Old Wild West Udine,9057,Alessandro,Pavan,15,-,2008-01-02,Treviso,ITA,201,106,2026-07-01,2027-06-30,XoxCb7U8UC9EuqCVLNJhc1R7
 2026,1771,APU Old Wild West Udine,9196,Mak,Bjedov,18,-,2008-07-26,,ITA,,,2026-07-01,2027-06-30,
-2026,1771,APU Old Wild West Udine,9199,Alessandro,Giannino,18,-,2008-06-20,Udine,,,,2026-11-15,2027-06-30,
+2026,1771,APU Old Wild West Udine,9199,Alessandro,Giannino,18,-,2008-06-20,Udine,ITA,,,2026-11-15,2027-06-30,
 2026,1771,APU Old Wild West Udine,821,Lorenzo,Bucarelli,21,Guardia,1998-03-06,Firenze,ITA,198,93,2026-07-01,2027-06-30,W4L2HziW63chvWFuKWZ29aCh
 2026,1771,APU Old Wild West Udine,425,Eimantas,Bendzius,22,Ala,1990-04-23,Klaipeda,LTU,207,102,2026-07-01,2027-06-30,zYhMyR6geJRhsSQ6uPijcVEo
 2026,1771,APU Old Wild West Udine,9302,Raequan,Battle,24,Ala,2001-02-19,Marysville,USA,196,85,2026-07-01,2027-06-30,zWATznYyWedF69cVMWUzkjsh
@@ -61,7 +61,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1761,BC Roma,9436,Kelly,Olynyk,22,Centro,1991-04-19,Toronto,CAN,213,109,2026-07-01,2027-06-30,6jzL6kQjJbcoX59xHCo77nJu
 2026,1761,BC Roma,3710,Andrea,Mezzanotte,24,Ala,1998-04-08,Ponte San Pietro,ITA,207,98,2026-07-01,2027-06-30,s5RKkwDtNUmRNJNazMdMAiA9
 2026,1761,BC Roma,9383,Mike,Iuzzolino,33,Guardia,2002-01-01,Pittsburgh,USA,185,81,2026-07-01,2027-06-30,hv1d9NioB2oHDzjXLkyFxUEz
-2026,1752,Bertram Derthona Tortona,7429,Christian,Vital,1,Playmaker,1997-03-21,Queens Village,,191,90,2026-11-15,2027-06-30,c9NCAMjpGi12rQESeRmUZs6Y
+2026,1752,Bertram Derthona Tortona,7429,Christian,Vital,1,Playmaker,1997-03-21,Queens Village,USA,191,90,2026-11-15,2027-06-30,c9NCAMjpGi12rQESeRmUZs6Y
 2026,1752,Bertram Derthona Tortona,7048,Prentiss,Hubb,3,Play/Guardia,1999-03-19,Upper Marlboro,USA,190,80,2026-07-01,2027-06-30,zu5vpuhH1T7Lzr4hQAB5hDvu
 2026,1752,Bertram Derthona Tortona,7431,Justin,Gorham,4,Ala,1998-08-06,Columbia,USA,201,102,2026-07-01,2027-06-30,v3SESWf5Yj8ncKKyhBWE4PAL
 2026,1752,Bertram Derthona Tortona,4268,Andrea,Pecchia,6,Ala,1997-11-16,Segrate,ITA,197,90,2026-07-01,2027-06-30,FPkGAtkTXqkP4wGMzemxFJx8
@@ -78,7 +78,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1763,Dolomiti Energia Trentino,9330,Darius,Brown,0,Playmaker,1999-07-28,Pasadena,USA,188,88,2026-07-01,2027-06-30,kC9Wxt6qoaNJKfwksDWshs9M
 2026,1763,Dolomiti Energia Trentino,9329,Charles,Brown,4,Ala,1997-02-02,Philadelphia,USA,198,86,2026-07-01,2027-06-30,4t8U5uPzSKpYj1Wxynp6teNx
 2026,1763,Dolomiti Energia Trentino,439,Alessandro,Bertini,5,Guardia/Ala,2002-12-26,Brescia,ITA,194,93,2026-07-01,2027-06-30,5Nah8ve2kQC8mmHS3cJBmKJ4
-2026,1763,Dolomiti Energia Trentino,9462,Leon,Buratti,6,-,,,,,,2026-11-15,2027-06-30,
+2026,1763,Dolomiti Energia Trentino,9462,Leon,Buratti,6,-,,,ITA,,,2026-11-15,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7279,Cheickh,Niang,7,Ala,2008-09-16,Lecco,ITA,196,94,2026-07-01,2027-06-30,YW5pxWatG5mPHgTnn9NGaXS6
 2026,1763,Dolomiti Energia Trentino,9328,Quincy,Olivari,8,Guardia,2001-05-27,Atlanta,USA,190,91,2026-07-01,2027-06-30,M541NkCeXQSFq755sjdB8UQ4
 2026,1763,Dolomiti Energia Trentino,7674,Cosimo,Flauto,9,-,2009-01-01,Firenze,ITA,,,2026-07-01,2027-06-30,
@@ -87,11 +87,11 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1763,Dolomiti Energia Trentino,7118,Vittorio,Triggiani,12,-,2008-08-03,Roma,ITA,,,2026-11-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7599,Antonio,Barra,12,-,2008-06-04,Torino,ITA,,,2026-07-01,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7600,Giulio,Vergnaghi,12,-,2008-04-08,Cuneo,ITA,,,2026-07-01,2027-06-30,
-2026,1763,Dolomiti Energia Trentino,9174,Markuss,Jahovics,12,-,2010-02-17,Riga,,,,2026-12-06,2027-06-30,
+2026,1763,Dolomiti Energia Trentino,9174,Markuss,Jahovics,12,-,2010-02-17,Riga,LVA,,,2026-12-06,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,9442,Talel,Fezzani,12,-,2009-08-26,Rovereto,ITA,,,2026-07-01,2027-06-30,
-2026,1763,Dolomiti Energia Trentino,9465,Andrea,Maggiorini,12,-,,,,,,2026-11-21,2027-06-30,
+2026,1763,Dolomiti Energia Trentino,9465,Andrea,Maggiorini,12,-,2010-03-28,Busto Arsizio,ITA,,,2026-11-21,2027-06-30,
 2026,1763,Dolomiti Energia Trentino,7449,Selom,Mawugbe,21,Centro,1998-07-20,Los Angeles,USA,207,105,2026-07-01,2027-06-30,45fNixmyUEpLVD31pKpUZVt1
-2026,1763,Dolomiti Energia Trentino,9628,Jaylin,Henderson,23,-,2002-06-14,Wichita,,,,2026-12-12,2027-06-30,PmMJdJH5RMAfSHsCTk9eBRCh
+2026,1763,Dolomiti Energia Trentino,9628,Jaylin,Henderson,23,-,2002-06-14,Wichita,USA,,,2026-12-12,2027-06-30,PmMJdJH5RMAfSHsCTk9eBRCh
 2026,1763,Dolomiti Energia Trentino,9327,Isaiah,Bigelow,24,Ala,2000-01-05,Greensboro,USA,201,95,2026-07-01,2027-06-30,YTGi3N6SkKHUz96bGzHbQ4q3
 2026,1763,Dolomiti Energia Trentino,378,Jordan,Bayehe,26,Centro,1999-10-16,Yaoundè,ITA,204,100,2026-07-01,2027-06-30,DYCLbGWxcn1tYAGcwAnkwiDR
 2026,1763,Dolomiti Energia Trentino,9431,Mansour,Bayo,29,-,2009-02-08,,GMB,,,2026-07-01,2027-06-30,
@@ -107,25 +107,25 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1768,Longobardi Scafati Basket,1142,Marco,Ceron,11,Guardia,1992-06-16,Mirano,ITA,196,82,2026-07-01,2027-06-30,nWUf1LiPtU1bx9VYfGqdEEnH
 2026,1768,Longobardi Scafati Basket,9347,Mezie,Offurum,13,Ala,2000-05-21,Rockville,USA,203,104,2026-07-01,2027-06-30,ohg3i7fsnbjfn2bxk34zmxoj
 2026,1768,Longobardi Scafati Basket,7319,Rodney,McGruder,17,Guardia,1991-05-21,Landover,USA,193,93,2026-07-01,2027-06-30,DNwTKRPoB9o42pZsF2yfib7K
-2026,1768,Longobardi Scafati Basket,3135,Tommaso,Laquintana,24,-,1995-07-07,Monopoli,,,,2026-12-12,2027-06-30,JyKe7r1dsHQCztJoKEj9Vp3C
+2026,1768,Longobardi Scafati Basket,3135,Tommaso,Laquintana,24,-,1995-07-07,Monopoli,ITA,,,2026-12-12,2027-06-30,JyKe7r1dsHQCztJoKEj9Vp3C
 2026,1768,Longobardi Scafati Basket,3526,Bruno,Mascolo,33,Playmaker,1996-08-04,Castellamare di Stabia,ITA,186,85,2026-07-01,2027-06-30,QLjP8Un3io8Jk3N7T6qDej3s
 2026,1768,Longobardi Scafati Basket,9346,Brandon,Johnson,88,Ala/Centro,2002-01-15,Raleigh,USA,203,95,2026-07-01,2027-06-30,SWHeJp6DE4dxgtob8NQUQp4u
 2026,1768,Longobardi Scafati Basket,9452,Mehdy,Ngouama,00,Guardia,1995-07-06,Blanc-Mesnil,FRA,188,79,2026-11-05,2027-06-30,iRsZPXpHfj1vXvFGVHsGNzam
-2026,1762,Maxima Roma,9631,Daron,Russel,1,-,1988-05-06,Filadelfia,,,,2026-12-13,2027-06-30,
+2026,1762,Maxima Roma,9631,Daron,Russel,1,-,1988-05-06,Filadelfia,ROU,180,92,2026-12-13,2027-06-30,
 2026,1762,Maxima Roma,536,Miro,Bilan,2,Centro,1989-07-21,Sibenik,HRV,213,122,2026-07-01,2027-06-30,hDPEL1tCrwey3d1PLzMFJ7pJ
 2026,1762,Maxima Roma,9374,Aaron,Holiday,3,Playmaker,1996-09-30,Louisiana,USA,183,84,2026-07-01,2027-06-30,EBP9bcXDmn54Y74mwZBhj6ba
-2026,1762,Maxima Roma,9391,Hunter,Tyson,4,Ala,2000-06-13,Monroe,USA,203,,2026-07-01,2027-06-30,xMchXDeSHe8s8TeR5CWUUDuc
+2026,1762,Maxima Roma,9391,Hunter,Tyson,4,Ala,2000-06-13,Monroe,USA,203,95,2026-07-01,2027-06-30,xMchXDeSHe8s8TeR5CWUUDuc
 2026,1762,Maxima Roma,76,Mirza,Alibegovic,5,Guardia,1992-09-25,Corvallis,ITA,195,95,2026-07-01,2027-06-30,Cx9Jyg8zFa2WqE3fFHuHeupb
-2026,1762,Maxima Roma,9409,Francesco,Carnevale,8,-,2007-05-11,Castel di Sangro,ITA,,,2026-07-01,2027-06-30,BNTcyMAtVZVRX6rtLF3VYbop
+2026,1762,Maxima Roma,9409,Francesco,Carnevale,8,Guardia,2007-05-11,Castel di Sangro,ITA,192,92,2026-07-01,2027-06-30,BNTcyMAtVZVRX6rtLF3VYbop
 2026,1762,Maxima Roma,3185,Brynton,Lemar,11,Guardia,1995-01-23,San Diego,USA,193,88,2026-07-01,2027-06-30,SUty4qaJedfXA852a52jY8H2
-2026,1762,Maxima Roma,5764,Giovanni,Veronesi,16,Guardia/Ala,1998-03-21,Brescia,ITA,196,,2026-07-01,2027-06-30,WJkczpGbN2VkAVS1cxZXi7DK
+2026,1762,Maxima Roma,5764,Giovanni,Veronesi,16,Guardia/Ala,1998-03-21,Brescia,ITA,196,102,2026-07-01,2027-06-30,WJkczpGbN2VkAVS1cxZXi7DK
 2026,1762,Maxima Roma,9375,Xavier,Moon,17,Guardia,1995-01-02,Goodwater,USA,183,75,2026-07-01,2027-06-30,aQEXbZU2tXozY4Qb6FU73awP
-2026,1762,Maxima Roma,7222,Andrea,Bresciani,18,-,2008-01-04,Siena,ITA,,,2026-07-01,2027-06-30,
+2026,1762,Maxima Roma,7222,Andrea,Bresciani,18,Ala,2008-01-04,Siena,ITA,204,99,2026-07-01,2027-06-30,
 2026,1762,Maxima Roma,625,Federico,Bonacini,23,Guardia,1999-01-23,Sassuolo,ITA,190,83,2026-07-01,2027-06-30,y14A5pRB76KCnCRxsHHjwVe6
 2026,1762,Maxima Roma,5913,Carl,Wheatle,24,Ala,1998-03-24,Londra,ITA,200,88,2026-07-01,2027-06-30,oPM1eDGEvH9so5Xc4Q9QCiPU
 2026,1762,Maxima Roma,934,Gora,Camara,29,Centro,2001-04-12,,ITA,214,114,2026-07-01,2027-06-30,hDm4csphWSsNi5S3ZaVNNvsd
 2026,1762,Maxima Roma,9377,Matt,Ryan,32,Ala,1997-02-11,White Plains,USA,201,98,2026-07-01,2027-06-30,ugGGSVK5dNPZEPg24VWayiom
-2026,1762,Maxima Roma,774,John,Brown,00,Ala/Centro,1992-01-28,Jacksonville,USA,203,,2026-07-01,2027-06-30,D7h7dj1AAEc1ETDzdzgZozse
+2026,1762,Maxima Roma,774,John,Brown,00,Ala/Centro,1992-01-28,Jacksonville,USA,203,94,2026-07-01,2027-06-30,D7h7dj1AAEc1ETDzdzgZozse
 2026,1772,Napoli Basketball,5299,Marco,Spissu,0,Playmaker,1995-02-05,Sassari,ITA,185,80,2026-07-01,2027-06-30,BQGM9PmSuNzvFasBMXXS3RBK
 2026,1772,Napoli Basketball,9355,Zac,Seljaas,1,Ala,1997-07-11,Utah,USA,200,100,2026-07-01,2027-06-30,Nnt2W512bPLVGiwvq7LfXfHd
 2026,1772,Napoli Basketball,9356,Jeff,Dowtin,3,Playmaker,1997-05-10,Upper Marlboro,USA,191,80,2026-07-01,2027-06-30,2tDKETFHPDBqMMygdmtBgF1r
@@ -149,7 +149,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1764,Nutribullet Treviso Basket,7566,Alessandro,Manfredotti,8,Guardia,2008-12-18,Reggio Emilia,ITA,192,92,2026-07-01,2027-06-30,iVmL8fXJ5TMyc6DfCLA6NEuT
 2026,1764,Nutribullet Treviso Basket,7606,Alessandro,Vettori,10,Guardia,2008-03-16,Treviso,ITA,188,90,2026-07-01,2027-06-30,UDwVtB2MXmQLcSMhGavpBMj3
 2026,1764,Nutribullet Treviso Basket,3714,Federico,Miaschi,11,Playmaker,2000-04-26,Genova,ITA,200,90,2026-07-01,2027-06-30,Anb83njddQ88MZWvWdZ4YkJr
-2026,1764,Nutribullet Treviso Basket,9576,Nicolò,Pecere,12,-,2009-05-30,Ostuni,,,,2026-12-07,2027-06-30,
+2026,1764,Nutribullet Treviso Basket,9576,Nicolò,Pecere,12,-,2009-05-30,Ostuni,ITA,,,2026-12-07,2027-06-30,
 2026,1764,Nutribullet Treviso Basket,9042,Ike,Anigbogu,13,Centro,1998-10-16,San Diego,NGA,206,,2026-07-01,2027-06-30,eNePF3FEwau1vBLPUFtEfEBM
 2026,1764,Nutribullet Treviso Basket,9332,Gregorio,Allinei,19,Guardia/Ala,2004-04-21,Firenze,ITA,194,90,2026-07-01,2027-06-30,vcEjLiSLXW6H3CKuNg66TVYJ
 2026,1764,Nutribullet Treviso Basket,7607,Antonio,Iaquinta,24,-,2008-06-27,Merano,ITA,,,2026-07-01,2027-06-30,
@@ -168,8 +168,8 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1766,Openjobmetis Varese,7428,Nate,Renfro,15,Centro,1996-12-11,Tucson,USA,203,93,2026-07-01,2027-06-30,eJuFYGHN3zB332C9CxptzLo2
 2026,1766,Openjobmetis Varese,7014,Ismael,Kamagate,17,Centro,2001-01-17,Parigi,FRA,211,100,2026-07-01,2027-06-30,LEit4KTfrYneexx3nS1AgwtF
 2026,1766,Openjobmetis Varese,7626,Robert,Kangur,19,Guardia,2009-04-16,,EST,,,2026-07-01,2027-06-30,SyL6ab1vjsZRSZSMNFPQXukC
-2026,1766,Openjobmetis Varese,9097,Samuele,Somaini,20,-,2010-08-10,Varese,,,,2026-12-06,2027-06-30,
-2026,1766,Openjobmetis Varese,9605,Simone,Ulvini,21,-,2010-04-01,Varese,,,,2026-12-13,2027-06-30,
+2026,1766,Openjobmetis Varese,9097,Samuele,Somaini,20,-,2010-08-10,Varese,ITA,,,2026-12-06,2027-06-30,
+2026,1766,Openjobmetis Varese,9605,Simone,Ulvini,21,-,2010-04-01,Varese,ITA,,,2026-12-13,2027-06-30,
 2026,1766,Openjobmetis Varese,9335,Isaiah,Roby,22,Ala,1998-02-03,Dixon,USA,203,104,2026-07-01,2027-06-30,p9jAuQ2uJXojNuXug92Ryvig
 2026,1766,Openjobmetis Varese,3155,Maximilian,Ladurner,34,Centro,2001-12-06,Merano,ITA,207,104,2026-07-01,2027-06-30,qGSQ7PxXzzzwKUxv6A4RXpbC
 2026,1766,Openjobmetis Varese,2790,Iris,Ikangi,35,Ala,1994-02-21,Voghera,ITA,200,88,2026-07-01,2027-06-30,QJduXmQxJ8Y3B7ysxBqYZ3xk
