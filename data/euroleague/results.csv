@@ -159,3 +159,10 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 158,16,2026-12-11,VIR,Virtus Bologna,100,TEL,Maccabi Rapyd Tel Aviv,87,True
 159,16,2026-12-11,PAR,Partizan Mozzart Bet Belgrade,83,BAR,Fc Barcelona,76,True
 160,16,2026-12-11,PAN,Panathinaikos Aktor Athens,83,OLY,Olympiacos Piraeus,76,True
+161,17,2026-12-15,TEL,Maccabi Rapyd Tel Aviv,77,ZAL,Zalgiris Kaunas,93,True
+162,17,2026-12-15,PAM,Valencia Basket,94,DUB,Dubai Basketball,77,True
+163,17,2026-12-15,VIR,Virtus Bologna,96,ASV,Ldlc Asvel Villeurbanne,83,True
+164,17,2026-12-15,ULK,Fenerbahce Tarfin Istanbul,75,HTA,Hapoel Ibi Tel Aviv,65,True
+165,17,2026-12-15,PRS,Paris Basketball,64,OLY,Olympiacos Piraeus,71,True
+166,17,2026-12-15,MAD,Real Madrid,99,MUN,Fc Bayern Munich,100,True
+169,17,2026-12-15,IST,Anadolu Efes Istanbul,89,PAR,Partizan Mozzart Bet Belgrade,76,True
