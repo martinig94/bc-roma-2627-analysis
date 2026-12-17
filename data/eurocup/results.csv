@@ -143,9 +143,19 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 142,9,2026-12-08,BAH,Bahcesehir College Istanbul,108,BLK,Balkan Botevgrad,68,True
 143,9,2026-12-09,ULM,Ratiopharm Ulm,91,MAN,Kids&Us Manresa,73,True
 144,9,2026-12-08,PAO,Paok Thessaloniki,92,BOS,Bosna Bh Telecom Sarajevo,71,True
+145,10,2026-12-16,JER,Hapoel Midtown Jerusalem,96,BGS,Recoletas Salud San Pablo Burgos,79,True
+146,10,2026-12-16,LJU,Cedevita Olimpija Ljubljana,76,RIG,Riga Zelli,48,True
 147,10,2026-12-15,RTK,Rostock Seawolves,99,LEM,Le Mans Sarthe Basket,97,True
 148,10,2026-12-15,TRT,Baglietto Derthona Tortona,86,ARI,Aris Thessaloniki,104,True
+149,10,2026-12-16,MRO,Maxima Roma,80,TNF,La Laguna Tenerife,85,True
+150,10,2026-12-16,TTK,Turk Telekom Ankara,97,VNC,Umana Reyer Venice,100,True
+151,10,2026-12-16,CLU,U-Bt Cluj-Napoca,110,SIA,Siauliai Basketball,98,True
 152,10,2026-12-15,FRA,Skyliners Frankfurt,88,LLI,London Lions,89,True
 153,10,2026-12-15,NAP,Napoli Basketball,77,WRO,Slask Wroclaw,75,True
+154,10,2026-12-16,BUD,Buducnost Voli Podgorica,103,BUR,Tofas Bursa,90,True
+155,10,2026-12-16,BOU,Cosea Jl Bourg-En-Bresse,91,KLA,Neptunas Klaipeda,84,True
+156,10,2026-12-16,NIN,Niners Chemnitz,123,TRN,Dolomiti Energia Trento,129,True
+157,10,2026-12-16,PAO,Paok Thessaloniki,88,LKB,Lietkabelis Panevezys,78,True
+158,10,2026-12-16,BOS,Bosna Bh Telecom Sarajevo,84,ULM,Ratiopharm Ulm,91,True
 159,10,2026-12-15,MAN,Kids&Us Manresa,65,BAH,Bahcesehir College Istanbul,77,True
 160,10,2026-12-15,BLK,Balkan Botevgrad,57,BCR,BC Roma,79,True
