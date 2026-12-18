@@ -1,0 +1,101 @@
+player,play_type,shot_type,fga,fgm
+Agbo,Spot Up,"Guarded, 3PT",9,3
+Agbo,Spot Up,"Open, 3PT",9,6
+Agbo,Spot Up,"Dribble jumper, 3PT",3,0
+Agbo,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Agbo,Transition,"Open, 3PT",5,0
+Agbo,Transition,"Guarded, 3PT",3,1
+Agbo,Transition,To basket,1,1
+Allen,Cut,To basket,9,7
+Allen,Cut,Other,1,0
+Allen,Other,To basket,5,2
+Allen,Other,"Guarded, 3PT",1,0
+Allen,Other,Other,1,1
+Allen,Other,"Dribble jumper, 3PT",1,1
+Allen,P&R Ball Handler,To basket,9,3
+Allen,P&R Ball Handler,"Dribble jumper, short (<17 ft)",6,2
+Allen,P&R Ball Handler,"Dribble jumper, 3PT",4,2
+Allen,P&R Ball Handler,"Dribble jumper, mid-range",1,1
+Allen,Spot Up,"Open, 3PT",8,1
+Allen,Spot Up,"Dribble jumper, 3PT",3,2
+Allen,Spot Up,"Dribble jumper, short (<17 ft)",3,0
+Allen,Spot Up,To basket,2,1
+Allen,Spot Up,"Guarded, 3PT",2,1
+Allen,Transition,To basket,10,9
+Allen,Transition,"Open, 3PT",4,4
+Allen,Transition,"Dribble jumper, 3PT",3,0
+Allen,Transition,"Dribble jumper, mid-range",1,0
+Allen,Transition,"Guarded, 3PT",1,1
+Bassas,P&R Ball Handler,"Dribble jumper, 3PT",6,5
+Bassas,P&R Ball Handler,To basket,2,1
+Bassas,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Bassas,Spot Up,"Guarded, 3PT",7,1
+Bassas,Spot Up,"Open, 3PT",4,1
+Bassas,Spot Up,"Dribble jumper, 3PT",4,1
+Bassas,Spot Up,To basket,1,1
+Benitez,P&R Ball Handler,"Dribble jumper, short (<17 ft)",10,4
+Benitez,P&R Ball Handler,To basket,10,7
+Benitez,P&R Ball Handler,"Dribble jumper, mid-range",4,1
+Benitez,P&R Ball Handler,"Dribble jumper, 3PT",3,0
+Benitez,Spot Up,"Dribble jumper, short (<17 ft)",5,2
+Benitez,Spot Up,"Open, 3PT",4,1
+Benitez,Spot Up,To basket,4,2
+Benitez,Spot Up,"Guarded, 3PT",3,2
+Benitez,Spot Up,"Open, mid-range",2,2
+Benitez,Spot Up,"Dribble jumper, mid-range",1,1
+Benitez,Transition,"Open, 3PT",3,2
+Benitez,Transition,To basket,3,1
+Benitez,Transition,"Dribble jumper, 3PT",1,1
+Benitez,Transition,"Open, short (<17 ft)",1,0
+Benitez,Transition,"Dribble jumper, short (<17 ft)",1,0
+Kolenda,P&R Ball Handler,To basket,11,4
+Kolenda,P&R Ball Handler,"Dribble jumper, 3PT",2,1
+Kolenda,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Kolenda,Spot Up,"Guarded, 3PT",10,0
+Kolenda,Spot Up,"Open, 3PT",5,2
+Kolenda,Spot Up,To basket,2,1
+Mobley,Spot Up,"Open, 3PT",5,1
+Mobley,Spot Up,To basket,3,0
+Mobley,Spot Up,"Guarded, 3PT",2,0
+Notae,Off Screen,"Open, 3PT",5,1
+Notae,Off Screen,"Guarded, 3PT",1,0
+Notae,Off Screen,"Open, short (<17 ft)",1,1
+Notae,Off Screen,To basket,1,1
+Notae,Other,"Dribble jumper, 3PT",4,1
+Notae,Other,To basket,3,3
+Notae,Other,"Guarded, 3PT",3,0
+Notae,Other,"Dribble jumper, short (<17 ft)",3,1
+Notae,P&R Ball Handler,To basket,13,6
+Notae,P&R Ball Handler,"Dribble jumper, 3PT",11,2
+Notae,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,0
+Notae,P&R Ball Handler,"Open, 3PT",1,0
+Notae,Spot Up,"Open, 3PT",11,5
+Notae,Spot Up,"Guarded, 3PT",10,3
+Notae,Spot Up,To basket,5,3
+Notae,Spot Up,"Dribble jumper, 3PT",4,1
+Notae,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Notae,Transition,To basket,12,7
+Notae,Transition,"Open, 3PT",4,3
+Notae,Transition,"Guarded, 3PT",1,1
+Notae,Transition,"Dribble jumper, 3PT",1,0
+Ongenda,Cut,To basket,15,8
+Ongenda,Cut,Other,2,2
+Ongenda,Offensive Rebounds (Put Backs),To basket,9,7
+Ongenda,P&R Roll Man,To basket,14,9
+Ongenda,P&R Roll Man,"Open, mid-range",1,0
+Ongenda,Transition,To basket,10,9
+Oriola,P&R Roll Man,To basket,13,9
+Oriola,P&R Roll Man,"Open, 3PT",5,2
+Oriola,P&R Roll Man,"Guarded, 3PT",2,1
+Scuka,Spot Up,"Guarded, 3PT",5,2
+Scuka,Spot Up,"Open, 3PT",3,0
+Scuka,Spot Up,"Guarded, mid-range",1,0
+Vila,Spot Up,"Open, 3PT",6,2
+Vila,Spot Up,"Guarded, 3PT",6,2
+Vila,Spot Up,To basket,3,2
+Vila,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Vila,Spot Up,"Dribble jumper, 3PT",1,0
+Vila,Transition,"Open, 3PT",7,2
+Vila,Transition,"Guarded, 3PT",2,0
+Vila,Transition,"Dribble jumper, short (<17 ft)",1,1
+Vila,Transition,To basket,1,1

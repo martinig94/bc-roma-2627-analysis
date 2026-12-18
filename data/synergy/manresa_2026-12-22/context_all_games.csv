@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Manresa,offense,PPP,0.93,22
+Manresa,offense,Possessions/game,92.6,22
+Manresa,offense,eFG%,52.2,22
+Manresa,offense,TO%,16.6,22
+Manresa,offense,%FT,13.2,22
+Manresa,offense,Score%,43.2,22
+Manresa,offense,FG%,45.4,22
+Manresa,defense,PPP,0.991,22
+Manresa,defense,Possessions/game,91.9,22
+Manresa,defense,eFG%,54.6,22
+Manresa,defense,TO%,16.6,22
+Manresa,defense,%FT,14.5,22
+Manresa,defense,Score%,45.9,22
+Manresa,defense,FG%,48.1,22
+BC Roma,offense,PPP,1.001,21
+BC Roma,offense,Possessions/game,90.5,21
+BC Roma,offense,eFG%,55.5,21
+BC Roma,offense,TO%,16.4,21
+BC Roma,offense,%FT,12.3,21
+BC Roma,offense,Score%,44.8,21
+BC Roma,offense,FG%,47.6,21
+BC Roma,defense,PPP,1.011,21
+BC Roma,defense,Possessions/game,91.9,21
+BC Roma,defense,eFG%,54.3,21
+BC Roma,defense,TO%,13.7,21
+BC Roma,defense,%FT,13.8,21
+BC Roma,defense,Score%,45.6,21
+BC Roma,defense,FG%,46.5,21

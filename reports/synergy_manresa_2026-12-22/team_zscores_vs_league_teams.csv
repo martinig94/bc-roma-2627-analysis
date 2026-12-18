@@ -1,0 +1,49 @@
+team,side,metric,value,league_mean,league_sd,z_better_is_higher,basis
+BC Roma,offense,PPP,1.001,0.958,0.06,0.707,all_games
+BC Roma,offense,eFG%,55.5,52.828,3.445,0.776,all_games
+BC Roma,offense,TO%,16.4,15.625,1.571,-0.493,all_games
+BC Roma,offense,%FT,12.3,13.163,1.452,-0.594,all_games
+BC Roma,offense,Score%,44.8,43.712,2.603,0.418,all_games
+BC Roma,offense,FG%,47.6,45.891,2.975,0.575,all_games
+Manresa,offense,PPP,0.93,0.958,0.06,-0.474,all_games
+Manresa,offense,eFG%,52.2,52.828,3.445,-0.182,all_games
+Manresa,offense,TO%,16.6,15.625,1.571,-0.62,all_games
+Manresa,offense,%FT,13.2,13.163,1.452,0.026,all_games
+Manresa,offense,Score%,43.2,43.712,2.603,-0.197,all_games
+Manresa,offense,FG%,45.4,45.891,2.975,-0.165,all_games
+BC Roma,defense,PPP,1.011,0.959,0.049,-1.062,all_games
+BC Roma,defense,eFG%,54.3,52.825,2.536,-0.582,all_games
+BC Roma,defense,TO%,13.7,15.641,2.119,-0.916,all_games
+BC Roma,defense,%FT,13.8,13.156,1.28,-0.503,all_games
+BC Roma,defense,Score%,45.6,43.709,2.13,-0.888,all_games
+BC Roma,defense,FG%,46.5,45.869,2.366,-0.267,all_games
+Manresa,defense,PPP,0.991,0.959,0.049,-0.656,all_games
+Manresa,defense,eFG%,54.6,52.825,2.536,-0.7,all_games
+Manresa,defense,TO%,16.6,15.641,2.119,0.453,all_games
+Manresa,defense,%FT,14.5,13.156,1.28,-1.05,all_games
+Manresa,defense,Score%,45.9,43.709,2.13,-1.028,all_games
+Manresa,defense,FG%,48.1,45.869,2.366,-0.943,all_games
+BC Roma,offense,PPP,0.941,0.958,0.06,-0.291,competition_only
+BC Roma,offense,eFG%,52.9,52.828,3.445,0.021,competition_only
+BC Roma,offense,TO%,19.3,15.625,1.571,-2.339,competition_only
+BC Roma,offense,%FT,13.8,13.163,1.452,0.439,competition_only
+BC Roma,offense,Score%,42.6,43.712,2.603,-0.427,competition_only
+BC Roma,offense,FG%,45.8,45.891,2.975,-0.03,competition_only
+Manresa,offense,PPP,0.921,0.958,0.06,-0.623,competition_only
+Manresa,offense,eFG%,52.0,52.828,3.445,-0.24,competition_only
+Manresa,offense,TO%,17.1,15.625,1.571,-0.939,competition_only
+Manresa,offense,%FT,12.7,13.163,1.452,-0.319,competition_only
+Manresa,offense,Score%,42.3,43.712,2.603,-0.543,competition_only
+Manresa,offense,FG%,45.3,45.891,2.975,-0.199,competition_only
+BC Roma,defense,PPP,0.955,0.959,0.049,0.074,competition_only
+BC Roma,defense,eFG%,51.7,52.825,2.536,0.444,competition_only
+BC Roma,defense,TO%,14.3,15.641,2.119,-0.633,competition_only
+BC Roma,defense,%FT,12.0,13.156,1.28,0.903,competition_only
+BC Roma,defense,Score%,43.7,43.709,2.13,0.004,competition_only
+BC Roma,defense,FG%,45.1,45.869,2.366,0.325,competition_only
+Manresa,defense,PPP,0.949,0.959,0.049,0.195,competition_only
+Manresa,defense,eFG%,54.9,52.825,2.536,-0.818,competition_only
+Manresa,defense,TO%,19.4,15.641,2.119,1.774,competition_only
+Manresa,defense,%FT,12.8,13.156,1.28,0.278,competition_only
+Manresa,defense,Score%,43.9,43.709,2.13,-0.089,competition_only
+Manresa,defense,FG%,48.5,45.869,2.366,-1.112,competition_only

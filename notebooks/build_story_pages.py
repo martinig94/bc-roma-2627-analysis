@@ -1,4 +1,4 @@
-"""Write the story pages of Lietkabelis (9 Dec), Napoli (12 Dec), Balkan (15 Dec) and Udine (19 Dec) from the layout of the Trento page.
+"""Write the story pages of Lietkabelis (9 Dec), Napoli (12 Dec), Balkan (15 Dec), Udine (19 Dec) and Manresa (22 Dec) from the layout of the Trento page.
 
 The head (styles) and the drawing script come from weekly/games/2026-12-06/story.html; the script is made
 data-driven (league, drives, screens, numbers of games) and the texts below are written by hand from the
@@ -912,7 +912,166 @@ UDINE = {
               "possessions of 11 games: small samples.",
 }
 
-PAGES = {"2026-12-09": LIETKABELIS, "2026-12-12": NAPOLI, "2026-12-15": BALKAN, "2026-12-19": UDINE}
+MANRESA = {
+    "source": "synergy",
+    "name": "Manresa", "league": "EuroCup", "teams": 32, "league_games": 10, "games": 10, "competitions": "EuroCup",
+    "league_turnovers": 13.7, "weekday": "Tuesday",
+    "title": "Manresa: the press, the rim, one scorer",
+    "kicker": "Meet the opponent · Kids&Us Manresa · EuroCup, 22 Dec 2026, home · Synergy data only",
+    "hero": "Five wins, five losses, the last three in a row. A defense that presses more than any other and takes the ball away, an attack that "
+            "lives at the rim and on the run, and Allen back after five games out.",
+    "tiles": [("28", 0, "%", "of the possessions defended with a press, the highest share of 32"),
+              ("19.4", 1, "", "turnovers forced per 100 possessions, 2nd of 32"),
+              ("1.03", 2, "", "points allowed per pick-and-roll ball handler, last of 32")],
+    "notice": ["How fresh are these numbers",
+               "Every number comes from Synergy and stops at <strong>15 Dec 2026</strong>: 10 EuroCup games of Manresa (last one against Bahcesehir) and 10 of BC Roma (last one at Balkan).",
+               "Manresa also plays the Spanish league: those games are not in this page.",
+               "Synergy has no substitutions, no passer of each basket and no shot-clock times, so this page has no rotation by minute, no passer and scorer pairs and no shot-clock chart."],
+    "one": ("Ten games, five wins", "Fourth in the group, one win ahead of BC Roma. Four wins in a row, then three losses."),
+    "results_title": "Ten EuroCup games, five wins",
+    "results_sub": "Bars: points scored, in order of date. Gold line = points allowed.",
+    "faces": None,
+    "one_steps": [
+        step("results", "The EuroCup so far", [
+            "Manresa is <strong>5-5, fourth of the eight teams</strong> of the group. BC Roma is 4-6, fifth.",
+            "Four wins in a row from 20 Oct to 10 Nov, then three losses: PAOK, at Ulm, Bahcesehir. The last two bars are its two lowest scores: 73 and 65."]),
+        step("results", "The first game", [
+            "The fourth bar is the first leg, on 20 Oct at Manresa: <strong>Manresa won 108-88</strong>.",
+            "Its best night in attack: 1.20 points per possession, 13 threes, 26 assists. BC Roma lost the ball 24 times. Allen did not play."]),
+        step("compare", "Next to BC Roma", [
+            "<strong>Two teams with close numbers</strong>: 92.1 points per 100 possessions (26th) against 94.1 (18th); 94.9 allowed (14th) against 95.5 (17th).",
+            "Manresa scores more in the paint: 36.8 points a game (9th) against 31.2 (22nd).",
+            "Both lose the ball: Manresa 27th, BC Roma 32nd. Opponents shoot better against Manresa (27th) than against BC Roma (12th)."],
+            short="Close to BC Roma at both ends; more points in the paint, a worse percentage allowed."),
+    ],
+    "two": ("Who is on the floor", "No fixed five: 246 different fives in ten games, and a roster that keeps changing."),
+    "lineup_sub": "Synergy has no starters: these are the five players who shared the floor for most possessions in attack (35), "
+                  "from point guard to center by Synergy role. 10 games.",
+    "two_steps": [
+        step("lineup", "The most used five", [
+            "<strong>Villar, Notae, Allen, Agbo, Ongenda</strong>: 35 possessions together in attack, in ten games.",
+            "It may not be the five of Tuesday: Villar and Allen missed five games each in the middle of the season, and Notae and Agbo did not play the last one."]),
+        step("units", "Five fives", [
+            "<strong>The two most used fives outscore their opponents</strong>: +37 per 100 possessions, and +72 for Benitez, Notae, Allen, Vila, Oriola (16 possessions).",
+            "The other three are below zero. Samples of 10 to 35 possessions: a first look, not a ranking."]),
+        step("minutes", "The minutes", [
+            "<strong>Nobody plays 27 minutes.</strong> Allen 26.7, Benitez 22.6, Ongenda 21.7; then eight players between 17 and 20.",
+            "In the last game: Allen 25, Benitez 24, Kolenda, Villar and Ongenda 22."]),
+        step("minutes", "Who went out", [
+            "<strong>Notae</strong> played 7 minutes at Ulm and none against Bahcesehir. Agbo and Beaufort did not play the last game either.",
+            "Tamba has 3 minutes since 10 Nov, Minchev none. Scuka and Mobley first played in November. Check who is available."],
+            hl="Notae,Agbo,Tamba,Minchev", short="Allen, Benitez and Ongenda carry the minutes; around them the rotation changes."),
+    ],
+    "three": ("Where the points come from", "At the rim and on the move. The two most frequent plays are at the bottom of the ranking."),
+    "three_steps": [
+        step("teamshots", "Every shot of the season", ["Each dot is a Manresa shot, filled if it went in. Ten games on one floor.", "Watch the rim first."], zoom="all"),
+        step("teamshots", "Zoom in: the rim", [
+            "Four shots in ten are at the rim, made at <strong>66%</strong>: 7th of 32.",
+            "Ongenda takes 58 of them and makes 40; Oriola makes 26 of 32."],
+            zoom="rim", note="At the rim: 66%, 7th of 32"),
+        step("teamshots", "The arc", [
+            "<strong>44% of the shots are threes</strong>, the 9th highest share, and 30.6% go in: 26th.",
+            "Above the break 31.0% (23rd), in the corners 29.6% (28th). On the catch 31.2% (27th)."],
+            zoom="three", note="Threes: 44% of the shots, 30.6% made, 26th of 32"),
+        step("zones", "The whole menu", ["Five zones, one line each: how often Manresa shoots from there, and how well.",
+                                         "Only the rim is in the top ten. The mid-range is 27th, on one shot in nine."]),
+        step("offense", "The two most frequent plays", [
+            "<strong>Spot-ups end 24% of the possessions</strong> and are worth 0.80 points: 28th of 32.",
+            "The pick-and-roll ball handler is next: 19%, 0.68 points, 31st. He loses the ball on 31% of those plays, the highest rate of the 32."],
+            hl="Spot-up,P&R ball handler"),
+        step("offense", "What pays", [
+            "<strong>The fast break</strong>: 15% of the possessions, 1.20 points (14th). Cuts: 1.33 (11th), the 4th highest share.",
+            "The roll man is 10th (1.15), handoffs 7th, post-ups 5th on few plays.",
+            "And the second shot: Manresa takes 34% of its own misses, 2nd of 32."],
+            hl="Transition,Cut,P&R roll man,Handoff,Post-up"),
+        step("turnovers", "The lost balls", [
+            "<strong>24 turnovers in the last game</strong>, against Bahcesehir; fifteen or more in 4 games of 10.",
+            "Benitez and Allen lose 3.0 a game, Bassas 2.5. Per 100 possessions Manresa is 27th; BC Roma is 32nd."],
+            short="Strong at the rim, on the run and on the offensive glass; its ball handlers lose the ball."),
+    ],
+    "players": [
+        player("Allen", "The scorer", "Twenty-two points a game in six games. He missed the first leg.",
+               ["21.7 points in 27 minutes", "1.71 points per fast-break play (24 plays)", "43% from three (12 of 28) and 7.7 free throws a game"],
+               ["0.69 points per play as pick-and-roll handler, on 32 plays", "3.0 turnovers a game", "0.75 points per spot-up (20 plays)"],
+               "Drives left three times in four: 9 of 12. Back on 18 Nov after five games out: 24, 25 and 15 points since."),
+        player("Benitez", "The point guard", "Half of his plays are pick-and-rolls. 24 points in the first leg.",
+               ["4.9 assists a game, the most of the team", "1.21 points per spot-up (19 plays)", "13 of 14 on free throws"],
+               ["0.60 points per play as pick-and-roll handler, on 45 plays", "3.0 turnovers a game", "As a defender on the ball handler he allows 1.14 points per play (35 plays)"],
+               "Drives right: 11 of 15. After a ball screen he passes: 34 of the 71 shots that follow are kick-outs to a teammate, made 11 times."),
+        player("Ongenda", "The center", "Ten games of ten: cuts, rolls, put-backs and blocks.",
+               ["64% from the field (41 of 64), all twos", "1.75 points per fast-break play (12) and 1.58 per put-back (12)", "18 blocks and 20 offensive rebounds in 217 minutes"],
+               ["1.9 turnovers a game", "0.90 points per post-up (10 plays)", "The team is 3 points per 100 possessions worse with him on the floor"],
+               "58 of his 64 shots are at the rim. 20 points in the first leg."),
+        player("Oriola", "The roll man", "Eighteen minutes, eleven points, the best efficiency of the team.",
+               ["1.33 points per play, on 67 plays", "82% on two-point shots (27 of 33)", "The team is 20 points per 100 possessions better with him on the floor"],
+               ["70% on free throws (23 of 33)", "3 points in 18 minutes in the last game"],
+               "25 rolls at 1.28 points and 12 put-backs at 1.42. 19 points in the first leg."),
+        player("Notae", "The guard who shoots", "The most used player of the team. Seven minutes in the last two games.",
+               ["1.44 points per fast-break play (18 plays)", "75% at the rim (21 of 28)", "17 steals in 9 games"],
+               ["29% from three (17 of 58)", "0.59 points per play as pick-and-roll handler, on 34 plays", "2 of 12 on threes off the dribble after a ball screen"],
+               "Drives left: 7 of 10. Check if he plays: 7 minutes at Ulm, none against Bahcesehir."),
+        player("Bassas", "The second point guard", "Seventeen minutes: threes and passes.",
+               ["4.1 assists a game", "1.00 point per play as pick-and-roll handler (21 plays)", "5 of 6 on threes off the dribble after a ball screen"],
+               ["2.5 turnovers a game", "The team is 19 points per 100 possessions worse with him on the floor",
+                "As a defender on the ball handler he allows 1.43 points per play (28 plays)"],
+               "33 of his 40 shots are threes (12 made). After a ball screen 20 of the 37 shots that follow are kick-outs, made 5 times."),
+    ],
+    "next_roles": {"Kolenda": "Guard, ten games of ten", "Vila": "Forward who spots up and runs", "Agbo": "Shooting wing, out of the last game",
+                   "Beaufort": "Guard off the bench", "Villar": "Guard, back in the last two games", "Tamba": "Forward, out of the last two games"},
+    "five": ("Habits and hidden value", "Three things a box score does not show."),
+    "pnr_titles": ["Benitez: the pass first", "Notae: the three that does not fall", "Allen: the kick-out", "Bassas: pass or three"],
+    "five_steps": [
+        step("pnr-0", "After the screen: Benitez", [
+            "<strong>He passes more than he shoots.</strong> Of the 71 shots that follow his ball screens, 34 are kick-outs to a teammate: 11 made, 28 points.",
+            "When he keeps it: 7 of 10 at the rim, 5 of 14 on floaters and mid-range shots, 0 of 3 from three."]),
+        step("pnr-1", "After the screen: Notae", [
+            "<strong>Two of 12 on threes off the dribble</strong>, as frequent as his drives to the rim (6 of 13).",
+            "His kick-outs pay most of the four: 18 points on 12 shots."]),
+        step("pnr-2", "After the screen: Allen", [
+            "<strong>Fifteen kick-outs in 39 shots</strong>, made 5 times. His own drives: 3 of 9.",
+            "The pick-and-roll is his least paying play. In the open floor he is worth 1.71 points."]),
+        step("pnr-3", "After the screen: Bassas", [
+            "<strong>Twenty kick-outs in 37 shots</strong>, made only 5 times; the roll man makes 6 of 7.",
+            "He shoots the three off the dribble 6 times and makes 5. Two drives to the rim in ten games."]),
+        step("drives", "Which way they go", [
+            "<strong>Benitez goes right</strong>: 11 of his 15 drives that end with a shot.",
+            "Allen and Notae go left: 9 of 12 and 7 of 10."]),
+        step("onoff", "Who changes the team", [
+            "<strong>Oriola, Vila and Notae are on the positive side</strong>: with Oriola Manresa is +9 per 100 possessions and -10 without him.",
+            "Bassas and Kolenda are at the bottom: -16 and -12 with them, above zero without. Tamba is first, on 206 possessions. Ten games: a question for the film, not a ranking."]),
+    ],
+    "six": ("A defense that presses", "First in share of possessions with a press, second in turnovers forced. Last against the pick-and-roll ball handler."),
+    "six_steps": [
+        step("schemes", "Where it is tested", [
+            "<strong>It presses on 28% of the possessions</strong>, twice the EuroCup average (13%) and the highest share of the 32. One zone possession in ten games.",
+            "Against the press opponents score 0.93 points and lose the ball on 21% of the possessions. Late in the clock Manresa allows 0.74 (average 0.80)."]),
+        step("defense", "What is closed", [
+            "<strong>The roll man</strong>: 0.92 points each time, 3rd best. Off-screen plays are 4th, put-backs 7th, isolations 11th.",
+            "It takes the ball away: 19.4 turnovers forced per 100 possessions, 2nd of 32."],
+            hl="P&R roll man,Off screen,Put-back,Isolation"),
+        step("defense", "What is open", [
+            "<strong>The pick-and-roll ball handler</strong>: 1.03 points, the most allowed of the 32, on 23% of the possessions. He makes one shot in two.",
+            "Cuts are worth 1.44 (29th). Opponents shoot few threes, the lowest share of the 32, but make 36% (26th), and 46% when the catch is open."],
+            hl="P&R ball handler,Cut", short="It presses and takes the roll man away; the ball handler and the cutter score."),
+    ],
+    "expect": [
+        ("The ball against the press", "Manresa presses on 28% of the possessions and forces 19.4 turnovers per 100 (2nd). BC Roma loses 19.3 (32nd), and lost 24 balls in the first leg."),
+        ("The ball handler", "Manresa allows 1.03 points to the pick-and-roll ball handler (32nd). BC Roma's ball handler scores 0.90 (7th). The roll man is closed (3rd); BC Roma's is 14th."),
+        ("The cut and the rim", "Manresa allows 1.44 points per cut (29th), and 43% of the opponents' shots are at the rim (5th highest share). BC Roma's cuts are worth 1.17 (26th)."),
+        ("The open three", "Opponents make 36.0% from three against Manresa (26th), 46% when the catch is open. BC Roma takes 45% of its shots from three (7th) and makes 30.7% (25th)."),
+        ("The second shot", "Manresa takes 34% of its own misses (2nd). BC Roma takes 67% of the defensive rebounds (31st) and allows 1.40 points per put-back, the most of the 32."),
+        ("The fast break", "Manresa runs on 15% of its possessions for 1.20 points (14th); Allen alone is worth 1.71. BC Roma's transition defense allows 1.05 (4th)."),
+    ],
+    "watch": ["BC Roma's turnovers, and how many against the press.", "Points of BC Roma's pick-and-roll ball handler.",
+              "BC Roma's cuts and shots at the rim.", "BC Roma's catch-and-shoot threes: open or guarded.",
+              "Manresa's offensive rebounds and put-backs, Ongenda and Oriola first.", "Allen's fast breaks and free throws; whether Notae plays."],
+    "footer": "Tendencies, not predictions. Every number comes from the Synergy pull of 18 Dec 2026: 10 EuroCup games of Manresa and 10 of BC Roma "
+              "(both to 15 Dec). The Spanish league games of Manresa are not in the numbers. Ranks are among the 32 EuroCup teams, 1 = best. Minutes come from the "
+              "Synergy box scores, roles are Synergy's offensive roles. Pick-and-roll endings and drive directions count only possessions that end with a shot; "
+              "on/off values and fives come from the lineup possessions of 10 games: small samples.",
+}
+
+PAGES = {"2026-12-09": LIETKABELIS, "2026-12-12": NAPOLI, "2026-12-15": BALKAN, "2026-12-19": UDINE, "2026-12-22": MANRESA}
 
 
 def main(days: list[str]) -> None:

@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Manresa",
+    "abbr": "CBM",
+    "team_id": "54457df0300969b132fd0daf"
+  },
+  "competition": "EuroCup",
+  "game": "EuroCup, home, Tue 22 Dec 2026",
+  "game_short": "EuroCup, Tue 22 Dec",
+  "game_date": "2026-12-22",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "18 Dec 2026",
+  "author": "Giulia Martini"
+}
