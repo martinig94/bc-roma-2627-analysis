@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Manresa",
+    "abbr": "CBM",
+    "games": 10,
+    "games_all": 22
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 10,
+    "games_all": 21
+  },
+  "league": "EuroCup",
+  "competition": "EuroCup",
+  "league_games_each": 10,
+  "season": "2026-27",
+  "date": "18 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

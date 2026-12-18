@@ -1,0 +1,175 @@
+player,dimension,category,fgm,fga
+Agbo,play_type,Spot Up,9,22
+Agbo,play_type,Transition,2,9
+Agbo,play_type,Cut,2,4
+Agbo,play_type,Off Screen,1,4
+Agbo,play_type,Offensive Rebounds (Put Backs),1,3
+Agbo,play_type,Other,0,1
+Agbo,play_type,P&R Roll Man,0,1
+Agbo,shot_location,Paint,4,9
+Agbo,shot_location,Wing 3,10,22
+Agbo,shot_location,Top 3,1,4
+Agbo,shot_location,Corner 3,0,7
+Agbo,shot_location,Mid-range,0,2
+Allen,play_type,P&R Ball Handler,8,20
+Allen,play_type,Transition,14,19
+Allen,play_type,Spot Up,5,18
+Allen,play_type,Cut,7,10
+Allen,play_type,Other,4,8
+Allen,play_type,Offensive Rebounds (Put Backs),2,2
+Allen,play_type,Off Screen,1,3
+Allen,play_type,Isolation,1,3
+Allen,shot_location,Wing 3,7,20
+Allen,shot_location,Mid-range,7,21
+Allen,shot_location,Paint,23,34
+Allen,shot_location,Top 3,3,5
+Allen,shot_location,Corner 3,2,3
+Bassas,play_type,P&R Ball Handler,6,9
+Bassas,play_type,Spot Up,4,16
+Bassas,play_type,Other,4,5
+Bassas,play_type,Transition,2,4
+Bassas,play_type,Isolation,0,3
+Bassas,play_type,Off Screen,0,2
+Bassas,play_type,Cut,1,1
+Bassas,shot_location,Top 3,1,7
+Bassas,shot_location,Paint,5,6
+Bassas,shot_location,Wing 3,11,25
+Bassas,shot_location,Mid-range,0,1
+Bassas,shot_location,Corner 3,0,1
+Beaufort,play_type,Transition,2,5
+Beaufort,play_type,Spot Up,1,6
+Beaufort,play_type,P&R Ball Handler,2,4
+Beaufort,play_type,Other,1,2
+Beaufort,play_type,Cut,0,2
+Beaufort,play_type,Isolation,1,1
+Beaufort,play_type,Offensive Rebounds (Put Backs),0,1
+Beaufort,shot_location,Paint,6,12
+Beaufort,shot_location,Corner 3,1,3
+Beaufort,shot_location,Mid-range,0,2
+Beaufort,shot_location,Wing 3,0,4
+Benitez,play_type,P&R Ball Handler,12,27
+Benitez,play_type,Spot Up,10,19
+Benitez,play_type,Transition,4,9
+Benitez,play_type,Other,2,5
+Benitez,play_type,Isolation,3,5
+Benitez,play_type,Cut,1,1
+Benitez,play_type,Offensive Rebounds (Put Backs),1,1
+Benitez,shot_location,Top 3,2,7
+Benitez,shot_location,Mid-range,9,24
+Benitez,shot_location,Paint,18,27
+Benitez,shot_location,Corner 3,2,4
+Benitez,shot_location,Wing 3,2,5
+Enabulele,play_type,P&R Roll Man,1,1
+Enabulele,play_type,Cut,1,1
+Enabulele,shot_location,Paint,2,2
+Fernandez,play_type,Spot Up,4,6
+Fernandez,play_type,Cut,2,4
+Fernandez,play_type,Other,0,1
+Fernandez,play_type,Transition,0,1
+Fernandez,play_type,Offensive Rebounds (Put Backs),0,1
+Fernandez,shot_location,Top 3,0,1
+Fernandez,shot_location,Paint,1,5
+Fernandez,shot_location,Corner 3,1,2
+Fernandez,shot_location,Mid-range,1,1
+Fernandez,shot_location,Wing 3,3,4
+Kolenda,play_type,Spot Up,3,17
+Kolenda,play_type,P&R Ball Handler,5,14
+Kolenda,play_type,Transition,1,4
+Kolenda,play_type,Off Screen,3,5
+Kolenda,play_type,Cut,4,6
+Kolenda,play_type,Other,2,5
+Kolenda,play_type,Offensive Rebounds (Put Backs),0,1
+Kolenda,shot_location,Paint,10,20
+Kolenda,shot_location,Top 3,2,7
+Kolenda,shot_location,Mid-range,0,4
+Kolenda,shot_location,Wing 3,5,15
+Kolenda,shot_location,Corner 3,1,6
+Minchev,play_type,Spot Up,1,6
+Minchev,play_type,P&R Roll Man,1,4
+Minchev,play_type,Offensive Rebounds (Put Backs),0,4
+Minchev,play_type,Other,1,4
+Minchev,play_type,Transition,1,2
+Minchev,play_type,P&R Ball Handler,0,1
+Minchev,play_type,Isolation,0,1
+Minchev,shot_location,Paint,4,14
+Minchev,shot_location,Corner 3,0,4
+Minchev,shot_location,Wing 3,0,2
+Minchev,shot_location,Top 3,0,2
+Mobley,play_type,Spot Up,1,10
+Mobley,play_type,Offensive Rebounds (Put Backs),0,2
+Mobley,play_type,Transition,1,2
+Mobley,play_type,Other,0,1
+Mobley,play_type,P&R Roll Man,0,1
+Mobley,shot_location,Wing 3,0,2
+Mobley,shot_location,Paint,0,6
+Mobley,shot_location,Corner 3,2,7
+Mobley,shot_location,Mid-range,0,1
+Notae,play_type,Spot Up,12,31
+Notae,play_type,P&R Ball Handler,8,26
+Notae,play_type,Transition,11,18
+Notae,play_type,Other,5,13
+Notae,play_type,Off Screen,3,8
+Notae,play_type,Cut,4,4
+Notae,play_type,Isolation,0,2
+Notae,play_type,Offensive Rebounds (Put Backs),1,1
+Notae,shot_location,Mid-range,4,8
+Notae,shot_location,Wing 3,5,25
+Notae,shot_location,Corner 3,5,9
+Notae,shot_location,Paint,23,37
+Notae,shot_location,Top 3,7,24
+Ongenda,play_type,Cut,10,17
+Ongenda,play_type,P&R Roll Man,9,15
+Ongenda,play_type,Other,4,7
+Ongenda,play_type,Transition,9,10
+Ongenda,play_type,Offensive Rebounds (Put Backs),7,9
+Ongenda,play_type,Spot Up,1,3
+Ongenda,play_type,Isolation,1,3
+Ongenda,shot_location,Paint,40,61
+Ongenda,shot_location,Mid-range,1,3
+Oriola,play_type,P&R Roll Man,12,20
+Oriola,play_type,Offensive Rebounds (Put Backs),5,7
+Oriola,play_type,Cut,5,5
+Oriola,play_type,Other,4,4
+Oriola,play_type,Transition,4,4
+Oriola,play_type,Spot Up,1,2
+Oriola,shot_location,Paint,26,32
+Oriola,shot_location,Wing 3,3,5
+Oriola,shot_location,Corner 3,1,2
+Oriola,shot_location,Mid-range,1,1
+Oriola,shot_location,Top 3,0,2
+Scuka,play_type,Spot Up,2,9
+Scuka,play_type,Transition,0,1
+Scuka,play_type,Offensive Rebounds (Put Backs),1,2
+Scuka,shot_location,Wing 3,0,3
+Scuka,shot_location,Corner 3,2,5
+Scuka,shot_location,Paint,1,3
+Scuka,shot_location,Mid-range,0,1
+Tamba,play_type,Spot Up,1,7
+Tamba,play_type,Transition,4,5
+Tamba,play_type,Cut,3,5
+Tamba,play_type,Offensive Rebounds (Put Backs),0,1
+Tamba,play_type,P&R Ball Handler,1,1
+Tamba,shot_location,Corner 3,1,6
+Tamba,shot_location,Paint,7,9
+Tamba,shot_location,Wing 3,1,4
+Vila,play_type,Spot Up,6,17
+Vila,play_type,Transition,4,11
+Vila,play_type,Cut,2,2
+Vila,play_type,Offensive Rebounds (Put Backs),1,2
+Vila,play_type,Other,0,1
+Vila,play_type,P&R Roll Man,1,1
+Vila,shot_location,Corner 3,3,10
+Vila,shot_location,Paint,7,8
+Vila,shot_location,Wing 3,2,11
+Vila,shot_location,Mid-range,1,4
+Vila,shot_location,Top 3,1,1
+Villar,play_type,P&R Ball Handler,3,7
+Villar,play_type,Spot Up,0,5
+Villar,play_type,Transition,2,2
+Villar,play_type,Cut,1,2
+Villar,play_type,Isolation,1,1
+Villar,shot_location,Corner 3,0,2
+Villar,shot_location,Wing 3,0,4
+Villar,shot_location,Paint,7,8
+Villar,shot_location,Mid-range,0,1
+Villar,shot_location,Top 3,0,2

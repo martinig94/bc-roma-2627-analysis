@@ -176,7 +176,8 @@ def player_lines(box: pd.DataFrame, box_games: pd.DataFrame, numbers: pd.Series,
     box = box.assign(full=box.PLAYER.str.replace(r"^#\d+ ", "", regex=True)).set_index("full")
     shots = lambda player, made, taken: [int(box.at[player, made]), int(box.at[player, taken])]
     rows = []
-    for player in total.seconds.sort_values(ascending=False).index.intersection(box.index):
+    listed = box.index.intersection(list(names))      # a player without a possession has no line
+    for player in total.seconds.sort_values(ascending=False).index.intersection(listed):
         games = int(count[player])
         rows.append({
             "id": photos.get(player), "number": int(numbers.get(player, -1)), "name": names[player], "full": player,
