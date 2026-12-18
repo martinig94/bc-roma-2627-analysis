@@ -28,6 +28,7 @@ import markdown
 
 import pandas as pd
 
+import fatigue_page
 import lba_style
 import pages
 import synergy_leaderboard
@@ -646,6 +647,15 @@ def build_leaderboard() -> dict | None:
             "edit": None, "label": "Leaderboard"}
 
 
+def build_fatigue(nav: dict) -> None:
+    """docs/fatigue/index.html from data/fatigue/fatigue.json; linked from the BC Roma hub, not from the header."""
+    shutil.rmtree(DOCS / "fatigue", ignore_errors=True)
+    body = fatigue_page.page_html(DATA)
+    if body:
+        (DOCS / "fatigue").mkdir(parents=True)
+        (DOCS / "fatigue" / "index.html").write_text(shell(f"{fatigue_page.TITLE} · {CFG['site_title']}", body, "../", nav), encoding="utf-8")
+
+
 def build_nav(snaps: list[dict], opps: list[dict]) -> dict:
     """The Opponents dropdown, newest first: the games that have an opponent analysis (snapshots are reached from the landing page)."""
     by_slug = {e["opponent_slug"]: e for e in snaps if e["opponent_slug"]}
@@ -800,6 +810,7 @@ def main() -> None:
         (DOCS / "leaderboard").mkdir(parents=True, exist_ok=True)
         (DOCS / "leaderboard" / "index.html").write_text(shell(f"{board['title']} · {CFG['site_title']}", board["html"], "../", nav), encoding="utf-8")
     build_compare(snaps, nav)
+    build_fatigue(nav)
     for p in info_pages:
         (DOCS / p["slug"]).mkdir(parents=True, exist_ok=True)
         (DOCS / p["slug"] / "index.html").write_text(shell(f"{p['title']} · {CFG['site_title']}", p["html"], "../", nav, comments=True, edit=p.get("edit")), encoding="utf-8")
