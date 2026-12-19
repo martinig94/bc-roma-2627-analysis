@@ -165,4 +165,17 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 164,17,2026-12-15,ULK,Fenerbahce Tarfin Istanbul,75,HTA,Hapoel Ibi Tel Aviv,65,True
 165,17,2026-12-15,PRS,Paris Basketball,64,OLY,Olympiacos Piraeus,71,True
 166,17,2026-12-15,MAD,Real Madrid,99,MUN,Fc Bayern Munich,100,True
+167,17,2026-12-16,BES,Besiktas Fuzul Istanbul,77,MIL,Armani Olimpia Milan,84,True
+168,17,2026-12-16,BAS,Kosner Baskonia Vitoria-Gasteiz,78,BAR,Fc Barcelona,72,True
 169,17,2026-12-15,IST,Anadolu Efes Istanbul,89,PAR,Partizan Mozzart Bet Belgrade,76,True
+170,17,2026-12-16,PAN,Panathinaikos Aktor Athens,91,RED,Crvena Zvezda Meridianbet Belgrade,103,True
+171,18,2026-12-17,HTA,Hapoel Ibi Tel Aviv,109,ZAL,Zalgiris Kaunas,110,True
+172,18,2026-12-17,ASV,Ldlc Asvel Villeurbanne,85,DUB,Dubai Basketball,101,True
+173,18,2026-12-17,ULK,Fenerbahce Tarfin Istanbul,98,TEL,Maccabi Rapyd Tel Aviv,85,True
+174,18,2026-12-17,MAD,Real Madrid,107,PAM,Valencia Basket,101,True
+175,18,2026-12-18,RED,Crvena Zvezda Meridianbet Belgrade,113,BES,Besiktas Fuzul Istanbul,73,True
+176,18,2026-12-18,IST,Anadolu Efes Istanbul,72,MIL,Armani Olimpia Milan,77,True
+177,18,2026-12-18,BAS,Kosner Baskonia Vitoria-Gasteiz,100,PRS,Paris Basketball,83,True
+178,18,2026-12-18,BAR,Fc Barcelona,97,VIR,Virtus Bologna,106,True
+179,18,2026-12-18,MUN,Fc Bayern Munich,70,PAN,Panathinaikos Aktor Athens,85,True
+180,18,2026-12-18,OLY,Olympiacos Piraeus,80,PAR,Partizan Mozzart Bet Belgrade,71,True

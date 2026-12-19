@@ -406,8 +406,8 @@
   },
   {
     "player_id": 9631,
-    "photo": false,
-    "name": "Russel",
+    "photo": true,
+    "name": "Russell",
     "pos": "-",
     "height": "180",
     "gp": 0,

@@ -28,6 +28,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1771,APU Old Wild West Udine,7539,Mattia,Grassi,30,Ala,2007-10-05,Pavia,ITA,200,89,2026-07-01,2027-06-30,rjq6up2td4jWUZPB3xBUg5tQ
 2026,1771,APU Old Wild West Udine,9030,Andrea,Calzavara,31,Playmaker,2001-12-16,Gallarate,ITA,195,86,2026-07-01,2027-06-30,kDS1ZGddGx6eAbVqTq4AyBq8
 2026,1771,APU Old Wild West Udine,6562,Matteo,Cavallero,34,Ala,2003-05-12,Milano,ITA,203,95,2026-07-01,2027-06-30,GnJWz72a7gzKjfTenJd9qNZk
+2026,1771,APU Old Wild West Udine,9009,Aljami,Durham,42,Playmaker,1998-09-30,Liburn,USA,193,97,2026-12-18,2027-06-30,JHaR9g2pf17EA1pqrV4NGkY5
 2026,1771,APU Old Wild West Udine,7391,Denzel,Valentine,45,Guardia,1993-11-16,Lansing,USA,198,97,2026-07-01,2027-06-30,hc8DpKMwet75HSXBqMah9YMC
 2026,1771,APU Old Wild West Udine,9617,Yordan,Minchev,88,Ala,1998-10-17,Sliven,BGR,205,87,2026-12-03,2027-06-30,gkenb8Wq81PmkTBnuqUSsUBA
 2026,1751,Armani Olimpia Milano,854,Jason,Burnell,0,Ala,1997-08-15,DeLand,USA,201,100,2026-07-01,2027-06-30,Ns3LrxMsg7Ybwb9pA9EvEf1s
@@ -73,7 +74,6 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1752,Bertram Derthona Tortona,9351,Dante,Maddox,21,Guardia,2002-02-15,Chicago,USA,188,91,2026-07-01,2027-06-30,nuLR4nhhdbu4HtV1do8PeK8c
 2026,1752,Bertram Derthona Tortona,2313,Giulio,Gazzotti,24,Centro,1991-09-23,Bologna,ITA,202,104,2026-07-01,2027-06-30,4sSjqjdatgxUNevx6qSNrgCH
 2026,1752,Bertram Derthona Tortona,9006,Karim,Jallow,35,Ala,1997-04-13,Monaco,DEU,198,90,2026-07-01,2027-06-30,47AL9CqS5Zr5NiQCtLKskrSs
-2026,1752,Bertram Derthona Tortona,9009,Aljami,Durham,42,Playmaker,1998-09-30,Liburn,USA,193,97,2026-07-01,2027-06-30,A1UBeAsvmVU6VFYS3yJyotBw
 2026,1752,Bertram Derthona Tortona,1875,Paul,Eboua,00,Ala/Centro,2000-02-15,Yaoundè,ITA,203,97,2026-07-01,2027-06-30,sKRbrm95mc2qW8D2BSrzvq7D
 2026,1763,Dolomiti Energia Trentino,9330,Darius,Brown,0,Playmaker,1999-07-28,Pasadena,USA,188,88,2026-07-01,2027-06-30,kC9Wxt6qoaNJKfwksDWshs9M
 2026,1763,Dolomiti Energia Trentino,9329,Charles,Brown,4,Ala,1997-02-02,Philadelphia,USA,198,86,2026-07-01,2027-06-30,4t8U5uPzSKpYj1Wxynp6teNx
@@ -111,7 +111,7 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1768,Longobardi Scafati Basket,3526,Bruno,Mascolo,33,Playmaker,1996-08-04,Castellamare di Stabia,ITA,186,85,2026-07-01,2027-06-30,QLjP8Un3io8Jk3N7T6qDej3s
 2026,1768,Longobardi Scafati Basket,9346,Brandon,Johnson,88,Ala/Centro,2002-01-15,Raleigh,USA,203,95,2026-07-01,2027-06-30,SWHeJp6DE4dxgtob8NQUQp4u
 2026,1768,Longobardi Scafati Basket,9452,Mehdy,Ngouama,00,Guardia,1995-07-06,Blanc-Mesnil,FRA,188,79,2026-11-05,2027-06-30,iRsZPXpHfj1vXvFGVHsGNzam
-2026,1762,Maxima Roma,9631,Daron,Russel,1,-,1988-05-06,Filadelfia,ROU,180,92,2026-12-13,2027-06-30,
+2026,1762,Maxima Roma,9631,Daron,Russell,1,-,1988-05-06,Filadelfia,ROU,180,92,2026-12-13,2027-06-30,uqZTA7NCPY5ny4rtuBpqVqFo
 2026,1762,Maxima Roma,536,Miro,Bilan,2,Centro,1989-07-21,Sibenik,HRV,213,122,2026-07-01,2027-06-30,hDPEL1tCrwey3d1PLzMFJ7pJ
 2026,1762,Maxima Roma,9374,Aaron,Holiday,3,Playmaker,1996-09-30,Louisiana,USA,183,84,2026-07-01,2027-06-30,EBP9bcXDmn54Y74mwZBhj6ba
 2026,1762,Maxima Roma,9391,Hunter,Tyson,4,Ala,2000-06-13,Monroe,USA,203,95,2026-07-01,2027-06-30,xMchXDeSHe8s8TeR5CWUUDuc
@@ -189,7 +189,6 @@ year,team_id,team,player_id,name,surname,number,role,birth_date,place_of_birth,c
 2026,1769,Tezenis Verona,9350,Matteo,Oliveri,0,Guardia,2007-05-17,Borgomanero,ITA,191,90,2026-07-01,2027-06-30,zQWjvMXAwi9ys4BgbJp8oCTA
 2026,1769,Tezenis Verona,7411,Federico,Poser,3,Centro,1999-08-17,Mareno di Piave,ITA,203,104,2026-07-01,2027-06-30,Fxs3CJMyZSePfp9a2HcMEx4Z
 2026,1769,Tezenis Verona,6616,C.J.,Massinburg,5,Guardia,1997-04-14,Charlotte,USA,192,92,2026-07-01,2027-06-30,eiAMmucgbbK2vm7m9NkeoGtQ
-2026,1769,Tezenis Verona,9349,Mike,Tobey,10,Centro,1994-10-10,Monroe,SVN,213,115,2026-07-01,2027-06-30,75ojhGhHctYg1nCFdq94NCrK
 2026,1769,Tezenis Verona,6486,Andrea,Loro,11,Ala,2003-06-30,Borgomanero,ITA,202,95,2026-07-01,2027-06-30,eyjkajoqQRtgvGUKY699LKEH
 2026,1769,Tezenis Verona,9341,Andrew,Andrews,12,Playmaker,1993-05-25,Porland,USA,188,91,2026-07-01,2027-06-30,mFs7xD6hFHPQfxx6iGumE7hm
 2026,1769,Tezenis Verona,9407,Matteo,Zumerle,12,-,2008-04-14,Verona,ITA,,,2026-07-01,2027-06-30,
