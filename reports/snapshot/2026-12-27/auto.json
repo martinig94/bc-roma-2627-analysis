@@ -12,7 +12,7 @@
   "venue": "Palazzetto dello Sport",
   "played": false,
   "version": 8,
-  "n_before": 114,
+  "n_before": 118,
   "opponent_analysis": "matchup_BC_Roma_vs_Acqua_S.Bernardo_Cantù_before_2026-12-27",
   "record": "3-9",
   "position": 13,
@@ -723,7 +723,7 @@
     "teams": null
   },
   "md": {
-    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 20 | 10-1 | +125 | WWWWWLWWWWW |\n| 2 | Varese | 18 | 9-3 | +83 | LWWLWWLWWWWW |\n| 3 | Napoli | 18 | 9-3 | +45 | WWWLWWWWLWWL |\n| 4 | Milano | 16 | 8-3 | +100 | WLWWLWWWLWW |\n| 5 | Maxima Roma | 14 | 7-4 | +10 | LLWWWWWLWWL |\n| 6 | Treviso | 14 | 7-4 | -3 | WWLWWWLWLLW |\n| 7 | Verona | 12 | 6-5 | -8 | LWWWLLLWWLW |\n| 8 | Venezia | 12 | 6-5 | -7 | WWLWLLWWLWL |\n| 9 | Udine | 12 | 6-6 | -1 | WWLLLWWLLWLW |\n| 10 | Trento | 10 | 5-7 | -23 | WLWWLLLLWLWL |\n| 11 | Tortona | 10 | 5-7 | -54 | WLLLLLWWWLLW |\n| 12 | Trieste | 8 | 4-7 | +16 | LLLWWWWLLLL |\n| 13 | **BC Roma** | 6 | 3-9 | -22 | LWLLLWLLLWLL |\n| 14 | Reggio Emilia | 6 | 3-8 | -40 | LLWLWLLLWLL |\n| 15 | Scafati | 6 | 3-9 | -84 | LLLLWLLLWLWL |\n| 16 | **Cantù** | 2 | 1-11 | -137 | LLLLLLLLLLLW |",
+    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 22 | 11-1 | +154 | WWWWWLWWWWWW |\n| 2 | Varese | 18 | 9-3 | +83 | LWWLWWLWWWWW |\n| 3 | Napoli | 18 | 9-3 | +45 | WWWLWWWWLWWL |\n| 4 | Milano | 16 | 8-4 | +95 | WLWWLWWWLWWL |\n| 5 | Maxima Roma | 16 | 8-4 | +14 | LLWWWWWLWWLW |\n| 6 | Treviso | 16 | 8-4 | +4 | WWLWWWLWLLWW |\n| 7 | Venezia | 14 | 7-5 | -2 | WWLWLLWWLWLW |\n| 8 | Verona | 12 | 6-6 | -15 | LWWWLLLWWLWL |\n| 9 | Udine | 12 | 6-6 | -1 | WWLLLWWLLWLW |\n| 10 | Trento | 10 | 5-7 | -23 | WLWWLLLLWLWL |\n| 11 | Tortona | 10 | 5-7 | -54 | WLLLLLWWWLLW |\n| 12 | Trieste | 8 | 4-8 | +12 | LLLWWWWLLLLL |\n| 13 | **BC Roma** | 6 | 3-9 | -22 | LWLLLWLLLWLL |\n| 14 | Reggio Emilia | 6 | 3-9 | -69 | LLWLWLLLWLLL |\n| 15 | Scafati | 6 | 3-9 | -84 | LLLLWLLLWLWL |\n| 16 | **Cantù** | 2 | 1-11 | -137 | LLLLLLLLLLLW |",
     "last_results": "- 12-06 · round 10: **W** 106-102 vs Trento\n- 12-09 · EuroCup: **L** 86-95 at Lietkabelis Panevezys\n- 12-12 · round 11: **L** 69-79 vs Napoli\n- 12-15 · EuroCup: **W** 79-57 at Balkan Botevgrad\n- 12-19 · round 12: **L** 70-84 at Udine"
   }
 }
