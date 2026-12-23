@@ -1,0 +1,12 @@
+player_id,name,gp,possessions,pointMade,turnover,shotAttempt,shotMade,shot3Attempt,shot3Made,ftAttempt,ftMade,ftTimes,shotFoul,score,poss_pnrbh,pts_pnrbh,poss_roll,pts_roll,poss_trans,pts_trans,poss_iso,pts_iso,poss_post,pts_post,poss_spot,pts_spot,poss_putback,pts_putback,poss_cut,pts_cut,poss_handoff,pts_handoff,poss_offscreen,pts_offscreen,poss_misc,pts_misc
+6aa3c17c03779c2fc9219466,Marcus Domask,3,10,6,4,6,2,2,1,1,1,1,1,2,1,0,,,3,3,,,1,0,1,3,2,0,1,0,,,1,0,,
+6ab543ebeade15487e99192a,Reginald Perry,2,32,42,4,22,13,6,5,12,11,6,5,19,,,5,12,4,5,,,9,10,6,10,,,4,2,,,1,2,3,1
+66f46f54a1a79687cc96b371,Adin Vrabac,3,13,21,1,7,5,3,2,11,9,6,3,10,1,0,3,5,3,3,,,,,4,9,,,,,,,,,2,4
+6ab543ebeade15487e991929,Gary Browne,2,16,9,2,14,4,4,1,0,0,0,0,4,2,0,,,2,4,5,0,,,6,3,,,1,2,,,,,,
+68ba28c2ac6156e28b1ab0fa,Edin Atic,3,36,28,7,25,8,13,5,9,7,5,4,12,7,0,,,7,7,2,3,1,0,9,14,,,5,2,1,0,1,0,3,2
+6aa3c17c03779c2fc9219464,Ryan Hawkins,3,19,24,2,16,9,8,4,3,2,2,1,10,,,3,3,,,,,,,6,6,2,2,5,8,,,1,3,2,2
+6aa3c17c03779c2fc9219467,DeAndre Gholston,3,32,25,8,23,9,9,2,5,5,3,2,10,8,2,,,7,10,2,2,,,9,4,1,0,1,0,1,0,1,4,2,3
+6aa3c17c03779c2fc9219469,Darko Talic,3,19,12,3,14,4,7,3,4,1,2,2,5,5,2,,,2,0,3,0,,,6,9,,,1,1,,,,,2,0
+6aa3c17c03779c2fc921946b,James Banks,2,10,9,4,4,3,0,0,5,3,3,2,5,,,6,8,,,,,,,,,1,0,,,,,,,3,1
+6aa3c17c03779c2fc9219465,Nikola Popovic,3,37,44,6,23,16,1,0,16,12,8,5,24,,,16,24,5,4,1,2,3,4,1,1,4,0,4,6,,,,,3,3
+6ab543ebeade15487e99192b,Shawn Pipes,2,28,23,8,16,6,6,3,9,8,4,3,10,15,14,,,3,0,1,0,,,3,3,,,1,2,1,0,,,4,4

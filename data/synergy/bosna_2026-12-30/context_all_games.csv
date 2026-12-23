@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Bosna,offense,PPP,0.988,21
+Bosna,offense,Possessions/game,86.9,21
+Bosna,offense,eFG%,54,21
+Bosna,offense,TO%,16,21
+Bosna,offense,%FT,15.2,21
+Bosna,offense,Score%,45.6,21
+Bosna,offense,FG%,48,21
+Bosna,defense,PPP,0.929,21
+Bosna,defense,Possessions/game,91.3,21
+Bosna,defense,eFG%,48.9,21
+Bosna,defense,TO%,12.9,21
+Bosna,defense,%FT,11.6,21
+Bosna,defense,Score%,42.3,21
+Bosna,defense,FG%,42.8,21
+BC Roma,offense,PPP,0.993,23
+BC Roma,offense,Possessions/game,90,23
+BC Roma,offense,eFG%,55.1,23
+BC Roma,offense,TO%,16.5,23
+BC Roma,offense,%FT,12.6,23
+BC Roma,offense,Score%,44.6,23
+BC Roma,offense,FG%,47.2,23
+BC Roma,defense,PPP,0.994,23
+BC Roma,defense,Possessions/game,91.7,23
+BC Roma,defense,eFG%,53.5,23
+BC Roma,defense,TO%,13.7,23
+BC Roma,defense,%FT,13.3,23
+BC Roma,defense,Score%,44.6,23
+BC Roma,defense,FG%,45.6,23

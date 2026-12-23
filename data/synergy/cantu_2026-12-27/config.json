@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Cantu",
+    "abbr": "NGC",
+    "games": 12,
+    "games_all": 12
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 12,
+    "games_all": 23
+  },
+  "league": "Serie A",
+  "competition": "Serie A",
+  "league_games_each": 12,
+  "season": "2026-27",
+  "date": "23 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

@@ -1,0 +1,644 @@
+date,game,period,clock,player,play_type,shot_type,zone,made,description
+2026-12-22,Bosna@Bahcesehir,4,1:22,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,1,21 Nikola Popovic > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,4,2:17,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,4,2:58,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,4,3:59,Edin Atic,Spot Up,To basket,Paint,0,5 Edin Atic > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,4,4:53,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,4,5:12,James Banks,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 James Banks > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 1 Pts
+2026-12-22,Bosna@Bahcesehir,4,6:03,Edin Atic,Spot Up,"Open, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,4,7:04,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,4,,Shawn Pipes,Other,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,4,9:37,Adin Vrabac,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > P&R Roll Man > Pick and Pops > Drives Left > To Basket > Make 2 Pts Foul > 1 Pts
+2026-12-22,Bosna@Bahcesehir,3,0:08,Adin Vrabac,Spot Up,"Guarded, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,1:18,James Banks,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 James Banks > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,3,2:14,Adin Vrabac,Spot Up,"Open, 3PT",Top 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,2:59,Darko Talic,Spot Up,"Guarded, 3PT",Corner 3,1,19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,3:26,Darko Talic,Spot Up,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,4:08,Shawn Pipes,Isolation,To basket,Paint,0,2 Shawn Pipes > ISO > Left > Drives Left > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,3,4:59,Darko Talic,Spot Up,"Guarded, 3PT",Top 3,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,5:19,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,3,5:49,Nikola Popovic,Cut,Other,Mid-range,0,21 Nikola Popovic > Cut > Flash > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,3,6:16,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts
+2026-12-22,Bosna@Bahcesehir,3,6:22,DeAndre Gholston,Cut,To basket,Paint,0,4 DeAndre Gholston > Cut > Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,3,6:58,Ryan Hawkins,Off Screen,"Guarded, 3PT",Wing 3,1,44 Ryan Hawkins > Off Screen > To Shooter's Left > Flare > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,8:21,DeAndre Gholston,Other,"Guarded, 3PT",Wing 3,0,4 DeAndre Gholston > Hand Off > From Dribble > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,3,9:08,Edin Atic,Spot Up,"Dribble jumper, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,2,0:28,James Banks,P&R Roll Man,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 James Banks > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,1:22,Darko Talic,Spot Up,"Guarded, 3PT",Wing 3,1,19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,2,1:55,Marcus Domask,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Marcus Domask > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,3:01,Nikola Popovic,Transition,To basket,Paint,1,21 Nikola Popovic > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,4:04,Nikola Popovic,Transition,To basket,Paint,1,21 Nikola Popovic > Transition > Right Wing > To Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,4:21,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,4 DeAndre Gholston > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,4:56,Nikola Popovic,Cut,To basket,Paint,1,7 Adin Vrabac > Post-Up > Left Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,5:33,Nikola Popovic,Offensive Rebounds (Put Backs),To basket,Paint,0,21 Nikola Popovic > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,5:34,Darko Talic,Isolation,"Dribble jumper, short (<17 ft)",Paint,0,19 Darko Talic > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,6:22,Edin Atic,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,2,6:47,Edin Atic,Other,Other,Mid-range,0,5 Edin Atic > Post-Up > Right Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,7:29,Edin Atic,Spot Up,"Open, 3PT",Top 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,2,8:31,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,2,,Shawn Pipes,Other,To basket,Paint,1,2 Shawn Pipes > No Play Type > To Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,2,9:37,Edin Atic,Spot Up,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,0:22,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,1,44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,1:51,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,2:50,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,1,3:37,Ryan Hawkins,P&R Roll Man,"Open, 3PT",Top 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,4:46,Edin Atic,Spot Up,"Open, mid-range",Mid-range,1,5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,1,4:51,DeAndre Gholston,Spot Up,"Guarded, 3PT",Corner 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,6:35,DeAndre Gholston,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 DeAndre Gholston > ISO > Top > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-22,Bosna@Bahcesehir,1,7:17,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-22,Bosna@Bahcesehir,1,7:57,Nikola Popovic,Offensive Rebounds (Put Backs),To basket,Paint,0,21 Nikola Popovic > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-22,Bosna@Bahcesehir,1,8:00,Ryan Hawkins,Cut,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,4,0:24,Edin Atic,Spot Up,"Guarded, 3PT",Top 3,0,5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,4,0:57,Ryan Hawkins,P&R Roll Man,"Open, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,4,1:09,DeAndre Gholston,Offensive Rebounds (Put Backs),To basket,Paint,0,4 DeAndre Gholston > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,4,1:10,Edin Atic,Isolation,"Dribble jumper, 3PT",Wing 3,0,5 Edin Atic > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,4,1:45,Adin Vrabac,P&R Roll Man,"Open, 3PT",Top 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,4,2:51,DeAndre Gholston,Off Screen,"Open, 3PT",Wing 3,1,4 DeAndre Gholston > Off Screen > To Shooter's Right > Flare > No Dribble Jumper > Open > Long/3pt > Make 3 Pts Foul > 1 Pts
+2026-12-16,Ulm@Bosna,4,3:17,Edin Atic,Spot Up,"Guarded, 3PT",Wing 3,1,5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-16,Ulm@Bosna,4,4:14,Edin Atic,Cut,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Cut > Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,4,4:54,Reginald Perry,Other,To basket,Paint,1,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+2026-12-16,Ulm@Bosna,4,5:36,Adin Vrabac,Transition,To basket,Paint,1,7 Adin Vrabac > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,4,6:09,Edin Atic,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-12-16,Ulm@Bosna,4,6:41,DeAndre Gholston,Isolation,To basket,Mid-range,1,4 DeAndre Gholston > ISO > Left > Drives Left > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,4,6:51,Edin Atic,Transition,To basket,Paint,0,5 Edin Atic > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,4,7:08,Edin Atic,Off Screen,"Dribble jumper, 3PT",Wing 3,0,5 Edin Atic > Off Screen > To Shooter's Left > Straight > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,4,7:48,Marcus Domask,Spot Up,"Guarded, 3PT",Wing 3,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-16,Ulm@Bosna,4,9:23,Nikola Popovic,Other,To basket,Paint,1,21 Nikola Popovic > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,0:31,Marcus Domask,Offensive Rebounds (Put Backs),To basket,Paint,0,3 Marcus Domask > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,3,1:51,Ryan Hawkins,Spot Up,"Open, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,3,2:32,Reginald Perry,Cut,To basket,Paint,1,11 Reginald Perry > Cut > Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,3:06,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Leak Outs > To Basket > Make 2 Pts Foul > 1 Pts
+2026-12-16,Ulm@Bosna,3,3:24,Ryan Hawkins,Cut,To basket,Paint,1,44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,4:23,DeAndre Gholston,Spot Up,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Straight > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,4:59,Edin Atic,Other,"Guarded, 3PT",Wing 3,0,5 Edin Atic > Hand Off > From Dribble > Right > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,3,5:23,DeAndre Gholston,Spot Up,"Guarded, 3PT",Corner 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,3,6:03,Nikola Popovic,P&R Roll Man,"Open, mid-range",Mid-range,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,6:48,Ryan Hawkins,Cut,To basket,Paint,1,4 DeAndre Gholston > P&R Ball Handler > Left P&R > Side > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,7:39,Nikola Popovic,Cut,Other,Paint,1,21 Nikola Popovic > Cut > Screen > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,7:44,DeAndre Gholston,Spot Up,"Dribble jumper, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,3,8:13,Gary Browne,Spot Up,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,3,8:51,Edin Atic,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,3,9:18,Ryan Hawkins,Cut,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,3,9:40,Nikola Popovic,Other,Hook,Paint,1,21 Nikola Popovic > Post-Up > Flash Middle > Right Shoulder > Dribble Move > To Hook > Make 2 Pts
+2026-12-16,Ulm@Bosna,2,0:28,Gary Browne,Isolation,To basket,Paint,0,14 Gary Browne > ISO > Top > Drives Left > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,1:50,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Left Wing > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,2,2:50,Gary Browne,Spot Up,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,3:31,Reginald Perry,Cut,Other,Mid-range,0,11 Reginald Perry > Cut > Screen > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,4:10,DeAndre Gholston,Transition,"Open, 3PT",Wing 3,1,4 DeAndre Gholston > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-16,Ulm@Bosna,2,4:34,Reginald Perry,Other,To basket,Paint,1,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,2,4:38,Reginald Perry,Cut,To basket,Paint,0,11 Reginald Perry > Cut > Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,4:45,DeAndre Gholston,Transition,"Open, short (<17 ft)",Mid-range,0,4 DeAndre Gholston > Transition > Right Wing > No Dribble Jumper > Open > Short to < 17' > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,5:18,Darko Talic,Spot Up,"Guarded, 3PT",Top 3,0,7 Adin Vrabac > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,2,5:18,Reginald Perry,Transition,To basket,Paint,0,11 Reginald Perry > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,5:31,Edin Atic,Cut,To basket,Paint,0,5 Edin Atic > Cut > Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,6:40,Nikola Popovic,P&R Roll Man,"Open, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,2,6:53,Darko Talic,Transition,"Dribble jumper, 3PT",Wing 3,0,19 Darko Talic > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,2,7:32,Nikola Popovic,P&R Roll Man,To basket,Mid-range,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,8:00,Adin Vrabac,Transition,To basket,Paint,0,7 Adin Vrabac > Transition > Trailer > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,2,9:35,Nikola Popovic,P&R Roll Man,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,2,9:48,Nikola Popovic,Transition,To basket,Paint,0,21 Nikola Popovic > Transition > Leak Outs > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,1,0:32,Marcus Domask,Transition,To basket,Paint,1,3 Marcus Domask > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts
+2026-12-16,Ulm@Bosna,1,0:48,DeAndre Gholston,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,1:19,Gary Browne,Isolation,"Dribble jumper, 3PT",Wing 3,0,14 Gary Browne > ISO > Right > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,1,2:02,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-16,Ulm@Bosna,1,2:38,Reginald Perry,P&R Roll Man,"Open, 3PT",Wing 3,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-16,Ulm@Bosna,1,3:32,Reginald Perry,Transition,"Guarded, 3PT",Corner 3,1,11 Reginald Perry > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-16,Ulm@Bosna,1,3:59,Gary Browne,Isolation,To basket,Paint,0,14 Gary Browne > ISO > Right > Drives Left > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,1,4:19,Gary Browne,Cut,To basket,Paint,1,14 Gary Browne > Cut > Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,4:49,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,5:10,Reginald Perry,Spot Up,To basket,Paint,0,11 Reginald Perry > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-12-16,Ulm@Bosna,1,5:50,Ryan Hawkins,Cut,To basket,Paint,1,14 Gary Browne > ISO > Left > Drives Left > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Make 2 Pts Foul > 0 Pts
+2026-12-16,Ulm@Bosna,1,6:36,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,6:47,DeAndre Gholston,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-16,Ulm@Bosna,1,7:14,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,7:41,Reginald Perry,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-16,Ulm@Bosna,1,8:16,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Left Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-12-16,Ulm@Bosna,1,9:24,Edin Atic,Cut,Other,Mid-range,0,5 Edin Atic > Cut > Flash > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,0:25,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,0:51,Reginald Perry,Spot Up,"Open, 3PT",Wing 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,4,1:53,DeAndre Gholston,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,4,3:04,Reginald Perry,P&R Roll Man,To basket,Paint,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,4,3:28,DeAndre Gholston,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,7 Adin Vrabac > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,3:50,Reginald Perry,Cut,To basket,Paint,0,11 Reginald Perry > Cut > Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,4:17,Marcus Domask,Off Screen,"Open, 3PT",Wing 3,0,3 Marcus Domask > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,4,5:04,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Trailer > To Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,4,5:43,Marcus Domask,Other,Other,Mid-range,0,3 Marcus Domask > Post-Up > Left Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,6:27,Nikola Popovic,Isolation,To basket,Paint,1,21 Nikola Popovic > ISO > Top > Drives Left > To Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,4,7:13,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,8:34,Ryan Hawkins,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,44 Ryan Hawkins > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Bosna@PAOK,4,9:19,Ryan Hawkins,P&R Roll Man,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,3,,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,3,0:33,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Bosna@PAOK,3,1:07,Darko Talic,Isolation,"Dribble jumper, 3PT",Top 3,0,19 Darko Talic > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,3,1:57,Shawn Pipes,Other,"Open, 3PT",Top 3,0,2 Shawn Pipes > Hand Off > From Stationary > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,3,2:23,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-12-08,Bosna@PAOK,3,3:52,Reginald Perry,P&R Roll Man,"Open, 3PT",Top 3,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,3,4:20,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,3,7:19,Nikola Popovic,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,3,7:54,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,3,,DeAndre Gholston,Other,"Guarded, 3PT",Wing 3,0,4 DeAndre Gholston > No Play Type > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,3,8:38,Nikola Popovic,P&R Roll Man,To basket,Paint,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,3,8:58,Gary Browne,Spot Up,"Guarded, 3PT",Wing 3,1,4 DeAndre Gholston > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,3,9:38,Gary Browne,Spot Up,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,0:25,Nikola Popovic,Cut,To basket,Paint,1,11 Reginald Perry > P&R Ball Handler > Left P&R > Baseline > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,1:20,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,2:44,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,2,3:05,Nikola Popovic,Offensive Rebounds (Put Backs),To basket,Paint,0,21 Nikola Popovic > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,3:07,Edin Atic,Cut,To basket,Paint,0,5 Edin Atic > Cut > Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,4:04,James Banks,P&R Roll Man,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 James Banks > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,4:38,Reginald Perry,Other,Hook,Paint,1,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,5:30,Shawn Pipes,P&R Ball Handler,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,6:04,Shawn Pipes,Spot Up,"Guarded, 3PT",Top 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,2,6:50,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,1,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,6:52,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,2,7:41,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,9:22,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,2,9:47,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,0:17,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,1,0:55,Adin Vrabac,Spot Up,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,1,1:57,Darko Talic,Isolation,To basket,Paint,0,19 Darko Talic > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,3:40,Reginald Perry,Spot Up,"Open, 3PT",Corner 3,1,14 Gary Browne > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,1,4:10,Gary Browne,Isolation,To basket,Paint,0,14 Gary Browne > ISO > Right > Drives Left > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,5:10,Reginald Perry,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,11 Reginald Perry > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-12-08,Bosna@PAOK,1,5:43,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-12-08,Bosna@PAOK,1,6:17,Gary Browne,Spot Up,"Guarded, 3PT",Corner 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,1,6:54,Edin Atic,Isolation,"Dribble jumper, 3PT",Top 3,1,5 Edin Atic > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,1,7:22,Edin Atic,P&R Ball Handler,To basket,Mid-range,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,7:43,Gary Browne,Spot Up,"Open, 3PT",Top 3,0,14 Gary Browne > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-12-08,Bosna@PAOK,1,8:11,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,8:46,Edin Atic,Spot Up,"Guarded, 3PT",Wing 3,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-12-08,Bosna@PAOK,1,9:24,Ryan Hawkins,Offensive Rebounds (Put Backs),Put-back attempt,Paint,0,44 Ryan Hawkins > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-12-08,Bosna@PAOK,1,9:25,Ryan Hawkins,Spot Up,"Open, 3PT",Corner 3,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,4,1:17,Edin Atic,P&R Ball Handler,To basket,Mid-range,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,1:57,Edin Atic,Cut,To basket,Paint,1,5 Edin Atic > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,2:39,DeAndre Gholston,Spot Up,"Dribble jumper, mid-range",Mid-range,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,3:50,Adin Vrabac,Spot Up,"Open, 3PT",Wing 3,0,7 Adin Vrabac > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,4,4:35,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,4,7:10,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,7:42,Reginald Perry,Cut,To basket,Paint,1,11 Reginald Perry > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,8:24,DeAndre Gholston,Isolation,"Dribble jumper, 3PT",Corner 3,1,4 DeAndre Gholston > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,4,8:31,Gary Browne,Spot Up,To basket,Paint,0,14 Gary Browne > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,4,9:16,Reginald Perry,P&R Roll Man,To basket,Paint,1,7 Adin Vrabac > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,,DeAndre Gholston,Isolation,"Dribble jumper, mid-range",Mid-range,1,4 DeAndre Gholston > ISO > Left > Drives Left > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,0:33,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,3,1:06,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,1:34,DeAndre Gholston,Isolation,To basket,Paint,0,4 DeAndre Gholston > ISO > Left > Drives Left > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,2:14,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,2:36,Nikola Popovic,Cut,To basket,Paint,1,21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,3:07,Nikola Popovic,Cut,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,3:29,Edin Atic,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,3,5:27,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,0,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,5:29,Ryan Hawkins,Cut,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,6:03,Shawn Pipes,Transition,To basket,Paint,1,2 Shawn Pipes > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,6:17,Nikola Popovic,Other,Hook,Paint,0,21 Nikola Popovic > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,7:13,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,8:10,Nikola Popovic,Cut,Other,Mid-range,0,21 Nikola Popovic > Cut > Flash > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,8:10,Ryan Hawkins,Spot Up,"Guarded, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,3,9:16,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,3,9:40,Ryan Hawkins,Spot Up,"Open, 3PT",Top 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,0:31,Edin Atic,Isolation,To basket,Paint,0,5 Edin Atic > ISO > Left > Drives Right > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,0:50,Edin Atic,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,1:10,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Right Wing > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,,Gary Browne,Other,To basket,Paint,1,14 Gary Browne > No Play Type > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,3:02,Shawn Pipes,Spot Up,"Open, 3PT",Corner 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,3:44,Edin Atic,Spot Up,"Guarded, 3PT",Corner 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,4:17,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Right Wing > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-18,Lietkabelis@Bosna,2,4:27,Adin Vrabac,Offensive Rebounds (Put Backs),To basket,Paint,0,7 Adin Vrabac > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,4:39,Adin Vrabac,Spot Up,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,4:54,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,1,11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,5:21,Reginald Perry,Other,Hook,Paint,0,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,6:30,Nikola Popovic,Cut,Other,Paint,0,2 Shawn Pipes > P&R Ball Handler > Left P&R > Side > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Flash > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,7:21,Shawn Pipes,P&R Ball Handler,To basket,Mid-range,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Go Away from Pick > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,2,8:26,Shawn Pipes,Spot Up,"Guarded, 3PT",Corner 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,2,9:05,Reginald Perry,Cut,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,,Reginald Perry,Spot Up,"Guarded, 3PT",Corner 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,1,0:31,Shawn Pipes,Cut,To basket,Paint,1,2 Shawn Pipes > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,0:36,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Corner 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,1,1:19,Nikola Popovic,P&R Roll Man,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,2:01,Ryan Hawkins,Transition,To basket,Paint,1,44 Ryan Hawkins > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,2:21,Darko Talic,Transition,To basket,Paint,1,19 Darko Talic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,3:00,Ryan Hawkins,Cut,To basket,Paint,1,21 Nikola Popovic > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,3:37,Shawn Pipes,Isolation,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > ISO > Top > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-18,Lietkabelis@Bosna,1,4:06,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,4:41,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,5:15,Edin Atic,P&R Ball Handler,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,5:54,Ryan Hawkins,Transition,To basket,Paint,1,44 Ryan Hawkins > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,6:31,DeAndre Gholston,Spot Up,"Open, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-18,Lietkabelis@Bosna,1,7:02,Reginald Perry,Other,To basket,Paint,1,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,8:45,Ryan Hawkins,Spot Up,To basket,Paint,0,44 Ryan Hawkins > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-18,Lietkabelis@Bosna,1,9:20,Reginald Perry,Other,Hook,Paint,0,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,0:03,Darko Talic,Transition,To basket,Paint,0,19 Darko Talic > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,0:10,Marcus Domask,Transition,To basket,Paint,1,3 Marcus Domask > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,0:35,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 0 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,1:21,Shawn Pipes,Spot Up,"Dribble jumper, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,2:17,Reginald Perry,P&R Roll Man,"Guarded, 3PT",Top 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,2:36,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,4:17,Reginald Perry,P&R Roll Man,To basket,Paint,1,4 DeAndre Gholston > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,4:50,Shawn Pipes,Spot Up,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,6:26,Adin Vrabac,Transition,To basket,Paint,1,7 Adin Vrabac > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,6:53,Shawn Pipes,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,7:22,Marcus Domask,Other,Other,Paint,0,3 Marcus Domask > Post-Up > Left Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,4,9:08,Marcus Domask,Spot Up,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,0:01,Marcus Domask,Transition,"Dribble jumper, 3PT",Wing 3,1,3 Marcus Domask > Transition > Right Wing > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,0:26,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,1:09,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,1:52,Marcus Domask,P&R Ball Handler,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,2:34,Marcus Domask,Other,To basket,Mid-range,1,3 Marcus Domask > Hand Off > From Dribble > Top > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,3:20,Nikola Popovic,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,3:42,Nikola Popovic,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,7:24,Ryan Hawkins,Transition,"Open, 3PT",Corner 3,1,44 Ryan Hawkins > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,8:05,Edin Atic,Spot Up,To basket,Mid-range,0,5 Edin Atic > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,8:23,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,9:11,Ryan Hawkins,Cut,To basket,Paint,1,44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,3,9:41,Ryan Hawkins,Spot Up,To basket,Mid-range,0,44 Ryan Hawkins > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,0:32,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Left Wing > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,0:58,Edin Atic,P&R Ball Handler,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,1:46,Reginald Perry,P&R Roll Man,"Open, 3PT",Wing 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,2:21,Gary Browne,P&R Ball Handler,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,2:46,Edin Atic,Spot Up,"Open, 3PT",Corner 3,0,14 Gary Browne > P&R Ball Handler > Right P&R > Side > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,3:21,Gary Browne,Isolation,"Dribble jumper, mid-range",Mid-range,1,14 Gary Browne > ISO > Top > Early Jumper > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,3:40,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,4:51,Edin Atic,Isolation,"Dribble jumper, 3PT",Top 3,0,5 Edin Atic > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,5:29,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,5:58,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,4 DeAndre Gholston > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,6:50,DeAndre Gholston,Spot Up,"Dribble jumper, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,8:02,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,8:36,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,2,9:23,James Banks,Transition,To basket,Paint,1,1 James Banks > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,0:01,Shawn Pipes,Spot Up,To basket,Paint,1,2 Shawn Pipes > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,0:38,Shawn Pipes,Spot Up,"Dribble jumper, 3PT",Top 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,1:54,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,2:42,Nikola Popovic,Spot Up,To basket,Paint,0,21 Nikola Popovic > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,3:41,Reginald Perry,P&R Roll Man,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,4:25,Shawn Pipes,Spot Up,"Guarded, 3PT",Corner 3,1,2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,5:48,Shawn Pipes,Spot Up,"Guarded, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,7:08,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,7:30,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,7:52,DeAndre Gholston,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,1,4 DeAndre Gholston > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,7:57,Edin Atic,P&R Ball Handler,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,8:28,Ryan Hawkins,Transition,"Open, 3PT",Corner 3,0,44 Ryan Hawkins > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,8:49,Darko Talic,Other,To basket,Paint,1,19 Darko Talic > Hand Off > From Dribble > Left > To Basket > Make 2 Pts
+2026-11-10,Bosna@Kids&Us Manresa,1,9:27,DeAndre Gholston,Spot Up,To basket,Paint,1,4 DeAndre Gholston > Spot-Up > Drives Straight > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,0:17,Edin Atic,Spot Up,"Open, 3PT",Wing 3,1,11 Reginald Perry > ISO > Right > Drives Left > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,4,0:52,DeAndre Gholston,P&R Ball Handler,To basket,Paint,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,1:19,Reginald Perry,Spot Up,To basket,Paint,0,11 Reginald Perry > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,2:28,Reginald Perry,P&R Ball Handler,To basket,Paint,1,11 Reginald Perry > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,4,2:56,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,3:30,Reginald Perry,Isolation,To basket,Paint,0,11 Reginald Perry > ISO > Left > Drives Left > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,4:18,Reginald Perry,Other,To basket,Paint,1,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts Foul > 0 Pts
+2026-11-04,Balkan@Bosna,4,5:18,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,5:25,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,6:12,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,4,7:15,Nikola Popovic,Other,Hook,Paint,0,21 Nikola Popovic > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,7:54,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Baseline > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,8:27,Adin Vrabac,Other,To basket,Paint,0,7 Adin Vrabac > Hand Off > From Dribble > Top > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,4,9:37,Darko Talic,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,1:27,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,2:23,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,2:32,Reginald Perry,P&R Roll Man,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,3:40,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,3,3:57,Edin Atic,Cut,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Cut > Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,4:35,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,3,5:00,Ryan Hawkins,P&R Roll Man,"Open, 3PT",Top 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,5:37,Reginald Perry,Isolation,To basket,Paint,0,11 Reginald Perry > ISO > Top > Drives Left > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,3,6:11,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,1,44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,3,6:56,DeAndre Gholston,Spot Up,"Guarded, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,7:59,Reginald Perry,P&R Roll Man,"Guarded, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,3,8:39,Edin Atic,Isolation,"Dribble jumper, 3PT",Wing 3,1,5 Edin Atic > ISO > Left > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,3,9:25,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 0 Pts
+2026-11-04,Balkan@Bosna,2,,Shawn Pipes,P&R Ball Handler,To basket,Mid-range,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,0:57,Reginald Perry,Other,To basket,Paint,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,1:30,Adin Vrabac,Transition,To basket,Paint,1,7 Adin Vrabac > Transition > First Middle > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,1:57,Reginald Perry,Isolation,To basket,Paint,0,11 Reginald Perry > ISO > Left > Drives Left > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,3:55,Shawn Pipes,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,3:55,DeAndre Gholston,Cut,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Cut > Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,4:42,Adin Vrabac,Offensive Rebounds (Put Backs),To basket,Paint,1,7 Adin Vrabac > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,4:46,Nikola Popovic,Other,To basket,Paint,0,21 Nikola Popovic > Post-Up > Left Block > Right Shoulder > Dribble Move > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,5:49,Nikola Popovic,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,6:03,Reginald Perry,P&R Roll Man,"Guarded, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,6:51,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Left Block > Face-up > Drive Baseline > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,7:19,Shawn Pipes,Off Screen,"Open, 3PT",Corner 3,0,2 Shawn Pipes > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,2,7:39,Marcus Domask,Cut,To basket,Paint,1,3 Marcus Domask > Cut > Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,8:15,Reginald Perry,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,2,8:50,Marcus Domask,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Marcus Domask > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-11-04,Balkan@Bosna,2,9:16,Shawn Pipes,Isolation,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > ISO > Top > Drives Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,1,0:04,Nikola Popovic,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Pick and Pops > Drives Right > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,0:56,Gary Browne,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,14 Gary Browne > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,1:30,Adin Vrabac,P&R Roll Man,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,1:43,Edin Atic,Transition,"Open, 3PT",Wing 3,0,5 Edin Atic > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,2:20,Nikola Popovic,Other,Hook,Paint,1,21 Nikola Popovic > Post-Up > Flash Middle > Right Shoulder > Dribble Move > To Hook > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,2:48,Edin Atic,Transition,To basket,Paint,1,5 Edin Atic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,3:12,Nikola Popovic,Cut,Other,Mid-range,0,21 Nikola Popovic > Cut > Screen > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,4:01,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts Foul > 1 Pts
+2026-11-04,Balkan@Bosna,1,4:27,DeAndre Gholston,Isolation,"Dribble jumper, mid-range",Mid-range,0,4 DeAndre Gholston > ISO > Right > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,5:28,Edin Atic,Off Screen,"Open, 3PT",Top 3,0,5 Edin Atic > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-11-04,Balkan@Bosna,1,5:30,Edin Atic,P&R Ball Handler,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,6:09,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,6:39,Ryan Hawkins,Cut,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Cut > Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,6:55,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,0,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,6:55,Darko Talic,P&R Ball Handler,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-11-04,Balkan@Bosna,1,7:42,Reginald Perry,Isolation,To basket,Paint,1,11 Reginald Perry > ISO > Right > Drives Left > To Basket > Make 2 Pts
+2026-11-04,Balkan@Bosna,1,8:56,Edin Atic,Spot Up,"Guarded, 3PT",Corner 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-11-04,Balkan@Bosna,1,9:43,Reginald Perry,Other,Hook,Paint,0,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,0:50,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,1,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts Foul > 1 Pts
+2026-10-27,Bosna@BC Roma,4,0:45,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,1:10,Reginald Perry,P&R Roll Man,"Open, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,4,1:51,Gary Browne,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,1:57,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,0,11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,4,2:56,Gary Browne,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,4,3:34,Reginald Perry,P&R Roll Man,"Guarded, short (<17 ft)",Mid-range,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Short to < 17' > Make 2 Pts
+2026-10-27,Bosna@BC Roma,4,4:15,Gary Browne,Other,"Dribble jumper, short (<17 ft)",Mid-range,0,14 Gary Browne > Hand Off > From Stationary > Top > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,5:04,Marcus Domask,Spot Up,"Open, 3PT",Corner 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,4,5:31,Gary Browne,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,6:32,Reginald Perry,P&R Roll Man,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,7:06,Gary Browne,P&R Ball Handler,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,4,8:00,James Banks,P&R Roll Man,To basket,Paint,0,3 Marcus Domask > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 1 James Banks > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,4,8:20,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,4,9:38,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,3,0:10,James Banks,Offensive Rebounds (Put Backs),To basket,Paint,0,1 James Banks > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,0:10,Marcus Domask,Spot Up,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,3,0:51,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,3,1:47,Gary Browne,Spot Up,"Guarded, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,3,2:31,Shawn Pipes,Spot Up,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Split > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,3:05,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-27,Bosna@BC Roma,3,3:28,Nikola Popovic,P&R Roll Man,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,3:53,Nikola Popovic,Other,Other,Mid-range,0,21 Nikola Popovic > Post-Up > Left Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,4:25,DeAndre Gholston,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,5:28,Gary Browne,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,3,6:31,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,1,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,3,6:35,Reginald Perry,Cut,To basket,Paint,0,11 Reginald Perry > Cut > Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,7:19,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,1,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,3,7:19,Reginald Perry,P&R Roll Man,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,8:06,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,1,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,3,8:06,Edin Atic,Spot Up,To basket,Paint,0,5 Edin Atic > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,3,8:11,DeAndre Gholston,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 DeAndre Gholston > ISO > Right > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,3,8:52,Reginald Perry,Cut,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Cut > Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,3,9:15,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,1,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,3,9:19,Reginald Perry,Other,Other,Mid-range,0,11 Reginald Perry > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,2,0:03,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,0:29,Reginald Perry,Spot Up,"Guarded, 3PT",Top 3,0,11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,2,1:08,Adin Vrabac,Spot Up,"Guarded, 3PT",Corner 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,2,1:48,Reginald Perry,Other,Hook,Paint,1,11 Reginald Perry > Post-Up > Flash Middle > Left Shoulder > Dribble Move > To Hook > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,2:48,Shawn Pipes,Off Screen,"Guarded, 3PT",Top 3,0,2 Shawn Pipes > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,2,3:23,Shawn Pipes,Other,"Guarded, 3PT",Wing 3,1,2 Shawn Pipes > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,2,3:58,Nikola Popovic,Cut,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,5:27,Adin Vrabac,Transition,To basket,Paint,1,7 Adin Vrabac > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,5:27,Marcus Domask,Cut,Other,Mid-range,1,7 Adin Vrabac > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 3 Marcus Domask > Cut > Flash > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,5:52,Gary Browne,Other,"Open, 3PT",Wing 3,0,14 Gary Browne > Hand Off > From Stationary > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,2,6:20,Shawn Pipes,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,7:04,Marcus Domask,Cut,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Cut > Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,8:00,Nikola Popovic,Cut,To basket,Paint,1,7 Adin Vrabac > Post-Up > Left Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 21 Nikola Popovic > Cut > Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,8:35,Gary Browne,P&R Ball Handler,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,2,9:18,Gary Browne,Spot Up,"Guarded, 3PT",Wing 3,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,1,,Shawn Pipes,Transition,"Open, 3PT",Corner 3,0,2 Shawn Pipes > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,1,1:02,Adin Vrabac,Spot Up,"Open, mid-range",Mid-range,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,1:42,DeAndre Gholston,Spot Up,"Dribble jumper, 3PT",Top 3,1,4 DeAndre Gholston > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,1,3:23,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,3:23,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,1,3:23,Ryan Hawkins,Spot Up,"Open, 3PT",Corner 3,1,44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-27,Bosna@BC Roma,1,3:35,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,1,4:23,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,1,5:14,Edin Atic,Transition,To basket,Paint,0,5 Edin Atic > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,5:26,Reginald Perry,Isolation,To basket,Paint,0,11 Reginald Perry > ISO > Top > Drives Left > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,6:01,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,6:53,Reginald Perry,Spot Up,"Open, 3PT",Corner 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,1,7:31,Darko Talic,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,8:05,Reginald Perry,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-27,Bosna@BC Roma,1,8:29,Edin Atic,Other,"Open, 3PT",Top 3,0,5 Edin Atic > Hand Off > From Stationary > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-27,Bosna@BC Roma,1,9:09,DeAndre Gholston,Transition,To basket,Paint,0,4 DeAndre Gholston > Transition > Left Wing > To Basket > Miss 2 Pts
+2026-10-27,Bosna@BC Roma,1,9:41,Edin Atic,P&R Ball Handler,To basket,Paint,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,0:03,Shawn Pipes,Transition,To basket,Paint,1,2 Shawn Pipes > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,0:45,DeAndre Gholston,Cut,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Cut > Basket > Make 2 Pts Foul > 1 Pts
+2026-10-21,Bahcesehir@Bosna,4,1:27,Marcus Domask,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,2:00,Marcus Domask,Cut,To basket,Paint,0,3 Marcus Domask > Cut > Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,2:55,Reginald Perry,Spot Up,To basket,Mid-range,1,11 Reginald Perry > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,3:48,Marcus Domask,Spot Up,"Guarded, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,4,4:08,Marcus Domask,P&R Ball Handler,To basket,Paint,0,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,4:33,Shawn Pipes,Off Screen,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,4,5:10,Shawn Pipes,P&R Ball Handler,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-21,Bahcesehir@Bosna,4,5:59,Adin Vrabac,Spot Up,"Open, 3PT",Corner 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,4,6:24,Darko Talic,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,19 Darko Talic > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,,James Banks,Other,"Open, short (<17 ft)",Mid-range,1,1 James Banks > No Play Type > No Dribble Jumper > Open > Short to < 17' > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,4,7:48,Shawn Pipes,Spot Up,"Open, 3PT",Corner 3,0,2 Shawn Pipes > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,4,9:01,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,,James Banks,Other,To basket,Paint,1,1 James Banks > No Play Type > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,3,1:17,DeAndre Gholston,Spot Up,"Guarded, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,1:57,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > First Middle > To Basket > Make 2 Pts Foul > 0 Pts
+2026-10-21,Bahcesehir@Bosna,3,2:20,Shawn Pipes,Other,"Dribble jumper, 3PT",Corner 3,1,2 Shawn Pipes > Hand Off > From Stationary > Right > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,3:18,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,4 DeAndre Gholston > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,4:07,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,,Edin Atic,Other,To basket,Paint,1,5 Edin Atic > No Play Type > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,3,6:25,Darko Talic,Transition,To basket,Paint,1,19 Darko Talic > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,3,7:04,Darko Talic,Spot Up,"Guarded, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,7:28,Darko Talic,Spot Up,"Guarded, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,8:52,Edin Atic,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,3,8:52,Ryan Hawkins,Transition,"Open, 3PT",Wing 3,0,44 Ryan Hawkins > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,2,0:41,Edin Atic,Offensive Rebounds (Put Backs),To basket,Paint,1,5 Edin Atic > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,0:41,Darko Talic,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,1:17,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,1:49,Ryan Hawkins,Cut,Other,Paint,1,44 Ryan Hawkins > Cut > Screen > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,2:13,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,2:54,Reginald Perry,Transition,"Dribble jumper, mid-range",Mid-range,0,11 Reginald Perry > Transition > Right Wing > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,3:16,Gary Browne,Spot Up,"Guarded, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-21,Bahcesehir@Bosna,2,3:58,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,2,5:23,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,5:42,DeAndre Gholston,Spot Up,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,,Edin Atic,Other,"Open, 3PT",Top 3,0,5 Edin Atic > No Play Type > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,2,6:57,Reginald Perry,Spot Up,"Guarded, mid-range",Mid-range,0,11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,7:25,Adin Vrabac,Spot Up,"Open, 3PT",Corner 3,0,7 Adin Vrabac > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,2,7:58,Gary Browne,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,14 Gary Browne > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,2,8:42,Shawn Pipes,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,,Adin Vrabac,Other,"Open, 3PT",Top 3,0,7 Adin Vrabac > No Play Type > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,0:38,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,1:53,James Banks,Offensive Rebounds (Put Backs),To basket,Paint,1,1 James Banks > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,1:53,Darko Talic,Offensive Rebounds (Put Backs),Put-back attempt,Paint,0,19 Darko Talic > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,1:55,Shawn Pipes,Other,"Open, 3PT",Top 3,0,2 Shawn Pipes > Hand Off > From Dribble > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,2:38,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,3:56,Reginald Perry,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,5:17,Reginald Perry,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,5:44,Edin Atic,P&R Ball Handler,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,6:17,Reginald Perry,P&R Roll Man,"Guarded, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,7:02,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,7:36,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,7:51,Darko Talic,Transition,"Open, 3PT",Wing 3,0,19 Darko Talic > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,8:12,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,8:39,Reginald Perry,Spot Up,To basket,Paint,1,11 Reginald Perry > Spot-Up > Drives Left > To Basket > Make 2 Pts
+2026-10-21,Bahcesehir@Bosna,1,8:47,Darko Talic,Spot Up,"Guarded, 3PT",Top 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,9:59,Edin Atic,Spot Up,"Open, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-21,Bahcesehir@Bosna,1,9:59,Reginald Perry,P&R Roll Man,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,4,0:02,DeAndre Gholston,Transition,"Dribble jumper, 3PT",Top 3,0,4 DeAndre Gholston > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,0:07,Shawn Pipes,Transition,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,0:15,DeAndre Gholston,Transition,"Dribble jumper, short (<17 ft)",Mid-range,1,4 DeAndre Gholston > Transition > Ballhandler > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,1:08,Shawn Pipes,Off Screen,"Guarded, 3PT",Top 3,0,2 Shawn Pipes > Off Screen > To Shooter's Right > Straight > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,2:22,Reginald Perry,Other,Other,Mid-range,1,11 Reginald Perry > Post-Up > Flash Middle > Right Shoulder > No Dribble Move > To Jumper > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,3:22,Marcus Domask,P&R Ball Handler,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,3:57,Reginald Perry,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,4:32,Reginald Perry,P&R Roll Man,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,4:52,Shawn Pipes,Spot Up,"Open, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,4,5:31,Marcus Domask,Spot Up,"Open, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,6:03,Marcus Domask,Cut,Other,Paint,1,3 Marcus Domask > Cut > Flash > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,6:10,Shawn Pipes,P&R Ball Handler,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Takes Early Jump Shot > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,6:56,Shawn Pipes,Transition,To basket,Paint,1,2 Shawn Pipes > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,4,7:20,Marcus Domask,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-14,Bosna@Ulm,4,7:57,Marcus Domask,Spot Up,"Open, 3PT",Corner 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,4,8:31,Edin Atic,Other,To basket,Paint,0,5 Edin Atic > Hand Off > From Dribble > Left > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,4,8:38,Edin Atic,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,4,9:39,Marcus Domask,Spot Up,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > Drives Right > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-14,Bosna@Ulm,3,0:54,Reginald Perry,Spot Up,"Open, mid-range",Mid-range,1,11 Reginald Perry > Spot-Up > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts
+2026-10-14,Bosna@Ulm,3,1:23,Adin Vrabac,Spot Up,To basket,Paint,0,7 Adin Vrabac > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,1:32,Darko Talic,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,3,2:14,Marcus Domask,Spot Up,"Guarded, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,3,2:46,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,3,3:34,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Left Wing > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,3,3:45,Adin Vrabac,Spot Up,"Dribble jumper, 3PT",Top 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,3,4:08,DeAndre Gholston,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,3,4:34,Shawn Pipes,Isolation,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > ISO > Right > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,3,5:25,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,6:51,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,7:23,Reginald Perry,Cut,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Cut > Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,7:49,Gary Browne,Spot Up,"Open, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,3,8:54,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts
+2026-10-14,Bosna@Ulm,3,9:12,Reginald Perry,P&R Roll Man,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,9:45,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,0,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,3,9:48,Reginald Perry,Transition,To basket,Paint,0,11 Reginald Perry > Transition > Trailer > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,2,0:06,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,0,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,2,0:08,DeAndre Gholston,Offensive Rebounds (Put Backs),Put-back attempt,Mid-range,0,4 DeAndre Gholston > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts
+2026-10-14,Bosna@Ulm,2,0:09,Edin Atic,Spot Up,"Guarded, 3PT",Corner 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,2,0:46,DeAndre Gholston,Spot Up,"Open, 3PT",Corner 3,0,5 Edin Atic > P&R Ball Handler > Left P&R > Side > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,2,1:22,Reginald Perry,Other,Hook,Paint,1,11 Reginald Perry > Post-Up > Flash Middle > Left Shoulder > No Dribble Move > To Hook > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,1:42,Adin Vrabac,Spot Up,"Guarded, 3PT",Corner 3,0,11 Reginald Perry > Post-Up > Flash Middle > Post Pin > Dribble Move > Defense Commits > Ball Delivered > 7 Adin Vrabac > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,2,2:25,DeAndre Gholston,Spot Up,"Open, 3PT",Top 3,0,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,2,3:01,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > First Middle > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,4:02,Adin Vrabac,Transition,To basket,Paint,1,7 Adin Vrabac > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,4:30,Reginald Perry,P&R Roll Man,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,5:04,Marcus Domask,Isolation,To basket,Paint,1,3 Marcus Domask > ISO > Top > Drives Left > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,5:43,Marcus Domask,Spot Up,"Open, 3PT",Wing 3,1,5 Edin Atic > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,2,6:11,Marcus Domask,Spot Up,"Guarded, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,2,6:50,Adin Vrabac,Cut,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > Cut > Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,8:23,Alija Islamovic,Cut,To basket,Paint,1,33 Alija Islamovic > Cut > Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,2,9:17,Marcus Domask,Transition,To basket,Paint,1,3 Marcus Domask > Transition > Right Wing > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,0:23,Edin Atic,Isolation,To basket,Paint,1,5 Edin Atic > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,0:52,Alija Islamovic,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Alija Islamovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,1:22,Alija Islamovic,P&R Roll Man,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Alija Islamovic > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,1,2:15,Darko Talic,Spot Up,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,3:06,Edin Atic,P&R Ball Handler,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,4:01,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,4:33,Shawn Pipes,Transition,To basket,Paint,1,2 Shawn Pipes > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,4:56,Ryan Hawkins,Spot Up,"Open, 3PT",Corner 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-14,Bosna@Ulm,1,5:27,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-14,Bosna@Ulm,1,6:08,Reginald Perry,P&R Roll Man,"Guarded, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,1,6:28,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,0,44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,1,7:12,Darko Talic,Spot Up,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 19 Darko Talic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,1,7:46,Reginald Perry,Isolation,To basket,Paint,1,11 Reginald Perry > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-10-14,Bosna@Ulm,1,8:27,Shawn Pipes,Transition,"Open, 3PT",Wing 3,0,2 Shawn Pipes > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-14,Bosna@Ulm,1,8:56,Shawn Pipes,Spot Up,"Open, 3PT",Wing 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-06,PAOK@Bosna,4,,Darko Talic,Spot Up,"Open, 3PT",Wing 3,0,19 Darko Talic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,4,0:03,Shawn Pipes,Isolation,"Dribble jumper, 3PT",Wing 3,0,2 Shawn Pipes > ISO > Top > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,4,0:54,Reginald Perry,Isolation,"Dribble jumper, mid-range",Mid-range,0,11 Reginald Perry > ISO > Right > Drives Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts
+2026-10-06,PAOK@Bosna,4,1:25,Reginald Perry,Isolation,"Dribble jumper, short (<17 ft)",Mid-range,1,11 Reginald Perry > ISO > Left > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts
+2026-10-06,PAOK@Bosna,4,3:24,Edin Atic,Spot Up,"Dribble jumper, 3PT",Top 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,4,4:13,Shawn Pipes,Offensive Rebounds (Put Backs),To basket,Paint,1,2 Shawn Pipes > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,4,4:18,Edin Atic,Offensive Rebounds (Put Backs),To basket,Paint,0,5 Edin Atic > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,4,4:18,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,4,4:42,Shawn Pipes,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,4,5:23,Gary Browne,Spot Up,"Guarded, 3PT",Wing 3,0,5 Edin Atic > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,4,7:57,Gary Browne,P&R Ball Handler,"Guarded, 3PT",Wing 3,1,14 Gary Browne > P&R Ball Handler > Right P&R > Baseline > Takes Early Jump Shot > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-10-06,PAOK@Bosna,4,9:20,Marcus Domask,Other,Other,Mid-range,0,3 Marcus Domask > Post-Up > Right Block > Left Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,0:01,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,0,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,0:04,Edin Atic,Isolation,"Dribble jumper, 3PT",Wing 3,0,5 Edin Atic > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,3,1:49,Gary Browne,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-06,PAOK@Bosna,3,1:49,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,0,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,2:47,Edin Atic,Cut,To basket,Paint,1,5 Edin Atic > Cut > Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,3,3:12,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,1,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,3,3:12,Reginald Perry,Other,To basket,Paint,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,4:55,DeAndre Gholston,Transition,To basket,Mid-range,0,4 DeAndre Gholston > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,5:27,Nikola Popovic,Other,To basket,Paint,1,21 Nikola Popovic > Post-Up > Flash Middle > Right Shoulder > No Dribble Move > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,3,6:15,Darko Talic,P&R Ball Handler,"Dribble jumper, 3PT",Top 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-06,PAOK@Bosna,3,7:04,DeAndre Gholston,Transition,To basket,Paint,1,4 DeAndre Gholston > Transition > Leak Outs > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,3,7:22,Nikola Popovic,Other,To basket,Paint,0,21 Nikola Popovic > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,3,9:02,DeAndre Gholston,Cut,To basket,Paint,1,4 DeAndre Gholston > Cut > Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,0:34,Shawn Pipes,Spot Up,"Open, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,2,1:57,Nikola Popovic,Cut,Other,Paint,0,21 Nikola Popovic > Cut > Flash > Miss 2 Pts
+2026-10-06,PAOK@Bosna,2,2:17,Reginald Perry,Spot Up,"Guarded, 3PT",Corner 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,2,2:47,Nikola Popovic,P&R Roll Man,To basket,Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,3:31,Nikola Popovic,Spot Up,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > Spot-Up > Drives Right > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,4:03,Reginald Perry,Offensive Rebounds (Put Backs),To basket,Paint,1,11 Reginald Perry > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,4:05,Gary Browne,P&R Ball Handler,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,2,5:34,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > Right P&R > Side > Go Away from Pick > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,2,5:51,Nikola Popovic,P&R Roll Man,To basket,Paint,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,2,6:36,Edin Atic,Isolation,To basket,Paint,1,5 Edin Atic > ISO > Top > Drives Right > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,8:07,Gary Browne,Transition,To basket,Paint,1,14 Gary Browne > Transition > Ballhandler > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,8:35,Edin Atic,Isolation,"Dribble jumper, 3PT",Top 3,0,5 Edin Atic > ISO > Top > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,2,9:13,Adin Vrabac,P&R Ball Handler,To basket,Paint,1,7 Adin Vrabac > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,2,9:47,Reginald Perry,Cut,To basket,Paint,0,11 Reginald Perry > Cut > Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,1,0:45,Gary Browne,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,14 Gary Browne > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-10-06,PAOK@Bosna,1,1:38,Shawn Pipes,Spot Up,"Guarded, 3PT",Wing 3,0,2 Shawn Pipes > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,1,2:07,Reginald Perry,P&R Roll Man,"Open, 3PT",Wing 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,1,3:11,Gary Browne,Spot Up,"Open, 3PT",Corner 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 14 Gary Browne > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-10-06,PAOK@Bosna,1,3:32,Edin Atic,P&R Ball Handler,"Dribble jumper, 3PT",Wing 3,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-10-06,PAOK@Bosna,1,4:10,Edin Atic,P&R Ball Handler,To basket,Mid-range,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,1,4:49,Nikola Popovic,P&R Roll Man,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,1,5:18,Nikola Popovic,Spot Up,"Open, 3PT",Top 3,0,19 Darko Talic > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-10-06,PAOK@Bosna,1,7:33,Shawn Pipes,P&R Ball Handler,To basket,Paint,1,2 Shawn Pipes > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts
+2026-10-06,PAOK@Bosna,1,7:37,Darko Talic,P&R Ball Handler,To basket,Mid-range,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-10-06,PAOK@Bosna,1,8:26,Shawn Pipes,P&R Ball Handler,"Dribble jumper, mid-range",Mid-range,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Medium/17' to <3p > Make 2 Pts
+2026-10-06,PAOK@Bosna,1,9:59,Nikola Popovic,P&R Roll Man,"Guarded, mid-range",Mid-range,1,19 Darko Talic > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Medium/17' to <3p > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,0:55,DeAndre Gholston,Isolation,"Dribble jumper, 3PT",Wing 3,1,4 DeAndre Gholston > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,4,1:39,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,2:19,Reginald Perry,Cut,Other,Mid-range,1,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Cut > Flash > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,2:58,Reginald Perry,Cut,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > Cut > Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,3:41,DeAndre Gholston,Spot Up,"Open, 3PT",Wing 3,1,4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,4,5:36,Adin Vrabac,Transition,To basket,Paint,0,7 Adin Vrabac > Transition > First Middle > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,6:06,Marcus Domask,Spot Up,"Open, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,4,6:56,Reginald Perry,Spot Up,"Guarded, 3PT",Wing 3,1,11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,4,7:44,Edin Atic,Spot Up,"Guarded, 3PT",Corner 3,0,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Edin Atic > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,4,8:49,Reginald Perry,P&R Roll Man,To basket,Paint,1,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,4,9:14,Reginald Perry,Spot Up,"Guarded, 3PT",Corner 3,0,2 Shawn Pipes > ISO > Right > Drives Right > Defense Commits > Ball Delivered > 11 Reginald Perry > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,3,,Shawn Pipes,Offensive Rebounds (Put Backs),To basket,Paint,1,2 Shawn Pipes > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,0:31,Reginald Perry,Other,To basket,Paint,0,11 Reginald Perry > Post-Up > Right Block > Right Shoulder > Dribble Move > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,1:37,Gary Browne,P&R Ball Handler,To basket,Paint,1,14 Gary Browne > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,2:16,Reginald Perry,Other,To basket,Paint,0,11 Reginald Perry > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,2:49,Shawn Pipes,Off Screen,"Open, 3PT",Corner 3,1,2 Shawn Pipes > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,3,5:17,Ryan Hawkins,Other,Other,Mid-range,1,44 Ryan Hawkins > Post-Up > Left Block > Left Shoulder > Dribble Move > To Jumper > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,6:20,Marcus Domask,Cut,To basket,Mid-range,0,19 Darko Talic > P&R Ball Handler > Left P&R > Baseline > Defense Commits > Ball Delivered > 3 Marcus Domask > Cut > Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,6:45,Marcus Domask,Offensive Rebounds (Put Backs),To basket,Paint,1,3 Marcus Domask > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,6:47,Nikola Popovic,Other,Hook,Paint,0,21 Nikola Popovic > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,3,8:51,Ryan Hawkins,Spot Up,"Guarded, 3PT",Corner 3,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,3,9:35,Nikola Popovic,Other,Hook,Mid-range,0,21 Nikola Popovic > Post-Up > Right Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,,Nikola Popovic,Offensive Rebounds (Put Backs),To basket,Paint,1,21 Nikola Popovic > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,0:01,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,2,0:49,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,0,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,0:52,Nikola Popovic,Cut,Other,Mid-range,0,21 Nikola Popovic > Cut > Flash > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,1:35,Ryan Hawkins,Offensive Rebounds (Put Backs),To basket,Paint,1,44 Ryan Hawkins > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,1:38,Shawn Pipes,P&R Ball Handler,To basket,Paint,0,2 Shawn Pipes > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,2:29,Shawn Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",Mid-range,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,2:42,Ryan Hawkins,Spot Up,"Open, 3PT",Wing 3,0,44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,2,3:14,Ryan Hawkins,Cut,To basket,Paint,1,44 Ryan Hawkins > Cut > Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,4:28,Nikola Popovic,P&R Roll Man,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,5:33,DeAndre Gholston,Spot Up,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 4 DeAndre Gholston > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,5:49,Shawn Pipes,Spot Up,To basket,Mid-range,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,6:26,Marcus Domask,Offensive Rebounds (Put Backs),To basket,Paint,1,3 Marcus Domask > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,6:31,Marcus Domask,Cut,To basket,Paint,0,19 Darko Talic > P&R Ball Handler > Left P&R > Baseline > Go Away from Pick > Defense Commits > Ball Delivered > 3 Marcus Domask > Cut > Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,7:11,Reginald Perry,P&R Roll Man,"Open, 3PT",Wing 3,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,2,8:12,Reginald Perry,Transition,To basket,Paint,1,11 Reginald Perry > Transition > Right Wing > To Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,9:09,Adin Vrabac,P&R Roll Man,To basket,Paint,1,3 Marcus Domask > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Adin Vrabac > P&R Roll Man > Rolls to Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,2,9:44,Reginald Perry,Other,To basket,Paint,0,11 Reginald Perry > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,,Edin Atic,Other,"Dribble jumper, 3PT",Top 3,1,5 Edin Atic > No Play Type > Dribble Jumper > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,0:52,Marcus Domask,Offensive Rebounds (Put Backs),To basket,Paint,1,3 Marcus Domask > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,0:56,Edin Atic,Transition,To basket,Paint,0,5 Edin Atic > Transition > Right Wing > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,1:50,Reginald Perry,P&R Roll Man,To basket,Mid-range,0,3 Marcus Domask > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Reginald Perry > P&R Roll Man > Rolls to Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,2:23,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,0,5 Edin Atic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,3:31,Shawn Pipes,Transition,To basket,Paint,0,2 Shawn Pipes > Transition > Ballhandler > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,4:03,Darko Talic,Transition,"Guarded, 3PT",Wing 3,0,19 Darko Talic > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,4:18,Nikola Popovic,Offensive Rebounds (Put Backs),To basket,Paint,0,21 Nikola Popovic > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,4:22,DeAndre Gholston,P&R Ball Handler,To basket,Paint,0,4 DeAndre Gholston > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,4:48,Shawn Pipes,Off Screen,"Open, 3PT",Wing 3,1,2 Shawn Pipes > Off Screen > To Shooter's Right > Flare > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,5:28,Shawn Pipes,Transition,To basket,Paint,1,2 Shawn Pipes > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts
+2026-09-30,Bosna@Lietkabelis,1,5:50,Nikola Popovic,P&R Roll Man,"Guarded, 3PT",Top 3,0,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Nikola Popovic > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,6:15,Darko Talic,P&R Ball Handler,To basket,Paint,1,19 Darko Talic > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,6:23,Shawn Pipes,Spot Up,"Dribble jumper, short (<17 ft)",Mid-range,0,19 Darko Talic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Shawn Pipes > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+2026-09-30,Bosna@Lietkabelis,1,7:22,DeAndre Gholston,Isolation,"Dribble jumper, 3PT",Wing 3,0,4 DeAndre Gholston > ISO > Left > Early Jumper > Dribble Jumper > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,8:11,Ryan Hawkins,Spot Up,"Guarded, 3PT",Wing 3,1,2 Shawn Pipes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 44 Ryan Hawkins > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,8:51,DeAndre Gholston,Spot Up,"Guarded, 3PT",Top 3,0,4 DeAndre Gholston > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+2026-09-30,Bosna@Lietkabelis,1,9:33,Nikola Popovic,Cut,To basket,Paint,1,21 Nikola Popovic > Cut > Basket > Make 2 Pts

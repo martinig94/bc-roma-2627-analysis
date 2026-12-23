@@ -1,0 +1,161 @@
+player,dimension,category,fgm,fga
+Brown,play_type,P&R Roll Man,4,11
+Brown,play_type,Cut,6,9
+Brown,play_type,Other,2,4
+Brown,play_type,Transition,5,7
+Brown,play_type,Offensive Rebounds (Put Backs),3,3
+Brown,shot_location,Paint,20,33
+Brown,shot_location,Mid-range,0,1
+Christon,play_type,P&R Ball Handler,9,19
+Christon,play_type,Spot Up,4,10
+Christon,play_type,Transition,1,5
+Christon,play_type,Isolation,2,7
+Christon,play_type,Other,2,6
+Christon,play_type,Cut,1,1
+Christon,play_type,Off Screen,1,2
+Christon,shot_location,Paint,8,16
+Christon,shot_location,Mid-range,9,23
+Christon,shot_location,Top 3,1,7
+Christon,shot_location,Wing 3,2,4
+Coleman,play_type,Cut,6,8
+Coleman,play_type,Offensive Rebounds (Put Backs),4,4
+Coleman,play_type,Other,1,1
+Coleman,play_type,Transition,2,2
+Coleman,play_type,P&R Roll Man,1,1
+Coleman,shot_location,Paint,13,15
+Coleman,shot_location,Mid-range,1,1
+Flagg,play_type,Spot Up,21,44
+Flagg,play_type,Transition,6,17
+Flagg,play_type,P&R Ball Handler,4,18
+Flagg,play_type,Other,8,17
+Flagg,play_type,Off Screen,7,11
+Flagg,play_type,Isolation,2,8
+Flagg,play_type,Cut,3,5
+Flagg,play_type,Offensive Rebounds (Put Backs),3,5
+Flagg,play_type,P&R Roll Man,0,2
+Flagg,shot_location,Mid-range,13,40
+Flagg,shot_location,Paint,24,41
+Flagg,shot_location,Wing 3,8,20
+Flagg,shot_location,Corner 3,8,18
+Flagg,shot_location,Top 3,1,8
+Gravett,play_type,P&R Ball Handler,14,29
+Gravett,play_type,Spot Up,3,16
+Gravett,play_type,Isolation,0,7
+Gravett,play_type,Transition,2,9
+Gravett,play_type,Off Screen,0,2
+Gravett,play_type,Other,0,2
+Gravett,play_type,Cut,0,1
+Gravett,shot_location,Top 3,4,12
+Gravett,shot_location,Paint,10,23
+Gravett,shot_location,Wing 3,1,12
+Gravett,shot_location,Mid-range,4,9
+Gravett,shot_location,Corner 3,0,10
+Grazulis,play_type,Spot Up,6,23
+Grazulis,play_type,Other,7,14
+Grazulis,play_type,P&R Roll Man,10,16
+Grazulis,play_type,Transition,4,5
+Grazulis,play_type,Offensive Rebounds (Put Backs),3,4
+Grazulis,play_type,Cut,2,4
+Grazulis,play_type,Off Screen,0,1
+Grazulis,shot_location,Wing 3,8,16
+Grazulis,shot_location,Top 3,2,7
+Grazulis,shot_location,Paint,21,29
+Grazulis,shot_location,Corner 3,0,6
+Grazulis,shot_location,Mid-range,1,9
+Green,play_type,P&R Ball Handler,8,15
+Green,play_type,Off Screen,4,12
+Green,play_type,Spot Up,4,10
+Green,play_type,Isolation,8,10
+Green,play_type,Transition,4,7
+Green,play_type,Other,1,2
+Green,play_type,Cut,1,1
+Green,shot_location,Paint,5,7
+Green,shot_location,Wing 3,5,15
+Green,shot_location,Mid-range,16,27
+Green,shot_location,Top 3,4,7
+Green,shot_location,Corner 3,0,1
+Miles,play_type,Other,1,1
+Miles,play_type,Spot Up,0,2
+Miles,play_type,P&R Roll Man,1,2
+Miles,play_type,Transition,0,1
+Miles,play_type,Cut,1,1
+Miles,play_type,Isolation,0,1
+Miles,play_type,Off Screen,0,1
+Miles,shot_location,Paint,1,2
+Miles,shot_location,Wing 3,1,4
+Miles,shot_location,Mid-range,1,3
+Moraschini,play_type,P&R Ball Handler,6,30
+Moraschini,play_type,Spot Up,6,22
+Moraschini,play_type,Other,2,6
+Moraschini,play_type,Transition,3,5
+Moraschini,play_type,Isolation,2,4
+Moraschini,play_type,Off Screen,2,2
+Moraschini,play_type,Offensive Rebounds (Put Backs),1,1
+Moraschini,shot_location,Paint,5,12
+Moraschini,shot_location,Top 3,4,9
+Moraschini,shot_location,Wing 3,7,28
+Moraschini,shot_location,Corner 3,2,6
+Moraschini,shot_location,Mid-range,4,15
+Moretti,play_type,P&R Ball Handler,5,19
+Moretti,play_type,Spot Up,7,19
+Moretti,play_type,Transition,6,12
+Moretti,play_type,Other,2,3
+Moretti,play_type,Isolation,0,3
+Moretti,play_type,Cut,2,2
+Moretti,play_type,Off Screen,0,1
+Moretti,play_type,P&R Roll Man,1,1
+Moretti,play_type,Offensive Rebounds (Put Backs),0,1
+Moretti,shot_location,Corner 3,2,10
+Moretti,shot_location,Mid-range,2,10
+Moretti,shot_location,Wing 3,10,22
+Moretti,shot_location,Top 3,2,5
+Moretti,shot_location,Paint,7,14
+Okeke,play_type,P&R Roll Man,7,9
+Okeke,play_type,Cut,6,9
+Okeke,play_type,Offensive Rebounds (Put Backs),2,7
+Okeke,play_type,Transition,2,3
+Okeke,play_type,Other,0,1
+Okeke,play_type,Isolation,0,1
+Okeke,shot_location,Paint,17,26
+Okeke,shot_location,Mid-range,0,4
+Olisevicius,play_type,Spot Up,16,41
+Olisevicius,play_type,Transition,11,16
+Olisevicius,play_type,Other,7,14
+Olisevicius,play_type,Cut,10,13
+Olisevicius,play_type,P&R Roll Man,4,7
+Olisevicius,play_type,Off Screen,3,7
+Olisevicius,play_type,Offensive Rebounds (Put Backs),2,5
+Olisevicius,play_type,Isolation,0,1
+Olisevicius,shot_location,Wing 3,13,26
+Olisevicius,shot_location,Paint,16,26
+Olisevicius,shot_location,Mid-range,14,29
+Olisevicius,shot_location,Corner 3,6,15
+Olisevicius,shot_location,Top 3,4,8
+Parravicini,play_type,Spot Up,1,1
+Parravicini,shot_location,Wing 3,1,1
+Smith,play_type,P&R Ball Handler,9,21
+Smith,play_type,Transition,3,7
+Smith,play_type,Isolation,2,4
+Smith,play_type,Other,0,4
+Smith,play_type,Spot Up,1,3
+Smith,play_type,Offensive Rebounds (Put Backs),1,1
+Smith,shot_location,Paint,8,16
+Smith,shot_location,Mid-range,4,14
+Smith,shot_location,Wing 3,1,6
+Smith,shot_location,Top 3,3,4
+Udom,play_type,Spot Up,0,7
+Udom,play_type,Cut,1,3
+Udom,play_type,Other,0,2
+Udom,play_type,Offensive Rebounds (Put Backs),0,1
+Udom,play_type,Transition,0,1
+Udom,shot_location,Mid-range,0,1
+Udom,shot_location,Corner 3,0,2
+Udom,shot_location,Paint,1,9
+Udom,shot_location,Wing 3,0,2
+Ventura,play_type,Spot Up,2,4
+Ventura,play_type,Transition,2,2
+Ventura,play_type,Cut,1,2
+Ventura,play_type,Offensive Rebounds (Put Backs),1,1
+Ventura,shot_location,Corner 3,2,3
+Ventura,shot_location,Paint,4,5
+Ventura,shot_location,Mid-range,0,1

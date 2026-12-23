@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Cantu",
+    "abbr": "NGC",
+    "team_id": "54457df1300969b132fd0dd7"
+  },
+  "competition": "Serie A",
+  "game": "Serie A round 13, home, Sun 27 Dec 2026",
+  "game_short": "Serie A, Sun 27 Dec",
+  "game_date": "2026-12-27",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "23 Dec 2026",
+  "author": "Giulia Martini"
+}
