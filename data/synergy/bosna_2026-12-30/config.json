@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Bosna",
+    "abbr": "BOS",
+    "games": 11,
+    "games_all": 21
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 11,
+    "games_all": 23
+  },
+  "league": "EuroCup",
+  "competition": "EuroCup",
+  "league_games_each": 11,
+  "season": "2026-27",
+  "date": "23 Dec 2026",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

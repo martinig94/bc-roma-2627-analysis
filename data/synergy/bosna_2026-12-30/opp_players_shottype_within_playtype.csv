@@ -1,0 +1,106 @@
+player,play_type,shot_type,fga,fgm
+Atic,Isolation,"Dribble jumper, 3PT",6,2
+Atic,Isolation,To basket,3,2
+Atic,P&R Ball Handler,To basket,10,5
+Atic,P&R Ball Handler,"Dribble jumper, 3PT",5,1
+Atic,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Atic,Spot Up,"Guarded, 3PT",10,4
+Atic,Spot Up,"Open, 3PT",5,3
+Atic,Spot Up,To basket,3,0
+Atic,Spot Up,"Dribble jumper, 3PT",2,0
+Atic,Spot Up,"Open, mid-range",1,1
+Atic,Transition,To basket,11,8
+Atic,Transition,"Open, 3PT",1,0
+Browne,P&R Ball Handler,To basket,10,4
+Browne,P&R Ball Handler,"Dribble jumper, 3PT",3,0
+Browne,P&R Ball Handler,"Dribble jumper, short (<17 ft)",3,0
+Browne,P&R Ball Handler,"Dribble jumper, mid-range",2,1
+Browne,P&R Ball Handler,"Guarded, 3PT",1,1
+Browne,Spot Up,"Guarded, 3PT",6,3
+Browne,Spot Up,To basket,4,0
+Browne,Spot Up,"Open, 3PT",3,2
+Domask,Spot Up,"Open, 3PT",5,2
+Domask,Spot Up,"Guarded, 3PT",4,2
+Domask,Spot Up,"Dribble jumper, 3PT",2,0
+Domask,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Domask,Spot Up,To basket,1,1
+Gholston,Isolation,"Dribble jumper, 3PT",5,2
+Gholston,Isolation,To basket,2,1
+Gholston,Isolation,"Dribble jumper, mid-range",2,1
+Gholston,P&R Ball Handler,To basket,9,1
+Gholston,P&R Ball Handler,"Dribble jumper, 3PT",4,2
+Gholston,P&R Ball Handler,"Dribble jumper, mid-range",2,2
+Gholston,P&R Ball Handler,"Dribble jumper, short (<17 ft)",2,1
+Gholston,Spot Up,"Guarded, 3PT",6,1
+Gholston,Spot Up,To basket,4,2
+Gholston,Spot Up,"Dribble jumper, short (<17 ft)",4,1
+Gholston,Spot Up,"Open, 3PT",4,1
+Gholston,Spot Up,"Dribble jumper, 3PT",3,1
+Gholston,Spot Up,"Dribble jumper, mid-range",1,0
+Gholston,Transition,To basket,12,10
+Gholston,Transition,"Open, 3PT",1,1
+Gholston,Transition,"Open, short (<17 ft)",1,0
+Gholston,Transition,"Dribble jumper, 3PT",1,0
+Gholston,Transition,"Dribble jumper, short (<17 ft)",1,1
+Hawkins,Cut,To basket,10,7
+Hawkins,Cut,Other,1,1
+Hawkins,Spot Up,"Guarded, 3PT",12,6
+Hawkins,Spot Up,"Open, 3PT",6,3
+Hawkins,Spot Up,To basket,2,0
+Hawkins,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Perry,Cut,To basket,10,5
+Perry,Cut,Other,2,1
+Perry,Isolation,To basket,6,2
+Perry,Isolation,"Dribble jumper, mid-range",1,0
+Perry,Isolation,"Dribble jumper, short (<17 ft)",1,1
+Perry,Offensive Rebounds (Put Backs),To basket,10,5
+Perry,Other,To basket,9,4
+Perry,Other,Other,8,1
+Perry,Other,Hook,6,3
+Perry,P&R Roll Man,To basket,24,17
+Perry,P&R Roll Man,"Open, 3PT",6,2
+Perry,P&R Roll Man,"Guarded, 3PT",5,0
+Perry,P&R Roll Man,"Guarded, short (<17 ft)",1,1
+Perry,Spot Up,"Guarded, 3PT",10,3
+Perry,Spot Up,To basket,4,2
+Perry,Spot Up,"Open, 3PT",3,2
+Perry,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Perry,Spot Up,"Guarded, mid-range",1,0
+Perry,Spot Up,"Open, mid-range",1,1
+Perry,Transition,To basket,9,7
+Perry,Transition,"Guarded, 3PT",1,1
+Perry,Transition,"Dribble jumper, mid-range",1,0
+Pipes,P&R Ball Handler,To basket,11,3
+Pipes,P&R Ball Handler,"Dribble jumper, 3PT",11,6
+Pipes,P&R Ball Handler,"Dribble jumper, short (<17 ft)",6,2
+Pipes,P&R Ball Handler,"Dribble jumper, mid-range",3,3
+Pipes,P&R Ball Handler,"Guarded, 3PT",1,0
+Pipes,Spot Up,"Guarded, 3PT",6,4
+Pipes,Spot Up,"Open, 3PT",5,2
+Pipes,Spot Up,"Dribble jumper, 3PT",3,1
+Pipes,Spot Up,To basket,3,1
+Pipes,Spot Up,"Dribble jumper, short (<17 ft)",2,1
+Pipes,Transition,To basket,11,5
+Pipes,Transition,"Open, 3PT",2,0
+Pipes,Transition,"Dribble jumper, 3PT",1,0
+Popovic,Cut,Other,7,1
+Popovic,Cut,To basket,7,7
+Popovic,Other,Hook,6,2
+Popovic,Other,To basket,4,2
+Popovic,Other,Other,1,0
+Popovic,P&R Roll Man,To basket,24,20
+Popovic,P&R Roll Man,"Open, mid-range",1,1
+Popovic,P&R Roll Man,"Open, 3PT",1,0
+Popovic,P&R Roll Man,"Guarded, mid-range",1,1
+Popovic,P&R Roll Man,"Guarded, 3PT",1,0
+Talic,P&R Ball Handler,To basket,14,6
+Talic,P&R Ball Handler,"Dribble jumper, mid-range",4,1
+Talic,P&R Ball Handler,"Dribble jumper, 3PT",2,1
+Talic,Spot Up,"Guarded, 3PT",9,4
+Talic,Spot Up,To basket,1,1
+Talic,Spot Up,"Open, 3PT",1,0
+Vrabac,Spot Up,"Open, 3PT",4,2
+Vrabac,Spot Up,"Guarded, 3PT",3,1
+Vrabac,Spot Up,To basket,3,1
+Vrabac,Spot Up,"Open, mid-range",1,0
+Vrabac,Spot Up,"Dribble jumper, 3PT",1,0

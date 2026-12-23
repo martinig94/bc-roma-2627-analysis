@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+Cantu,offense,PPP,0.906,12
+Cantu,offense,Possessions/game,86.6,12
+Cantu,offense,eFG%,50.6,12
+Cantu,offense,TO%,16,12
+Cantu,offense,%FT,11.8,12
+Cantu,offense,Score%,42.3,12
+Cantu,offense,FG%,43.8,12
+Cantu,defense,PPP,1.021,12
+Cantu,defense,Possessions/game,87.9,12
+Cantu,defense,eFG%,54.9,12
+Cantu,defense,TO%,11.8,12
+Cantu,defense,%FT,11.6,12
+Cantu,defense,Score%,46.9,12
+Cantu,defense,FG%,48.5,12
+BC Roma,offense,PPP,0.993,23
+BC Roma,offense,Possessions/game,90,23
+BC Roma,offense,eFG%,55.1,23
+BC Roma,offense,TO%,16.5,23
+BC Roma,offense,%FT,12.6,23
+BC Roma,offense,Score%,44.6,23
+BC Roma,offense,FG%,47.2,23
+BC Roma,defense,PPP,0.994,23
+BC Roma,defense,Possessions/game,91.7,23
+BC Roma,defense,eFG%,53.5,23
+BC Roma,defense,TO%,13.7,23
+BC Roma,defense,%FT,13.3,23
+BC Roma,defense,Score%,44.6,23
+BC Roma,defense,FG%,45.6,23

@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Bosna",
+    "abbr": "BOS",
+    "team_id": "54457df0300969b132fd0d8d"
+  },
+  "competition": "EuroCup",
+  "game": "EuroCup, away, Wed 30 Dec 2026",
+  "game_short": "EuroCup, Wed 30 Dec",
+  "game_date": "2026-12-30",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "23 Dec 2026",
+  "author": "Giulia Martini"
+}

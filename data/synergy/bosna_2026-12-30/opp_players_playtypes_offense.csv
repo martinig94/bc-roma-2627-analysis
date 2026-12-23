@@ -1,0 +1,96 @@
+player,play_type,poss,pts,ppp,full
+Atic,P&R Ball Handler,26,16,0.615,Edin Atic
+Atic,Spot Up,22,23,1.045,Edin Atic
+Atic,Transition,18,19,1.056,Edin Atic
+Atic,Cut,9,7,0.778,Edin Atic
+Atic,Isolation,9,10,1.111,Edin Atic
+Atic,Miscellaneous Plays,8,7,0.875,Edin Atic
+Atic,Handoffs,5,0,0,Edin Atic
+Atic,Offensive Rebounds (Put Backs),2,2,1,Edin Atic
+Atic,Off Screen,2,0,0,Edin Atic
+Atic,Post-Up,1,0,0,Edin Atic
+Banks,Miscellaneous Plays,11,6,0.545,James Banks
+Banks,P&R Roll Man,7,8,1.143,James Banks
+Banks,Offensive Rebounds (Put Backs),3,2,0.667,James Banks
+Banks,Transition,2,2,1,James Banks
+Banks,Cut,2,4,2,James Banks
+Browne,P&R Ball Handler,28,13,0.464,Gary Browne
+Browne,Spot Up,16,17,1.063,Gary Browne
+Browne,Transition,10,16,1.6,Gary Browne
+Browne,Isolation,7,2,0.286,Gary Browne
+Browne,Miscellaneous Plays,7,2,0.286,Gary Browne
+Browne,Handoffs,2,0,0,Gary Browne
+Browne,Cut,1,2,2,Gary Browne
+Domask,Spot Up,14,17,1.214,Marcus Domask
+Domask,Cut,10,11,1.1,Marcus Domask
+Domask,Transition,9,13,1.444,Marcus Domask
+Domask,P&R Ball Handler,8,6,0.75,Marcus Domask
+Domask,Offensive Rebounds (Put Backs),6,6,1,Marcus Domask
+Domask,Post-Up,4,0,0,Marcus Domask
+Domask,Isolation,1,2,2,Marcus Domask
+Domask,Handoffs,1,2,2,Marcus Domask
+Domask,Off Screen,1,0,0,Marcus Domask
+Domask,Miscellaneous Plays,1,0,0,Marcus Domask
+Gholston,P&R Ball Handler,31,20,0.645,DeAndre Gholston
+Gholston,Spot Up,27,19,0.704,DeAndre Gholston
+Gholston,Transition,23,27,1.174,DeAndre Gholston
+Gholston,Isolation,11,13,1.182,DeAndre Gholston
+Gholston,Cut,5,5,1,DeAndre Gholston
+Gholston,Offensive Rebounds (Put Backs),3,2,0.667,DeAndre Gholston
+Gholston,Off Screen,2,6,3,DeAndre Gholston
+Gholston,Miscellaneous Plays,2,3,1.5,DeAndre Gholston
+Gholston,Handoffs,1,0,0,DeAndre Gholston
+Hawkins,Spot Up,22,27,1.227,Ryan Hawkins
+Hawkins,Cut,12,16,1.333,Ryan Hawkins
+Hawkins,Offensive Rebounds (Put Backs),8,8,1,Ryan Hawkins
+Hawkins,Transition,6,7,1.167,Ryan Hawkins
+Hawkins,Miscellaneous Plays,6,4,0.667,Ryan Hawkins
+Hawkins,P&R Roll Man,4,3,0.75,Ryan Hawkins
+Hawkins,Off Screen,2,3,1.5,Ryan Hawkins
+Hawkins,Post-Up,1,2,2,Ryan Hawkins
+Islamovic,P&R Roll Man,4,4,1,Alija Islamovic
+Islamovic,Cut,1,2,2,Alija Islamovic
+Perry,P&R Roll Man,45,57,1.267,Reginald Perry
+Perry,Post-Up,29,20,0.69,Reginald Perry
+Perry,Spot Up,23,26,1.13,Reginald Perry
+Perry,Transition,20,23,1.15,Reginald Perry
+Perry,Offensive Rebounds (Put Backs),16,19,1.188,Reginald Perry
+Perry,Cut,12,12,1,Reginald Perry
+Perry,Miscellaneous Plays,11,6,0.545,Reginald Perry
+Perry,Isolation,10,7,0.7,Reginald Perry
+Perry,P&R Ball Handler,1,2,2,Reginald Perry
+Perry,Off Screen,1,2,2,Reginald Perry
+Pipes,P&R Ball Handler,44,48,1.091,Shawn Pipes
+Pipes,Spot Up,23,27,1.174,Shawn Pipes
+Pipes,Transition,20,14,0.7,Shawn Pipes
+Pipes,Miscellaneous Plays,9,8,0.889,Shawn Pipes
+Pipes,Isolation,8,10,1.25,Shawn Pipes
+Pipes,Off Screen,6,6,1,Shawn Pipes
+Pipes,Handoffs,5,9,1.8,Shawn Pipes
+Pipes,Cut,2,4,2,Shawn Pipes
+Pipes,Offensive Rebounds (Put Backs),2,4,2,Shawn Pipes
+Popovic,P&R Roll Man,39,58,1.487,Nikola Popovic
+Popovic,Post-Up,17,10,0.588,Nikola Popovic
+Popovic,Cut,15,18,1.2,Nikola Popovic
+Popovic,Miscellaneous Plays,8,5,0.625,Nikola Popovic
+Popovic,Offensive Rebounds (Put Backs),7,2,0.286,Nikola Popovic
+Popovic,Transition,5,4,0.8,Nikola Popovic
+Popovic,Spot Up,4,3,0.75,Nikola Popovic
+Popovic,Isolation,1,2,2,Nikola Popovic
+Talic,P&R Ball Handler,33,23,0.697,Darko Talic
+Talic,Spot Up,13,16,1.231,Darko Talic
+Talic,Transition,9,6,0.667,Darko Talic
+Talic,Miscellaneous Plays,8,6,0.75,Darko Talic
+Talic,Isolation,4,2,0.5,Darko Talic
+Talic,Handoffs,2,2,1,Darko Talic
+Talic,Cut,1,1,1,Darko Talic
+Talic,Offensive Rebounds (Put Backs),1,0,0,Darko Talic
+Vrabac,Spot Up,14,12,0.857,Adin Vrabac
+Vrabac,Transition,11,14,1.273,Adin Vrabac
+Vrabac,P&R Roll Man,7,9,1.286,Adin Vrabac
+Vrabac,Post-Up,4,1,0.25,Adin Vrabac
+Vrabac,Miscellaneous Plays,4,4,1,Adin Vrabac
+Vrabac,P&R Ball Handler,2,2,1,Adin Vrabac
+Vrabac,Cut,2,2,1,Adin Vrabac
+Vrabac,Offensive Rebounds (Put Backs),2,2,1,Adin Vrabac
+Vrabac,Handoffs,1,0,0,Adin Vrabac

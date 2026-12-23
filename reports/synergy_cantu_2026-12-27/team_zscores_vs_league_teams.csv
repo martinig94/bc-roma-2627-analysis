@@ -1,0 +1,49 @@
+team,side,metric,value,league_mean,league_sd,z_better_is_higher,basis
+BC Roma,offense,PPP,0.993,0.979,0.049,0.289,all_games
+BC Roma,offense,eFG%,55.1,53.162,2.402,0.807,all_games
+BC Roma,offense,TO%,16.5,14.356,1.464,-1.464,all_games
+BC Roma,offense,%FT,12.6,13.319,1.657,-0.434,all_games
+BC Roma,offense,Score%,44.6,44.569,2.223,0.014,all_games
+BC Roma,offense,FG%,47.2,45.731,1.961,0.749,all_games
+Cantu,offense,PPP,0.906,0.979,0.049,-1.497,all_games
+Cantu,offense,eFG%,50.6,53.162,2.402,-1.067,all_games
+Cantu,offense,TO%,16.0,14.356,1.464,-1.123,all_games
+Cantu,offense,%FT,11.8,13.319,1.657,-0.916,all_games
+Cantu,offense,Score%,42.3,44.569,2.223,-1.02,all_games
+Cantu,offense,FG%,43.8,45.731,1.961,-0.985,all_games
+BC Roma,defense,PPP,0.994,0.979,0.044,-0.328,all_games
+BC Roma,defense,eFG%,53.5,53.144,2.542,-0.14,all_games
+BC Roma,defense,TO%,13.7,14.338,2.078,-0.307,all_games
+BC Roma,defense,%FT,13.3,13.338,1.593,0.024,all_games
+BC Roma,defense,Score%,44.6,44.581,1.714,-0.011,all_games
+BC Roma,defense,FG%,45.6,45.712,2.377,0.047,all_games
+Cantu,defense,PPP,1.021,0.979,0.044,-0.938,all_games
+Cantu,defense,eFG%,54.9,53.144,2.542,-0.691,all_games
+Cantu,defense,TO%,11.8,14.338,2.078,-1.221,all_games
+Cantu,defense,%FT,11.6,13.338,1.593,1.091,all_games
+Cantu,defense,Score%,46.9,44.581,1.714,-1.353,all_games
+Cantu,defense,FG%,48.5,45.712,2.377,-1.173,all_games
+BC Roma,offense,PPP,1.036,0.979,0.049,1.171,competition_only
+BC Roma,offense,eFG%,57.0,53.162,2.402,1.598,competition_only
+BC Roma,offense,TO%,14.4,14.356,1.464,-0.03,competition_only
+BC Roma,offense,%FT,11.3,13.319,1.657,-1.218,competition_only
+BC Roma,offense,Score%,46.1,44.569,2.223,0.689,competition_only
+BC Roma,offense,FG%,48.4,45.731,1.961,1.361,competition_only
+Cantu,offense,PPP,0.906,0.979,0.049,-1.497,competition_only
+Cantu,offense,eFG%,50.6,53.162,2.402,-1.067,competition_only
+Cantu,offense,TO%,16.0,14.356,1.464,-1.123,competition_only
+Cantu,offense,%FT,11.8,13.319,1.657,-0.916,competition_only
+Cantu,offense,Score%,42.3,44.569,2.223,-1.02,competition_only
+Cantu,offense,FG%,43.8,45.731,1.961,-0.985,competition_only
+BC Roma,defense,PPP,1.053,0.979,0.044,-1.662,competition_only
+BC Roma,defense,eFG%,56.3,53.144,2.542,-1.242,competition_only
+BC Roma,defense,TO%,13.0,14.338,2.078,-0.644,competition_only
+BC Roma,defense,%FT,14.9,13.338,1.593,-0.981,competition_only
+BC Roma,defense,Score%,46.6,44.581,1.714,-1.178,competition_only
+BC Roma,defense,FG%,47.3,45.712,2.377,-0.668,competition_only
+Cantu,defense,PPP,1.021,0.979,0.044,-0.938,competition_only
+Cantu,defense,eFG%,54.9,53.144,2.542,-0.691,competition_only
+Cantu,defense,TO%,11.8,14.338,2.078,-1.221,competition_only
+Cantu,defense,%FT,11.6,13.338,1.593,1.091,competition_only
+Cantu,defense,Score%,46.9,44.581,1.714,-1.353,competition_only
+Cantu,defense,FG%,48.5,45.712,2.377,-1.173,competition_only

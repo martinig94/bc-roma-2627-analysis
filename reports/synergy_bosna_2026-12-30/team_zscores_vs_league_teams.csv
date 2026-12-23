@@ -1,0 +1,49 @@
+team,side,metric,value,league_mean,league_sd,z_better_is_higher,basis
+BC Roma,offense,PPP,0.993,0.962,0.058,0.544,all_games
+BC Roma,offense,eFG%,55.1,52.984,3.33,0.635,all_games
+BC Roma,offense,TO%,16.5,15.534,1.541,-0.627,all_games
+BC Roma,offense,%FT,12.6,13.141,1.413,-0.383,all_games
+BC Roma,offense,Score%,44.6,43.847,2.474,0.304,all_games
+BC Roma,offense,FG%,47.2,46.003,2.875,0.416,all_games
+Bosna,offense,PPP,0.988,0.962,0.058,0.458,all_games
+Bosna,offense,eFG%,54.0,52.984,3.33,0.305,all_games
+Bosna,offense,TO%,16.0,15.534,1.541,-0.302,all_games
+Bosna,offense,%FT,15.2,13.141,1.413,1.458,all_games
+Bosna,offense,Score%,45.6,43.847,2.474,0.709,all_games
+Bosna,offense,FG%,48.0,46.003,2.875,0.695,all_games
+BC Roma,defense,PPP,0.994,0.961,0.049,-0.667,all_games
+BC Roma,defense,eFG%,53.5,52.962,2.562,-0.21,all_games
+BC Roma,defense,TO%,13.7,15.584,2.124,-0.887,all_games
+BC Roma,defense,%FT,13.3,13.141,1.275,-0.125,all_games
+BC Roma,defense,Score%,44.6,43.797,2.176,-0.369,all_games
+BC Roma,defense,FG%,45.6,45.95,2.421,0.145,all_games
+Bosna,defense,PPP,0.929,0.961,0.049,0.646,all_games
+Bosna,defense,eFG%,48.9,52.962,2.562,1.585,all_games
+Bosna,defense,TO%,12.9,15.584,2.124,-1.264,all_games
+Bosna,defense,%FT,11.6,13.141,1.275,1.209,all_games
+Bosna,defense,Score%,42.3,43.797,2.176,0.688,all_games
+Bosna,defense,FG%,42.8,45.95,2.421,1.301,all_games
+BC Roma,offense,PPP,0.946,0.962,0.058,-0.268,competition_only
+BC Roma,offense,eFG%,52.8,52.984,3.33,-0.055,competition_only
+BC Roma,offense,TO%,18.9,15.534,1.541,-2.184,competition_only
+BC Roma,offense,%FT,14.1,13.141,1.413,0.679,competition_only
+BC Roma,offense,Score%,42.9,43.847,2.474,-0.383,competition_only
+BC Roma,offense,FG%,45.8,46.003,2.875,-0.071,competition_only
+Bosna,offense,PPP,0.966,0.962,0.058,0.077,competition_only
+Bosna,offense,eFG%,54.1,52.984,3.33,0.335,competition_only
+Bosna,offense,TO%,18.7,15.534,1.541,-2.054,competition_only
+Bosna,offense,%FT,14.3,13.141,1.413,0.821,competition_only
+Bosna,offense,Score%,44.6,43.847,2.474,0.304,competition_only
+Bosna,offense,FG%,48.1,46.003,2.875,0.729,competition_only
+BC Roma,defense,PPP,0.929,0.961,0.049,0.646,competition_only
+BC Roma,defense,eFG%,50.5,52.962,2.562,0.961,competition_only
+BC Roma,defense,TO%,14.4,15.584,2.124,-0.558,competition_only
+BC Roma,defense,%FT,11.6,13.141,1.275,1.209,competition_only
+BC Roma,defense,Score%,42.3,43.797,2.176,0.688,competition_only
+BC Roma,defense,FG%,43.8,45.95,2.421,0.888,competition_only
+Bosna,defense,PPP,0.949,0.961,0.049,0.242,competition_only
+Bosna,defense,eFG%,50.7,52.962,2.562,0.883,competition_only
+Bosna,defense,TO%,14.4,15.584,2.124,-0.558,competition_only
+Bosna,defense,%FT,11.0,13.141,1.275,1.68,competition_only
+Bosna,defense,Score%,42.9,43.797,2.176,0.412,competition_only
+Bosna,defense,FG%,44.3,45.95,2.421,0.681,competition_only
