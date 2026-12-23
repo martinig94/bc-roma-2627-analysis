@@ -179,3 +179,8 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 178,18,2026-12-18,BAR,Fc Barcelona,97,VIR,Virtus Bologna,106,True
 179,18,2026-12-18,MUN,Fc Bayern Munich,70,PAN,Panathinaikos Aktor Athens,85,True
 180,18,2026-12-18,OLY,Olympiacos Piraeus,80,PAR,Partizan Mozzart Bet Belgrade,71,True
+181,19,2026-12-22,BES,Besiktas Fuzul Istanbul,71,ULK,Fenerbahce Tarfin Istanbul,90,True
+182,19,2026-12-22,HTA,Hapoel Ibi Tel Aviv,101,PAR,Partizan Mozzart Bet Belgrade,90,True
+183,19,2026-12-22,ASV,Ldlc Asvel Villeurbanne,85,BAR,Fc Barcelona,93,True
+184,19,2026-12-22,MUN,Fc Bayern Munich,71,OLY,Olympiacos Piraeus,94,True
+185,19,2026-12-22,VIR,Virtus Bologna,113,MAD,Real Madrid,105,True
