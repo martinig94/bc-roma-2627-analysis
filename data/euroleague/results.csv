@@ -184,3 +184,8 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 183,19,2026-12-22,ASV,Ldlc Asvel Villeurbanne,85,BAR,Fc Barcelona,93,True
 184,19,2026-12-22,MUN,Fc Bayern Munich,71,OLY,Olympiacos Piraeus,94,True
 185,19,2026-12-22,VIR,Virtus Bologna,113,MAD,Real Madrid,105,True
+186,19,2026-12-23,RED,Crvena Zvezda Meridianbet Belgrade,82,BAS,Kosner Baskonia Vitoria-Gasteiz,73,True
+187,19,2026-12-23,DUB,Dubai Basketball,73,PAN,Panathinaikos Aktor Athens,70,True
+188,19,2026-12-23,ZAL,Zalgiris Kaunas,89,PAM,Valencia Basket,96,True
+189,19,2026-12-23,TEL,Maccabi Rapyd Tel Aviv,103,IST,Anadolu Efes Istanbul,94,True
+190,19,2026-12-23,MIL,Armani Olimpia Milan,103,PRS,Paris Basketball,94,True

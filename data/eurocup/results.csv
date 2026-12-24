@@ -161,9 +161,17 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 160,10,2026-12-15,BLK,Balkan Botevgrad,57,BCR,BC Roma,79,True
 161,11,2026-12-22,BGS,Recoletas Salud San Pablo Burgos,81,TRT,Baglietto Derthona Tortona,79,True
 162,11,2026-12-22,ARI,Aris Thessaloniki,95,RTK,Rostock Seawolves,93,True
+163,11,2026-12-23,LEM,Le Mans Sarthe Basket,83,LJU,Cedevita Olimpija Ljubljana,60,True
+164,11,2026-12-23,RIG,Riga Zelli,58,JER,Hapoel Midtown Jerusalem,75,True
+165,11,2026-12-23,TNF,La Laguna Tenerife,89,FRA,Skyliners Frankfurt,76,True
+166,11,2026-12-23,LLI,London Lions,81,CLU,U-Bt Cluj-Napoca,79,True
+167,11,2026-12-23,SIA,Siauliai Basketball,87,TTK,Turk Telekom Ankara,84,True
+168,11,2026-12-23,VNC,Umana Reyer Venice,86,MRO,Maxima Roma,79,True
 169,11,2026-12-22,WRO,Slask Wroclaw,81,NIN,Niners Chemnitz,90,True
 170,11,2026-12-22,TRN,Dolomiti Energia Trento,100,BOU,Cosea Jl Bourg-En-Bresse,87,True
 171,11,2026-12-22,KLA,Neptunas Klaipeda,75,BUD,Buducnost Voli Podgorica,96,True
+172,11,2026-12-23,BUR,Tofas Bursa,92,NAP,Napoli Basketball,87,True
 173,11,2026-12-22,LKB,Lietkabelis Panevezys,92,BLK,Balkan Botevgrad,90,True
 174,11,2026-12-22,BCR,BC Roma,85,MAN,Kids&Us Manresa,68,True
 175,11,2026-12-22,BAH,Bahcesehir College Istanbul,93,BOS,Bosna Bh Telecom Sarajevo,95,True
+176,11,2026-12-23,ULM,Ratiopharm Ulm,77,PAO,Paok Thessaloniki,81,True
