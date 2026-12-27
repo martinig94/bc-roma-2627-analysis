@@ -1,6 +1,6 @@
 ## EuroCup so far: results and standings
 
-All 43 EuroCup games played before this match (rounds 1 to 11); home team first.
+All 44 EuroCup games played before this match (rounds 1 to 11); home team first.
 
 - **Round 1**: **Lietkabelis 75-72 Bosna** · PAOK 93-78 Manresa · Ulm 98-84 Botevgrad · **Bahcesehir 91-78 BC Roma**
 - **Round 2**: **Bosna 72-75 PAOK** · **BC Roma 92-87 Lietkabelis** · Botevgrad 61-100 Bahcesehir · Manresa 101-89 Ulm
@@ -12,7 +12,7 @@ All 43 EuroCup games played before this match (rounds 1 to 11); home team first.
 - **Round 8**: Botevgrad 86-78 Ulm · **BC Roma 70-92 Bahcesehir** · **Bosna 91-84 Lietkabelis** · Manresa 80-88 PAOK
 - **Round 9**: Bahcesehir 108-68 Botevgrad · **PAOK 92-71 Bosna** · **Lietkabelis 95-86 BC Roma** · Ulm 91-73 Manresa
 - **Round 10**: Manresa 65-77 Bahcesehir · **Botevgrad 57-79 BC Roma** · PAOK 88-78 Lietkabelis · **Bosna 84-91 Ulm**
-- **Round 11**: Lietkabelis 92-90 Botevgrad · **BC Roma 85-68 Manresa** · **Bahcesehir 93-95 Bosna**
+- **Round 11**: Lietkabelis 92-90 Botevgrad · **BC Roma 85-68 Manresa** · **Bahcesehir 93-95 Bosna** · Ulm 77-81 PAOK
 
 ![standings](00_standings.png)
 
@@ -21,10 +21,10 @@ All 43 EuroCup games played before this match (rounds 1 to 11); home team first.
 | # | Team | Pts | W-L | Points for-against | Diff | Results |
 |---:|---|---:|:---:|:---:|---:|:---:|
 | 1 | Bahcesehir | 18 | 9-2 | 1017-835 | +182 | WWWLWWWWWWL |
-| 2 | PAOK | 16 | 8-2 | 882-803 | +79 | WWLWLWWWWW |
+| 2 | PAOK | 18 | 9-2 | 963-880 | +83 | WWLWLWWWWWW |
 | 3 | **BC Roma** | 10 | 5-6 | 929-946 | -17 | LWWLLLWLLWW |
 | 4 | Manresa | 10 | 5-6 | 903-924 | -21 | LWLWWWWLLLL |
-| 5 | Ulm | 10 | 5-5 | 873-855 | +18 | WLWLWLLLWW |
+| 5 | Ulm | 10 | 5-6 | 950-936 | +14 | WLWLWLLLWWL |
 | 6 | Lietkabelis | 10 | 5-6 | 865-927 | -62 | WLWWLLLLWLW |
 | 7 | **Bosna** | 8 | 4-7 | 900-933 | -33 | LLLWWLLWLLW |
 | 8 | Botevgrad | 4 | 2-9 | 774-920 | -146 | LLLLLWLWLLL |

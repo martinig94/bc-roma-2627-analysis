@@ -1,6 +1,6 @@
 ## LBA so far: results and standings
 
-All 96 LBA games played before this match (rounds 1 to 12); home team first.
+All 98 LBA games played before this match (rounds 1 to 13); home team first.
 
 - **Round 1**: **Treviso 109-94 BC Roma** · **Venezia 85-73 Cantù** · Reggio Emilia 78-83 Trento · Milano 83-79 Trieste · Tortona 101-93 Verona · Udine 87-63 Scafati · Maxima Roma 75-94 Napoli · Varese 69-90 Virtus Bologna
 - **Round 2**: Trento 90-93 Treviso · Napoli 99-93 Reggio Emilia · **BC Roma 108-70 Tortona** · Scafati 77-85 Varese · Trieste 82-87 Venezia · Virtus Bologna 98-89 Maxima Roma · **Cantù 84-85 Udine** · Verona 75-72 Milano
@@ -14,24 +14,25 @@ All 96 LBA games played before this match (rounds 1 to 12); home team first.
 - **Round 10**: Venezia 92-73 Tortona · Napoli 93-90 Verona · **Cantù 86-91 Varese** · Reggio Emilia 89-90 Maxima Roma · Milano 95-77 Scafati · **BC Roma 106-102 Trento** · Udine 81-70 Trieste · Treviso 80-100 Virtus Bologna
 - **Round 11**: Trento 89-86 Tortona · **BC Roma 69-79 Napoli** · **Verona 81-76 Cantù** · Scafati 97-94 Venezia · Milano 79-64 Reggio Emilia · Varese 114-82 Maxima Roma · Trieste 104-113 Treviso · Virtus Bologna 90-78 Udine
 - **Round 12**: Napoli 84-89 Varese · Tortona 93-91 Scafati · **Udine 84-70 BC Roma** · **Cantù 91-90 Trento** · Maxima Roma 107-103 Trieste · Venezia 90-85 Milano · Treviso 101-94 Verona · Reggio Emilia 78-107 Virtus Bologna
+- **Round 13**: Virtus Bologna 109-104 Tortona · Verona 90-79 Venezia
 
 ![standings](00_standings.png)
 
-**Standings after round 12**
+**Standings after round 13**
 
 | # | Team | Pts | W-L | Points for-against | Diff | Results |
 |---:|---|---:|:---:|:---:|---:|:---:|
-| 1 | Virtus Bologna | 22 | 11-1 | 1177-1023 | +154 | WWWWWLWWWWWW |
+| 1 | Virtus Bologna | 24 | 12-1 | 1286-1127 | +159 | WWWWWLWWWWWWW |
 | 2 | Varese | 18 | 9-3 | 1103-1020 | +83 | LWWLWWLWWWWW |
 | 3 | Napoli | 18 | 9-3 | 1088-1043 | +45 | WWWLWWWWLWWL |
 | 4 | Milano | 16 | 8-4 | 1058-963 | +95 | WLWWLWWWLWWL |
 | 5 | Maxima Roma | 16 | 8-4 | 1085-1071 | +14 | LLWWWWWLWWLW |
 | 6 | Treviso | 16 | 8-4 | 1111-1107 | +4 | WWLWWWLWLLWW |
-| 7 | Venezia | 14 | 7-5 | 1050-1052 | -2 | WWLWLLWWLWLW |
-| 8 | Verona | 12 | 6-6 | 1070-1085 | -15 | LWWWLLLWWLWL |
+| 7 | Verona | 14 | 7-6 | 1160-1164 | -4 | LWWWLLLWWLWLW |
+| 8 | Venezia | 14 | 7-6 | 1129-1142 | -13 | WWLWLLWWLWLWL |
 | 9 | Udine | 12 | 6-6 | 971-972 | -1 | WWLLLWWLLWLW |
 | 10 | Trento | 10 | 5-7 | 1019-1042 | -23 | WLWWLLLLWLWL |
-| 11 | Tortona | 10 | 5-7 | 1027-1081 | -54 | WLLLLLWWWLLW |
+| 11 | Tortona | 10 | 5-8 | 1131-1190 | -59 | WLLLLLWWWLLWL |
 | 12 | Trieste | 8 | 4-8 | 1116-1104 | +12 | LLLWWWWLLLLL |
 | 13 | **BC Roma** | 6 | 3-9 | 1144-1166 | -22 | LWLLLWLLLWLL |
 | 14 | Reggio Emilia | 6 | 3-9 | 981-1050 | -69 | LLWLWLLLWLLL |
