@@ -12,7 +12,7 @@
   "venue": "PalaBigi",
   "played": false,
   "version": 8,
-  "n_before": 124,
+  "n_before": 128,
   "opponent_analysis": "matchup_UNA_Hotels_Reggio_Emilia_vs_BC_Roma_before_2027-01-02",
   "record": "4-9",
   "position": 13,
@@ -703,7 +703,7 @@
   "ts_pir_lba": {
     "file": "ts_pir_lba.png",
     "players": 9,
-    "others": 175,
+    "others": 176,
     "games": 13
   },
   "ts_pir_ec": {
@@ -719,7 +719,7 @@
     "teams": null
   },
   "md": {
-    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 24 | 12-1 | +159 | WWWWWLWWWWWWW |\n| 2 | Napoli | 20 | 10-3 | +57 | WWWLWWWWLWWLW |\n| 3 | Varese | 18 | 9-3 | +83 | LWWLWWLWWWWW |\n| 4 | Milano | 16 | 8-4 | +95 | WLWWLWWWLWWL |\n| 5 | Maxima Roma | 16 | 8-4 | +14 | LLWWWWWLWWLW |\n| 6 | Treviso | 16 | 8-4 | +4 | WWLWWWLWLLWW |\n| 7 | Verona | 14 | 7-6 | -4 | LWWWLLLWWLWLW |\n| 8 | Venezia | 14 | 7-6 | -13 | WWLWLLWWLWLWL |\n| 9 | Udine | 12 | 6-7 | -13 | WWLLLWWLLWLWL |\n| 10 | Trento | 10 | 5-7 | -23 | WLWWLLLLWLWL |\n| 11 | Tortona | 10 | 5-8 | -59 | WLLLLLWWWLLWL |\n| 12 | Trieste | 8 | 4-8 | +12 | LLLWWWWLLLLL |\n| 13 | **BC Roma** | 8 | 4-9 | -17 | LWLLLWLLLWLLW |\n| 14 | **Reggio Emilia** | 6 | 3-9 | -69 | LLWLWLLLWLLL |\n| 15 | Scafati | 6 | 3-9 | -84 | LLLLWLLLWLWL |\n| 16 | Cantù | 2 | 1-12 | -142 | LLLLLLLLLLLWL |",
+    "standings": "| # | Team | Pts | W-L | Diff | Results |\n| ---: | --- | ---: | :---: | ---: | :---: |\n| 1 | Virtus Bologna | 24 | 12-1 | +159 | WWWWWLWWWWWWW |\n| 2 | Napoli | 20 | 10-3 | +57 | WWWLWWWWLWWLW |\n| 3 | Milano | 18 | 9-4 | +96 | WLWWLWWWLWWLW |\n| 4 | Treviso | 18 | 9-4 | +8 | WWLWWWLWLLWWW |\n| 5 | Varese | 18 | 9-4 | +79 | LWWLWWLWWWWWL |\n| 6 | Maxima Roma | 16 | 8-5 | +13 | LLWWWWWLWWLWL |\n| 7 | Verona | 14 | 7-6 | -4 | LWWWLLLWWLWLW |\n| 8 | Venezia | 14 | 7-6 | -13 | WWLWLLWWLWLWL |\n| 9 | Udine | 12 | 6-7 | -13 | WWLLLWWLLWLWL |\n| 10 | Trieste | 10 | 5-8 | +19 | LLLWWWWLLLLLW |\n| 11 | Trento | 10 | 5-8 | -30 | WLWWLLLLWLWLL |\n| 12 | Tortona | 10 | 5-8 | -59 | WLLLLLWWWLLWL |\n| 13 | **BC Roma** | 8 | 4-9 | -17 | LWLLLWLLLWLLW |\n| 14 | **Reggio Emilia** | 8 | 4-9 | -67 | LLWLWLLLWLLLW |\n| 15 | Scafati | 6 | 3-10 | -86 | LLLLWLLLWLWLL |\n| 16 | Cantù | 2 | 1-12 | -142 | LLLLLLLLLLLWL |",
     "last_results": "- 12-12 · round 11: **L** 69-79 vs Napoli\n- 12-15 · EuroCup: **W** 79-57 at Balkan Botevgrad\n- 12-19 · round 12: **L** 70-84 at Udine\n- 12-22 · EuroCup: **W** 85-68 vs Kids&Us Manresa\n- 12-27 · round 13: **W** 94-89 vs Cantù"
   }
 }
