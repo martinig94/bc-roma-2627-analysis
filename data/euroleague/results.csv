@@ -189,3 +189,8 @@ gamecode,round,date,home_code,home,home_score,away_code,away,away_score,played
 188,19,2026-12-23,ZAL,Zalgiris Kaunas,89,PAM,Valencia Basket,96,True
 189,19,2026-12-23,TEL,Maccabi Rapyd Tel Aviv,103,IST,Anadolu Efes Istanbul,94,True
 190,19,2026-12-23,MIL,Armani Olimpia Milan,103,PRS,Paris Basketball,94,True
+191,20,2026-12-29,HTA,Hapoel Ibi Tel Aviv,91,TEL,Maccabi Rapyd Tel Aviv,89,True
+192,20,2026-12-29,BAS,Kosner Baskonia Vitoria-Gasteiz,93,PAM,Valencia Basket,105,True
+193,20,2026-12-29,ULK,Fenerbahce Tarfin Istanbul,76,PAN,Panathinaikos Aktor Athens,72,True
+194,20,2026-12-29,PAR,Partizan Mozzart Bet Belgrade,88,ZAL,Zalgiris Kaunas,76,True
+195,20,2026-12-29,MAD,Real Madrid,88,DUB,Dubai Basketball,102,True
