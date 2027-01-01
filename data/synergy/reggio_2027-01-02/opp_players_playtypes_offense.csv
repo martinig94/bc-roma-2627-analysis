@@ -1,0 +1,113 @@
+player,play_type,poss,pts,ppp,full
+Barford,P&R Ball Handler,76,55,0.724,Jaylen Barford
+Barford,Spot Up,61,64,1.049,Jaylen Barford
+Barford,Transition,33,35,1.061,Jaylen Barford
+Barford,Isolation,16,10,0.625,Jaylen Barford
+Barford,Handoffs,11,9,0.818,Jaylen Barford
+Barford,Off Screen,9,12,1.333,Jaylen Barford
+Barford,Offensive Rebounds (Put Backs),7,6,0.857,Jaylen Barford
+Barford,Post-Up,7,8,1.143,Jaylen Barford
+Barford,Miscellaneous Plays,5,3,0.6,Jaylen Barford
+Barford,P&R Roll Man,3,3,1,Jaylen Barford
+Barford,Cut,3,2,0.667,Jaylen Barford
+Caupain,P&R Ball Handler,35,30,0.857,Troy Caupain
+Caupain,Isolation,22,24,1.091,Troy Caupain
+Caupain,Spot Up,19,20,1.053,Troy Caupain
+Caupain,Transition,7,7,1,Troy Caupain
+Caupain,Handoffs,6,4,0.667,Troy Caupain
+Caupain,Miscellaneous Plays,6,0,0,Troy Caupain
+Caupain,Post-Up,4,0,0,Troy Caupain
+Caupain,Offensive Rebounds (Put Backs),3,4,1.333,Troy Caupain
+Caupain,P&R Roll Man,1,3,3,Troy Caupain
+Caupain,Cut,1,2,2,Troy Caupain
+Caupain,Off Screen,1,2,2,Troy Caupain
+Echenique,Post-Up,42,40,0.952,Jaime Echenique
+Echenique,P&R Roll Man,18,21,1.167,Jaime Echenique
+Echenique,Cut,11,13,1.182,Jaime Echenique
+Echenique,Offensive Rebounds (Put Backs),7,8,1.143,Jaime Echenique
+Echenique,Transition,4,7,1.75,Jaime Echenique
+Echenique,Miscellaneous Plays,3,0,0,Jaime Echenique
+Echenique,Spot Up,1,0,0,Jaime Echenique
+Edwards,P&R Ball Handler,28,21,0.75,Rob Edwards
+Edwards,Spot Up,18,17,0.944,Rob Edwards
+Edwards,Isolation,11,9,0.818,Rob Edwards
+Edwards,Transition,9,5,0.556,Rob Edwards
+Edwards,Post-Up,4,4,1,Rob Edwards
+Edwards,Miscellaneous Plays,4,0,0,Rob Edwards
+Edwards,Handoffs,3,3,1,Rob Edwards
+Edwards,Off Screen,3,0,0,Rob Edwards
+Edwards,Offensive Rebounds (Put Backs),2,4,2,Rob Edwards
+Edwards,Cut,1,0,0,Rob Edwards
+Fainke,Transition,1,2,2,Elhadji Fainke
+Manfredotti,Spot Up,1,0,0,Luca Manfredotti
+Manfredotti,Transition,1,0,0,Luca Manfredotti
+Ogbeide,Cut,26,35,1.346,Derek Ogbeide
+Ogbeide,P&R Roll Man,25,22,0.88,Derek Ogbeide
+Ogbeide,Offensive Rebounds (Put Backs),15,14,0.933,Derek Ogbeide
+Ogbeide,Post-Up,14,6,0.429,Derek Ogbeide
+Ogbeide,Miscellaneous Plays,11,7,0.636,Derek Ogbeide
+Ogbeide,Transition,7,10,1.429,Derek Ogbeide
+Ogbeide,Isolation,1,2,2,Derek Ogbeide
+Rossato,P&R Ball Handler,18,11,0.611,Riccardo Rossato
+Rossato,Spot Up,13,22,1.692,Riccardo Rossato
+Rossato,Transition,4,5,1.25,Riccardo Rossato
+Rossato,Miscellaneous Plays,4,2,0.5,Riccardo Rossato
+Rossato,Offensive Rebounds (Put Backs),2,2,1,Riccardo Rossato
+Rossato,Handoffs,2,3,1.5,Riccardo Rossato
+Rossato,Off Screen,2,5,2.5,Riccardo Rossato
+Rossato,Isolation,1,0,0,Riccardo Rossato
+Severini,Spot Up,33,36,1.091,Luca Severini
+Severini,P&R Roll Man,13,10,0.769,Luca Severini
+Severini,Miscellaneous Plays,11,5,0.455,Luca Severini
+Severini,Off Screen,10,10,1,Luca Severini
+Severini,Offensive Rebounds (Put Backs),5,7,1.4,Luca Severini
+Severini,Transition,4,8,2,Luca Severini
+Severini,Cut,4,6,1.5,Luca Severini
+Severini,Post-Up,1,0,0,Luca Severini
+Severini,Handoffs,1,0,0,Luca Severini
+Smith,P&R Ball Handler,27,17,0.63,Speedy Smith
+Smith,Spot Up,14,16,1.143,Speedy Smith
+Smith,Miscellaneous Plays,10,8,0.8,Speedy Smith
+Smith,Transition,8,13,1.625,Speedy Smith
+Smith,Isolation,5,10,2,Speedy Smith
+Smith,Offensive Rebounds (Put Backs),3,0,0,Speedy Smith
+Smith,Handoffs,3,0,0,Speedy Smith
+Smith,Post-Up,2,4,2,Speedy Smith
+Smith,Off Screen,1,0,0,Speedy Smith
+Thor,Spot Up,35,24,0.686,JT Thor
+Thor,Offensive Rebounds (Put Backs),18,14,0.778,JT Thor
+Thor,Transition,17,20,1.176,JT Thor
+Thor,P&R Roll Man,15,11,0.733,JT Thor
+Thor,Off Screen,12,8,0.667,JT Thor
+Thor,Miscellaneous Plays,8,1,0.125,JT Thor
+Thor,Cut,6,8,1.333,JT Thor
+Thor,Post-Up,6,1,0.167,JT Thor
+Thor,Isolation,3,0,0,JT Thor
+Uglietti,P&R Ball Handler,29,22,0.759,Lorenzo Uglietti
+Uglietti,Spot Up,21,25,1.19,Lorenzo Uglietti
+Uglietti,Miscellaneous Plays,15,8,0.533,Lorenzo Uglietti
+Uglietti,Transition,10,4,0.4,Lorenzo Uglietti
+Uglietti,Offensive Rebounds (Put Backs),5,2,0.4,Lorenzo Uglietti
+Uglietti,Cut,4,7,1.75,Lorenzo Uglietti
+Uglietti,Post-Up,3,5,1.667,Lorenzo Uglietti
+Uglietti,Handoffs,2,0,0,Lorenzo Uglietti
+Uglietti,P&R Roll Man,1,0,0,Lorenzo Uglietti
+Visconti,Spot Up,45,52,1.156,Riccardo Visconti
+Visconti,Off Screen,21,23,1.095,Riccardo Visconti
+Visconti,Transition,13,15,1.154,Riccardo Visconti
+Visconti,Handoffs,9,6,0.667,Riccardo Visconti
+Visconti,P&R Ball Handler,5,2,0.4,Riccardo Visconti
+Visconti,Offensive Rebounds (Put Backs),5,4,0.8,Riccardo Visconti
+Visconti,Miscellaneous Plays,5,6,1.2,Riccardo Visconti
+Visconti,P&R Roll Man,3,7,2.333,Riccardo Visconti
+Visconti,Cut,1,2,2,Riccardo Visconti
+Visconti,Post-Up,1,2,2,Riccardo Visconti
+Woldetensae,Spot Up,22,15,0.682,Tomas Woldetensae
+Woldetensae,Transition,7,0,0,Tomas Woldetensae
+Woldetensae,Off Screen,7,11,1.571,Tomas Woldetensae
+Woldetensae,P&R Ball Handler,5,9,1.8,Tomas Woldetensae
+Woldetensae,Miscellaneous Plays,4,2,0.5,Tomas Woldetensae
+Woldetensae,P&R Roll Man,3,2,0.667,Tomas Woldetensae
+Woldetensae,Cut,3,4,1.333,Tomas Woldetensae
+Woldetensae,Offensive Rebounds (Put Backs),2,4,2,Tomas Woldetensae
+Woldetensae,Post-Up,2,0,0,Tomas Woldetensae

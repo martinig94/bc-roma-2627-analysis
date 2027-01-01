@@ -1,0 +1,159 @@
+player,play_type,shot_type,fga,fgm
+Barford,Isolation,"Dribble jumper, 3PT",7,2
+Barford,Isolation,To basket,3,0
+Barford,Isolation,"Dribble jumper, mid-range",2,0
+Barford,Isolation,"Dribble jumper, short (<17 ft)",1,0
+Barford,Off Screen,"Guarded, 3PT",3,1
+Barford,Off Screen,To basket,2,1
+Barford,Off Screen,"Open, short (<17 ft)",2,1
+Barford,Off Screen,"Dribble jumper, short (<17 ft)",1,1
+Barford,Off Screen,"Open, mid-range",1,1
+Barford,Other,To basket,7,6
+Barford,Other,"Guarded, 3PT",5,1
+Barford,Other,Other,3,1
+Barford,Other,"Dribble jumper, short (<17 ft)",2,0
+Barford,Other,"Dribble jumper, mid-range",1,1
+Barford,Other,"Dribble jumper, 3PT",1,0
+Barford,Other,"Open, 3PT",1,0
+Barford,P&R Ball Handler,"Dribble jumper, 3PT",28,6
+Barford,P&R Ball Handler,"Dribble jumper, short (<17 ft)",12,0
+Barford,P&R Ball Handler,To basket,12,7
+Barford,P&R Ball Handler,"Dribble jumper, mid-range",11,6
+Barford,P&R Ball Handler,"Open, 3PT",1,1
+Barford,Spot Up,"Open, 3PT",22,6
+Barford,Spot Up,"Guarded, 3PT",16,7
+Barford,Spot Up,"Dribble jumper, mid-range",8,4
+Barford,Spot Up,To basket,4,2
+Barford,Spot Up,"Dribble jumper, short (<17 ft)",4,1
+Barford,Spot Up,"Dribble jumper, 3PT",2,1
+Barford,Spot Up,"Guarded, mid-range",1,0
+Barford,Spot Up,"Open, mid-range",1,1
+Barford,Transition,To basket,21,14
+Barford,Transition,"Dribble jumper, 3PT",2,0
+Barford,Transition,"Open, 3PT",2,1
+Barford,Transition,"Guarded, 3PT",1,0
+Caupain,Isolation,To basket,9,5
+Caupain,Isolation,"Dribble jumper, 3PT",8,3
+Caupain,Isolation,"Dribble jumper, mid-range",1,0
+Caupain,Other,"Dribble jumper, 3PT",3,0
+Caupain,Other,Hook,3,0
+Caupain,Other,To basket,3,1
+Caupain,Other,"Guarded, mid-range",1,0
+Caupain,Other,"Dribble jumper, mid-range",1,1
+Caupain,P&R Ball Handler,To basket,13,5
+Caupain,P&R Ball Handler,"Dribble jumper, 3PT",8,2
+Caupain,P&R Ball Handler,"Dribble jumper, mid-range",4,2
+Caupain,Spot Up,"Guarded, 3PT",9,3
+Caupain,Spot Up,"Open, 3PT",5,2
+Caupain,Spot Up,"Dribble jumper, 3PT",2,1
+Caupain,Spot Up,"Dribble jumper, mid-range",1,0
+Echenique,Cut,To basket,9,6
+Echenique,Other,To basket,19,11
+Echenique,Other,Hook,12,5
+Echenique,Other,Other,2,1
+Echenique,P&R Roll Man,To basket,16,10
+Edwards,Isolation,"Dribble jumper, 3PT",2,1
+Edwards,Isolation,"Dribble jumper, short (<17 ft)",2,0
+Edwards,Isolation,To basket,2,1
+Edwards,Isolation,"Guarded, short (<17 ft)",1,1
+Edwards,Isolation,"Dribble jumper, mid-range",1,0
+Edwards,P&R Ball Handler,"Dribble jumper, 3PT",10,2
+Edwards,P&R Ball Handler,"Dribble jumper, short (<17 ft)",5,2
+Edwards,P&R Ball Handler,To basket,5,1
+Edwards,P&R Ball Handler,"Dribble jumper, mid-range",2,2
+Edwards,Spot Up,"Open, 3PT",4,2
+Edwards,Spot Up,"Dribble jumper, short (<17 ft)",3,1
+Edwards,Spot Up,"Guarded, 3PT",3,1
+Edwards,Spot Up,"Dribble jumper, mid-range",3,1
+Edwards,Spot Up,"Dribble jumper, 3PT",1,0
+Edwards,Spot Up,To basket,1,1
+Ogbeide,Cut,To basket,15,12
+Ogbeide,Offensive Rebounds (Put Backs),To basket,9,4
+Ogbeide,Other,Hook,4,0
+Ogbeide,Other,To basket,4,1
+Ogbeide,Other,Other,3,2
+Ogbeide,P&R Roll Man,To basket,13,7
+Ogbeide,P&R Roll Man,"Guarded, short (<17 ft)",1,0
+Rossato,P&R Ball Handler,"Dribble jumper, 3PT",9,2
+Rossato,P&R Ball Handler,"Dribble jumper, short (<17 ft)",4,0
+Rossato,P&R Ball Handler,To basket,2,1
+Rossato,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Rossato,Spot Up,"Guarded, 3PT",4,3
+Rossato,Spot Up,"Open, 3PT",3,2
+Rossato,Spot Up,"Dribble jumper, 3PT",3,1
+Rossato,Spot Up,"Dribble jumper, mid-range",1,1
+Rossato,Spot Up,To basket,1,1
+Severini,Off Screen,"Guarded, 3PT",5,2
+Severini,Off Screen,"Open, 3PT",2,0
+Severini,Off Screen,To basket,1,1
+Severini,P&R Roll Man,"Open, 3PT",6,2
+Severini,P&R Roll Man,"Guarded, 3PT",2,0
+Severini,P&R Roll Man,To basket,2,2
+Severini,P&R Roll Man,"Dribble jumper, short (<17 ft)",1,0
+Severini,P&R Roll Man,"Dribble jumper, 3PT",1,0
+Severini,Spot Up,"Open, 3PT",13,6
+Severini,Spot Up,"Guarded, 3PT",11,5
+Severini,Spot Up,"Dribble jumper, 3PT",2,1
+Severini,Spot Up,"Open, mid-range",1,0
+Severini,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Severini,Spot Up,To basket,1,0
+Smith,P&R Ball Handler,"Dribble jumper, 3PT",14,3
+Smith,P&R Ball Handler,To basket,3,0
+Smith,P&R Ball Handler,"Dribble jumper, short (<17 ft)",2,2
+Smith,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Smith,Spot Up,"Open, 3PT",7,4
+Smith,Spot Up,"Guarded, 3PT",2,0
+Smith,Spot Up,"Dribble jumper, mid-range",1,0
+Smith,Spot Up,"Guarded, mid-range",1,1
+Thor,Off Screen,"Guarded, 3PT",6,2
+Thor,Off Screen,To basket,2,1
+Thor,Off Screen,"Guarded, mid-range",1,0
+Thor,Off Screen,"Open, 3PT",1,0
+Thor,Offensive Rebounds (Put Backs),To basket,12,5
+Thor,Offensive Rebounds (Put Backs),Put-back attempt,3,1
+Thor,P&R Roll Man,"Open, 3PT",3,1
+Thor,P&R Roll Man,To basket,3,2
+Thor,P&R Roll Man,"Guarded, mid-range",2,1
+Thor,P&R Roll Man,"Guarded, 3PT",1,0
+Thor,P&R Roll Man,"Dribble jumper, mid-range",1,1
+Thor,P&R Roll Man,"Guarded, short (<17 ft)",1,0
+Thor,Spot Up,"Guarded, 3PT",11,3
+Thor,Spot Up,"Open, 3PT",8,1
+Thor,Spot Up,"Dribble jumper, 3PT",4,1
+Thor,Spot Up,To basket,2,1
+Thor,Spot Up,"Guarded, mid-range",1,0
+Thor,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Thor,Spot Up,"Open, mid-range",1,1
+Thor,Spot Up,"Dribble jumper, mid-range",1,0
+Thor,Transition,To basket,12,8
+Thor,Transition,"Guarded, 3PT",2,1
+Uglietti,P&R Ball Handler,To basket,8,5
+Uglietti,P&R Ball Handler,"Dribble jumper, 3PT",4,2
+Uglietti,P&R Ball Handler,"Dribble jumper, short (<17 ft)",3,1
+Uglietti,P&R Ball Handler,"Dribble jumper, mid-range",2,0
+Uglietti,Spot Up,To basket,7,2
+Uglietti,Spot Up,"Open, 3PT",7,5
+Uglietti,Spot Up,"Guarded, 3PT",4,2
+Uglietti,Spot Up,"Open, mid-range",1,0
+Visconti,Off Screen,To basket,6,3
+Visconti,Off Screen,"Guarded, 3PT",4,1
+Visconti,Off Screen,"Open, 3PT",4,2
+Visconti,Off Screen,"Dribble jumper, 3PT",2,0
+Visconti,Off Screen,"Dribble jumper, mid-range",1,0
+Visconti,Other,"Dribble jumper, 3PT",3,1
+Visconti,Other,"Guarded, 3PT",3,1
+Visconti,Other,"Dribble jumper, mid-range",1,0
+Visconti,Other,To basket,1,1
+Visconti,Other,"Open, 3PT",1,0
+Visconti,Spot Up,"Guarded, 3PT",19,7
+Visconti,Spot Up,"Open, 3PT",9,3
+Visconti,Spot Up,To basket,6,5
+Visconti,Spot Up,"Dribble jumper, mid-range",4,1
+Visconti,Spot Up,"Dribble jumper, 3PT",3,1
+Visconti,Spot Up,"Guarded, mid-range",1,1
+Visconti,Transition,To basket,8,4
+Visconti,Transition,"Open, 3PT",2,1
+Visconti,Transition,"Guarded, 3PT",1,0
+Woldetensae,Spot Up,"Guarded, 3PT",13,2
+Woldetensae,Spot Up,"Open, 3PT",3,1
+Woldetensae,Spot Up,"Dribble jumper, 3PT",3,2

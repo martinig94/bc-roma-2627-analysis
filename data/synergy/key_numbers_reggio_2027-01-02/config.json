@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "Reggio Emilia",
+    "abbr": "TRE",
+    "team_id": "54457df2300969b132fd0e2c"
+  },
+  "competition": "Serie A",
+  "game": "Serie A round 14, away, Sat 2 Jan 2027",
+  "game_short": "Serie A, Sat 2 Jan",
+  "game_date": "2027-01-02",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "1 Jan 2027",
+  "author": "Giulia Martini"
+}
