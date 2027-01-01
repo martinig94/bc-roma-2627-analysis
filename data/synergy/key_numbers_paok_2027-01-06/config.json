@@ -1,0 +1,19 @@
+{
+  "opponent": {
+    "name": "PAOK",
+    "abbr": "PAO",
+    "team_id": "54457def300969b132fd0d67"
+  },
+  "competition": "EuroCup",
+  "game": "EuroCup, home, Wed 6 Jan 2027",
+  "game_short": "EuroCup, Wed 6 Jan",
+  "game_date": "2027-01-06",
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "team_id": "54457df1300969b132fd0e16"
+  },
+  "season": "2026-27",
+  "date": "1 Jan 2027",
+  "author": "Giulia Martini"
+}

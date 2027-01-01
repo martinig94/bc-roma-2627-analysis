@@ -1,0 +1,12 @@
+player_id,name,gp,poss_all,pts_all,fga_all,to_all,poss_pnrbh,pts_pnrbh,fga_pnrbh,to_pnrbh,poss_roll,pts_roll,fga_roll,to_roll,poss_trans,pts_trans,fga_trans,to_trans,poss_iso,pts_iso,fga_iso,to_iso,poss_post,pts_post,fga_post,to_post,poss_spot,pts_spot,fga_spot,to_spot,poss_putback,pts_putback,fga_putback,to_putback,poss_cut,pts_cut,fga_cut,to_cut,poss_handoff,pts_handoff,fga_handoff,to_handoff,poss_offscreen,pts_offscreen,fga_offscreen,to_offscreen,poss_misc,pts_misc,fga_misc,to_misc
+6b159fe6a70087ff5275058c,Myles Cale,3,31,24,25,6,6,3,3,3,1,0,1,0,,,,,2,2,1,1,2,2,2,0,13,13,11,2,,,,,,,,,3,0,3,0,4,4,4,0,,,,
+6a9c92d0c69f19cdbfc444d4,Erik Stevenson,3,30,22,24,4,7,0,5,2,,,,,,,,,1,0,1,0,2,0,1,1,14,17,11,1,,,,,,,,,1,0,1,0,5,5,5,0,,,,
+6ace74bde55d852c066a7d61,Kelly Olynyk,3,24,12,18,3,1,0,0,1,1,0,1,0,,,,,,,,,1,0,0,1,20,12,16,1,,,,,,,,,1,0,1,0,,,,,,,,
+65f74173ade3aef1898a2c4d,Corey Davis,3,23,19,17,5,8,4,4,3,,,,,,,,,,,,,1,0,0,1,11,15,10,1,,,,,,,,,1,0,1,0,2,0,2,0,,,,
+6a9c92d0c69f19cdbfc444d1,Paul Watson,3,15,14,12,1,4,4,3,1,,,,,,,,,1,0,1,0,1,2,1,0,8,6,7,0,,,,,,,,,,,,,1,2,0,0,,,,
+6aa3c9b003779c2fc9219508,Nico Mannion,3,14,8,11,3,6,2,3,3,,,,,,,,,,,,,,,,,8,6,8,0,,,,,,,,,,,,,,,,,,,,
+6aa3cadd03779c2fc9219519,Arturs Strautins,2,13,8,11,0,1,0,1,0,1,0,1,0,,,,,1,0,1,0,,,,,8,8,6,0,,,,,,,,,,,,,2,0,2,0,,,,
+6a9c93fcc69f19cdbfc45cca,Marko Simonovic,3,11,11,9,1,1,1,0,0,3,3,3,0,,,,,,,,,1,2,1,0,6,5,5,1,,,,,,,,,,,,,,,,,,,,
+6aa3c9b003779c2fc9219509,Giovanni Emejuru,3,4,0,4,0,1,0,1,0,1,0,1,0,,,,,,,,,1,0,1,0,1,0,1,0,,,,,,,,,,,,,,,,,,,,
+6a9c93fcc69f19cdbfc45ccd,Michael Iuzzolino,1,1,0,1,0,,,,,,,,,,,,,,,,,,,,,1,0,1,0,,,,,,,,,,,,,,,,,,,,
+6a9c93fcc69f19cdbfc45ccb,Andrea Mezzanotte,1,1,3,1,0,,,,,,,,,,,,,,,,,,,,,1,3,1,0,,,,,,,,,,,,,,,,,,,,

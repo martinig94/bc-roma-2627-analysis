@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "PAOK",
+    "abbr": "PAO",
+    "games": 12,
+    "games_all": 27
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 12,
+    "games_all": 25
+  },
+  "league": "EuroCup",
+  "competition": "EuroCup",
+  "league_games_each": 12,
+  "season": "2026-27",
+  "date": "1 Jan 2027",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}
