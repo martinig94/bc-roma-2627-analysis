@@ -1,0 +1,29 @@
+team,side,metric,value,gp
+PAOK,offense,PPP,0.997,27
+PAOK,offense,Possessions/game,83.2,27
+PAOK,offense,eFG%,54.5,27
+PAOK,offense,TO%,14.6,27
+PAOK,offense,%FT,13.6,27
+PAOK,offense,Score%,44.9,27
+PAOK,offense,FG%,46.2,27
+PAOK,defense,PPP,0.942,27
+PAOK,defense,Possessions/game,80.4,27
+PAOK,defense,eFG%,52.6,27
+PAOK,defense,TO%,16.7,27
+PAOK,defense,%FT,14.5,27
+PAOK,defense,Score%,43.8,27
+PAOK,defense,FG%,45.8,27
+BC Roma,offense,PPP,0.994,25
+BC Roma,offense,Possessions/game,89.7,25
+BC Roma,offense,eFG%,55,25
+BC Roma,offense,TO%,16.3,25
+BC Roma,offense,%FT,12.6,25
+BC Roma,offense,Score%,44.5,25
+BC Roma,offense,FG%,47,25
+BC Roma,defense,PPP,0.993,25
+BC Roma,defense,Possessions/game,91.2,25
+BC Roma,defense,eFG%,53.4,25
+BC Roma,defense,TO%,13.6,25
+BC Roma,defense,%FT,13.2,25
+BC Roma,defense,Score%,44.4,25
+BC Roma,defense,FG%,45.4,25

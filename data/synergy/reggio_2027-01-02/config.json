@@ -1,0 +1,22 @@
+{
+  "opponent": {
+    "name": "Reggio Emilia",
+    "abbr": "TRE",
+    "games": 13,
+    "games_all": 19
+  },
+  "reference": {
+    "name": "BC Roma",
+    "abbr": "BCR",
+    "games": 13,
+    "games_all": 25
+  },
+  "league": "Serie A",
+  "competition": "Serie A",
+  "league_games_each": 13,
+  "season": "2026-27",
+  "date": "1 Jan 2027",
+  "author": "Giulia Martini",
+  "lineup_min_poss": 5,
+  "exclude_players": []
+}

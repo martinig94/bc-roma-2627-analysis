@@ -1,0 +1,49 @@
+team,side,metric,value,league_mean,league_sd,z_better_is_higher,basis
+BC Roma,offense,PPP,0.994,0.96,0.056,0.612,all_games
+BC Roma,offense,eFG%,55.0,52.838,3.103,0.697,all_games
+BC Roma,offense,TO%,16.3,15.516,1.576,-0.498,all_games
+BC Roma,offense,%FT,12.6,13.072,1.359,-0.347,all_games
+BC Roma,offense,Score%,44.5,43.728,2.427,0.318,all_games
+BC Roma,offense,FG%,47.0,45.819,2.741,0.431,all_games
+PAOK,offense,PPP,0.997,0.96,0.056,0.666,all_games
+PAOK,offense,eFG%,54.5,52.838,3.103,0.536,all_games
+PAOK,offense,TO%,14.6,15.516,1.576,0.581,all_games
+PAOK,offense,%FT,13.6,13.072,1.359,0.389,all_games
+PAOK,offense,Score%,44.9,43.728,2.427,0.483,all_games
+PAOK,offense,FG%,46.2,45.819,2.741,0.139,all_games
+BC Roma,defense,PPP,0.993,0.96,0.049,-0.682,all_games
+BC Roma,defense,eFG%,53.4,52.862,2.579,-0.208,all_games
+BC Roma,defense,TO%,13.6,15.541,2.056,-0.944,all_games
+BC Roma,defense,%FT,13.2,13.062,1.164,-0.118,all_games
+BC Roma,defense,Score%,44.4,43.731,2.184,-0.306,all_games
+BC Roma,defense,FG%,45.4,45.822,2.509,0.168,all_games
+PAOK,defense,PPP,0.942,0.96,0.049,0.37,all_games
+PAOK,defense,eFG%,52.6,52.862,2.579,0.102,all_games
+PAOK,defense,TO%,16.7,15.541,2.056,0.564,all_games
+PAOK,defense,%FT,14.5,13.062,1.164,-1.235,all_games
+PAOK,defense,Score%,43.8,43.731,2.184,-0.031,all_games
+PAOK,defense,FG%,45.8,45.822,2.509,0.009,all_games
+BC Roma,offense,PPP,0.946,0.96,0.056,-0.246,competition_only
+BC Roma,offense,eFG%,52.7,52.838,3.103,-0.044,competition_only
+BC Roma,offense,TO%,18.6,15.516,1.576,-1.957,competition_only
+BC Roma,offense,%FT,13.8,13.072,1.359,0.536,competition_only
+BC Roma,offense,Score%,42.9,43.728,2.427,-0.341,competition_only
+BC Roma,offense,FG%,45.6,45.819,2.741,-0.08,competition_only
+PAOK,offense,PPP,1.01,0.96,0.056,0.898,competition_only
+PAOK,offense,eFG%,55.5,52.838,3.103,0.858,competition_only
+PAOK,offense,TO%,15.8,15.516,1.576,-0.18,competition_only
+PAOK,offense,%FT,13.7,13.072,1.359,0.462,competition_only
+PAOK,offense,Score%,46.2,43.728,2.427,1.019,competition_only
+PAOK,offense,FG%,48.1,45.819,2.741,0.832,competition_only
+BC Roma,defense,PPP,0.932,0.96,0.049,0.576,competition_only
+BC Roma,defense,eFG%,50.4,52.862,2.579,0.955,competition_only
+BC Roma,defense,TO%,14.2,15.541,2.056,-0.652,competition_only
+BC Roma,defense,%FT,11.7,13.062,1.164,1.171,competition_only
+BC Roma,defense,Score%,42.4,43.731,2.184,0.61,competition_only
+BC Roma,defense,FG%,43.6,45.822,2.509,0.886,competition_only
+PAOK,defense,PPP,0.956,0.96,0.049,0.081,competition_only
+PAOK,defense,eFG%,54.8,52.862,2.579,-0.751,competition_only
+PAOK,defense,TO%,18.3,15.541,2.056,1.342,competition_only
+PAOK,defense,%FT,14.0,13.062,1.164,-0.805,competition_only
+PAOK,defense,Score%,44.2,43.731,2.184,-0.215,competition_only
+PAOK,defense,FG%,47.7,45.822,2.509,-0.749,competition_only

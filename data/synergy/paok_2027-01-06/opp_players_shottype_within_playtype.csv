@@ -1,0 +1,110 @@
+player,play_type,shot_type,fga,fgm
+Alexander,Cut,To basket,10,9
+Alexander,Cut,Other,3,3
+Alexander,Offensive Rebounds (Put Backs),To basket,16,12
+Alexander,P&R Roll Man,To basket,15,13
+Anderson,Spot Up,"Guarded, 3PT",4,1
+Anderson,Spot Up,"Open, 3PT",2,1
+Anderson,Spot Up,To basket,1,0
+Anderson,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Calathes,P&R Ball Handler,To basket,16,5
+Calathes,P&R Ball Handler,"Dribble jumper, 3PT",10,3
+Calathes,Spot Up,"Open, 3PT",14,4
+Calathes,Spot Up,"Guarded, 3PT",7,2
+Calathes,Spot Up,To basket,5,2
+Calathes,Spot Up,"Dribble jumper, 3PT",2,0
+Calathes,Spot Up,"Dribble jumper, mid-range",1,0
+Chougkaz,Spot Up,"Open, 3PT",7,4
+Chougkaz,Spot Up,"Guarded, 3PT",2,1
+Chougkaz,Spot Up,"Dribble jumper, short (<17 ft)",2,1
+Chougkaz,Spot Up,"Guarded, mid-range",2,1
+Chougkaz,Spot Up,To basket,1,0
+Chougkaz,Spot Up,"Open, mid-range",1,0
+Foster,Isolation,To basket,5,3
+Foster,Isolation,"Dribble jumper, 3PT",4,0
+Foster,Other,To basket,5,4
+Foster,Other,Other,4,1
+Foster,Other,Hook,1,0
+Foster,P&R Ball Handler,"Dribble jumper, 3PT",13,3
+Foster,P&R Ball Handler,To basket,12,10
+Foster,P&R Ball Handler,"Dribble jumper, short (<17 ft)",2,1
+Foster,P&R Ball Handler,"Dribble jumper, mid-range",1,0
+Foster,Spot Up,"Guarded, 3PT",10,2
+Foster,Spot Up,"Open, 3PT",8,4
+Foster,Spot Up,To basket,8,5
+Foster,Spot Up,"Dribble jumper, 3PT",5,1
+Foster,Transition,To basket,11,9
+Foster,Transition,"Open, 3PT",3,2
+Gray,Other,Other,5,0
+Gray,Other,To basket,3,1
+Gray,Other,Hook,1,0
+Gray,Spot Up,To basket,7,5
+Gray,Spot Up,"Open, 3PT",6,0
+Gray,Spot Up,"Guarded, 3PT",4,2
+Hudgins,Isolation,"Dribble jumper, 3PT",11,3
+Hudgins,Isolation,To basket,3,1
+Hudgins,P&R Ball Handler,"Dribble jumper, 3PT",13,6
+Hudgins,P&R Ball Handler,To basket,2,2
+Hudgins,P&R Ball Handler,"Guarded, 3PT",1,0
+Hudgins,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,1
+Hudgins,Spot Up,"Open, 3PT",7,2
+Hudgins,Spot Up,"Dribble jumper, 3PT",6,2
+Hudgins,Spot Up,"Guarded, 3PT",3,2
+Hudgins,Spot Up,"Dribble jumper, mid-range",1,0
+Hudgins,Spot Up,"Dribble jumper, short (<17 ft)",1,0
+Hudgins,Transition,"Open, 3PT",6,1
+Hudgins,Transition,To basket,2,2
+Hudgins,Transition,"Dribble jumper, 3PT",1,0
+Mitrou-Long,P&R Ball Handler,To basket,11,5
+Mitrou-Long,P&R Ball Handler,"Dribble jumper, 3PT",11,2
+Mitrou-Long,P&R Ball Handler,"Guarded, 3PT",1,0
+Mitrou-Long,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,0
+Mitrou-Long,Spot Up,"Guarded, 3PT",8,5
+Mitrou-Long,Spot Up,"Open, 3PT",2,1
+Mitrou-Long,Spot Up,"Dribble jumper, 3PT",2,1
+Mitrou-Long,Spot Up,To basket,2,1
+Moore,Cut,To basket,9,6
+Moore,Cut,Other,3,1
+Moore,P&R Roll Man,To basket,8,6
+Moore,P&R Roll Man,"Open, 3PT",1,0
+Motiejunas,P&R Roll Man,"Open, 3PT",5,3
+Motiejunas,P&R Roll Man,To basket,3,3
+Osman,P&R Ball Handler,"Dribble jumper, 3PT",13,3
+Osman,P&R Ball Handler,To basket,2,1
+Osman,P&R Ball Handler,"Dribble jumper, short (<17 ft)",1,0
+Osman,Spot Up,"Open, 3PT",8,3
+Osman,Spot Up,To basket,5,5
+Osman,Spot Up,"Guarded, 3PT",4,2
+Osman,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Osman,Spot Up,"Dribble jumper, 3PT",1,1
+Osman,Transition,To basket,14,10
+Osman,Transition,"Open, 3PT",2,0
+Osman,Transition,"Dribble jumper, 3PT",1,0
+Tyree,Isolation,"Dribble jumper, 3PT",19,7
+Tyree,Isolation,"Dribble jumper, mid-range",5,2
+Tyree,Isolation,To basket,5,5
+Tyree,Isolation,"Guarded, 3PT",1,0
+Tyree,Isolation,"Dribble jumper, short (<17 ft)",1,1
+Tyree,Off Screen,"Open, 3PT",5,2
+Tyree,Off Screen,To basket,2,0
+Tyree,Off Screen,"Guarded, mid-range",2,1
+Tyree,Off Screen,"Open, short (<17 ft)",1,1
+Tyree,Other,To basket,12,8
+Tyree,Other,"Open, 3PT",2,0
+Tyree,Other,"Dribble jumper, short (<17 ft)",1,1
+Tyree,Other,"Dribble jumper, 3PT",1,1
+Tyree,Other,"Guarded, 3PT",1,1
+Tyree,P&R Ball Handler,"Dribble jumper, 3PT",24,5
+Tyree,P&R Ball Handler,To basket,14,9
+Tyree,P&R Ball Handler,"Dribble jumper, mid-range",4,3
+Tyree,Spot Up,"Open, 3PT",8,4
+Tyree,Spot Up,"Guarded, 3PT",4,1
+Tyree,Spot Up,"Dribble jumper, mid-range",2,1
+Tyree,Spot Up,"Open, mid-range",1,1
+Tyree,Spot Up,To basket,1,1
+Tyree,Spot Up,"Dribble jumper, short (<17 ft)",1,1
+Tyree,Spot Up,"Dribble jumper, 3PT",1,1
+Tyree,Transition,To basket,9,6
+Tyree,Transition,"Guarded, 3PT",5,2
+Tyree,Transition,"Dribble jumper, 3PT",3,1
+Tyree,Transition,"Open, 3PT",2,1
